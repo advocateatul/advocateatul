@@ -2285,7 +2285,7 @@
         },
         {
           "en": "Then the evidence stages follow in order. In police-report cases: Sec 265, evidence for the prosecution, where the Magistrate fixes a date for examination of witnesses and the prosecution produces its evidence; Sec 266, evidence for the defence, where the accused is called upon to enter his defence and produce witnesses — prosecution first, defence second, always in that order. (In complaint cases the same pair is Sec 267 for the prosecution and Sec 270 for the defence.)",
-          "hi": "फिर साक्ष्य के चरण क्रम से आते हैं। पुलिस रिपोर्ट वाले मामलों में: धारा 265, अभियोजन का साक्ष्य, जहां मजिस्ट्रेट गवाहों की परीक्षा के लिए तारीख तय करता है और अभियोजन अपना साक्ष्य पेश करता है; धारा 266, बचाव पक्ष का साक्ष्य, जहां अभियुक्त से अपना बचाव पेश करने और गवाह लाने को कहा जाता है — पहले अभियोजन, फिर बचाव, हमेशा इसी क्रम में। (शिकायत वाले मामलों में यही जोड़ी धारा 267 अभियोजन के लिए और धारर 270 बचाव के लिए है।)"
+          "hi": "फिर साक्ष्य के चरण क्रम से आते हैं। पुलिस रिपोर्ट वाले मामलों में: धारा 265, अभियोजन का साक्ष्य, जहां मजिस्ट्रेट गवाहों की परीक्षा के लिए तारीख तय करता है और अभियोजन अपना साक्ष्य पेश करता है; धारा 266, बचाव पक्ष का साक्ष्य, जहां अभियुक्त से अपना बचाव पेश करने और गवाह लाने को कहा जाता है — पहले अभियोजन, फिर बचाव, हमेशा इसी क्रम में। (शिकायत वाले मामलों में यही जोड़ी धारा 267 अभियोजन के लिए और धारा 270 बचाव के लिए है।)"
         },
         {
           "en": "The trial ends under Sec 271: if the Magistrate finds the accused not guilty, he shall record an order of acquittal; if guilty, he shall pass sentence according to law after hearing the accused on the question of sentence. That hearing on sentence is not an afterthought — the accused gets to speak before the punishment is fixed. (Sec 272 covers the complainant's absence; Sec 273, compensation for an accusation made without reasonable cause.)",
@@ -3207,8 +3207,8 @@
       "cases": "Anvar P.V. v. P.K. Basheer; Arjun Panditrao Khotkar v. Kailash Kishanrao Gorantyal",
       "points": [
         {
-          "en": "Big change under BSA: electronic records are now PRIMARY evidence (Sec 62). Under the old Act they were treated as secondary — so this is an upgrade students should underline, not just memorise.",
-          "hi": "BSA में बड़ा बदलाव है — इलेक्ट्रॉनिक रिकॉर्ड अब प्राथमिक साक्ष्य हैं (धारा 62)। पुराने अधिनियम में इन्हें द्वितीयक माना जाता था, इसलिए ये सिर्फ रटने वाली बात नहीं, समझने वाली बात है।"
+          "en": "Big change under BSA: electronic records are now PRIMARY evidence (Sec 57). Under the old Act they were treated as secondary — so this is an upgrade students should underline, not just memorise.",
+          "hi": "BSA में बड़ा बदलाव है — इलेक्ट्रॉनिक रिकॉर्ड अब प्राथमिक साक्ष्य हैं (धारा 57)। पुराने अधिनियम में इन्हें द्वितीयक माना जाता था, इसलिए ये सिर्फ रटने वाली बात नहीं, समझने वाली बात है।"
         },
         {
           "en": "But primary does not mean 'just bring a printout'. You still need the certificate under Sec 63 (old 65B) — from the person in charge of the computer, with hash value details. No certificate, and the whole thing wobbles.",
@@ -3230,10 +3230,10 @@
     },
     {
       "title": {
-        "en": "Burden of Proof (Sec 104-115)",
-        "hi": "सबूत का भार (धारा 104-115)"
+        "en": "Burden of Proof (Sec 104-120)",
+        "hi": "सबूत का भार (धारा 104-120)"
       },
-      "sections": "Sec 104-115 BSA (Sec 101-114A IEA)",
+      "sections": "Sec 104-120 BSA (Sec 101-114A IEA)",
       "cases": "Sharad Birdhichand Sarda v. State of Maharashtra (circumstantial evidence panchsheel)",
       "points": [
         {
@@ -3253,42 +3253,42 @@
           "hi": "परिस्थितिजन्य साक्ष्य के लिए शरद बिरधीचंद का 'पंचशील' एक चेकलिस्ट की तरह याद रखो — श्रृंखला पूरी हो, सिर्फ दोष की ओर इशारा करे, और हर दूसरी कहानी को खारिज कर दे। अगर एक भी कड़ी टूटे या कोई और कहानी बैठ जाए, तो श्रृंखला फेल हो जाती है।"
         },
         {
-          "en": "Presumption of innocence is the general rule, but some presumptions are written into the statute itself — for example, Sec 112 (a child born during marriage is presumed legitimate), and dowry death under Sec 113 (old 113B).",
-          "hi": "निर्दोषता की उपधारणा सामान्य नियम है, पर कुछ उपधारणाएं कानून में ही लिखी हैं — जैसे धारा 112 (विवाह के दौरान जन्मा बच्चा धर्मज माना जाता है), और दहेज मृत्यु धारा 113 (पुरानी 113B)।"
+          "en": "Presumption of innocence is the general rule, but some presumptions are written into the statute itself — for example, Sec 116 (a child born during marriage is presumed legitimate), and dowry death under Sec 118 (old 113B).",
+          "hi": "निर्दोषता की उपधारणा सामान्य नियम है, पर कुछ उपधारणाएं कानून में ही लिखी हैं — जैसे धारा 116 (विवाह के दौरान जन्मा बच्चा धर्मज माना जाता है), और दहेज मृत्यु धारा 118 (पुरानी 113B)।"
         }
       ]
     },
     {
       "title": {
-        "en": "Witnesses — Competency & Examination (Sec 119-136)",
-        "hi": "साक्षी — सक्षमता व परीक्षण (धारा 119-136)"
+        "en": "Witnesses — Competency & Examination (Sec 124-139)",
+        "hi": "साक्षी — सक्षमता व परीक्षण (धारा 124-139)"
       },
-      "sections": "Sec 119-136 BSA (Sec 118-134 IEA)",
-      "cases": "State of Maharashtra v. Damu (hostile witness)",
+      "sections": "Sec 124-139 BSA (Sec 118-134 IEA)",
+      "cases": "Gura Singh v. State of Rajasthan (hostile witness)",
       "points": [
         {
-          "en": "The rule is generous: everybody is competent to be a witness unless they cannot understand the questions or give rational answers (Sec 119). So children, elderly people, and differently-abled persons — with assistance where needed — can all testify. Age or disability alone does not shut anyone out.",
-          "hi": "नियम बड़ा उदार है — हर आदमी साक्षी बन सकता है, जब तक वो सवाल समझ न सके या तर्कसंगत जवाब न दे सके (धारा 119)। यानी बच्चे, बुज़ुर्ग, दिव्यांग लोग — ज़रूरत पड़ने पर मदद के साथ — सब गवाही दे सकते हैं। सिर्फ उम्र या दिव्यांगता किसी को बाहर नहीं करती।"
+          "en": "The rule is generous: everybody is competent to be a witness unless they cannot understand the questions or give rational answers (Sec 124). So children, elderly people, and differently-abled persons — with assistance where needed — can all testify. Age or disability alone does not shut anyone out.",
+          "hi": "नियम बड़ा उदार है — हर आदमी साक्षी बन सकता है, जब तक वो सवाल समझ न सके या तर्कसंगत जवाब न दे सके (धारा 124)। यानी बच्चे, बुज़ुर्ग, दिव्यांग लोग — ज़रूरत पड़ने पर मदद के साथ — सब गवाही दे सकते हैं। सिर्फ उम्र या दिव्यांगता किसी को बाहर नहीं करती।"
         },
         {
-          "en": "The order never changes, so learn it as a rhythm: examination-in-chief, then cross-examination, then re-examination (Sec 137). Leading questions — the ones that suggest their own answer — are allowed in cross, but not in chief, except with the court's permission.",
-          "hi": "क्रम कभी नहीं बदलता, इसे एक लय की तरह याद रखो — मुख्य परीक्षण, फिर जिरह, फिर पुनः परीक्षण (धारा 137)। सूचक प्रश्न — जो खुद ही जवाब सुझा दें — जिरह में चलते हैं, मुख्य परीक्षण में नहीं, सिवाय अदालत की अनुमति के।"
+          "en": "The order never changes, so learn it as a rhythm: examination-in-chief, then cross-examination, then re-examination (Sec 143). Leading questions — the ones that suggest their own answer — are allowed in cross, but not in chief, except with the court's permission.",
+          "hi": "क्रम कभी नहीं बदलता, इसे एक लय की तरह याद रखो — मुख्य परीक्षण, फिर जिरह, फिर पुनः परीक्षण (धारा 143)। सूचक प्रश्न — जो खुद ही जवाब सुझा दें — जिरह में चलते हैं, मुख्य परीक्षण में नहीं, सिवाय अदालत की अनुमति के।"
         },
         {
-          "en": "When your own witness turns against you — the 'hostile witness' situation (Sec 132) — the court can allow you to cross-examine your own witness. Common confusion: the whole testimony is not thrown out; whatever part is credible can still be used.",
-          "hi": "जब तुम्हारा अपना ही गवाह तुम्हारे ख़िलाफ़ हो जाए — 'पक्षद्रोही साक्षी' वाली स्थिति (धारा 132) — तो अदालत तुम्हें अपने ही गवाह की जिरह करने की इजाज़त दे सकती है। अक्सर लोग गलत समझते हैं — पूरी गवाही फेंकी नहीं जाती, जो हिस्सा विश्वसनीय है वो फिर भी इस्तेमाल हो सकता है।"
+          "en": "When your own witness turns against you — the 'hostile witness' situation (Sec 157) — the court can allow you to cross-examine your own witness. Common confusion: the whole testimony is not thrown out; whatever part is credible can still be used.",
+          "hi": "जब तुम्हारा अपना ही गवाह तुम्हारे ख़िलाफ़ हो जाए — 'पक्षद्रोही साक्षी' वाली स्थिति (धारा 157) — तो अदालत तुम्हें अपने ही गवाह की जिरह करने की इजाज़त दे सकती है। अक्सर लोग गलत समझते हैं — पूरी गवाही फेंकी नहीं जाती, जो हिस्सा विश्वसनीय है वो फिर भी इस्तेमाल हो सकता है।"
         },
         {
           "en": "There is no minimum age for a child witness — that is the first thing to get straight. The court simply asks a few preliminary questions to check whether the child understands what is being asked, and while corroboration is nice to have, it is not compulsory.",
           "hi": "बाल साक्षी के लिए कोई न्यूनतम उम्र तय नहीं है — ये बात पहले साफ़ कर लो। अदालत बस कुछ शुरुआती सवाल पूछकर परखती है कि बच्चा समझ रहा है या नहीं, और संपुष्टि अच्छी तो लगती है, पर अनिवार्य नहीं है।"
         },
         {
-          "en": "A very modern update: a witness can now be examined through audio-video electronic means — the law says so expressly. So a witness sitting in another city can still testify properly; distance alone does not block testimony anymore.",
-          "hi": "एकदम नया बदलाव — अब साक्षी का परीक्षण ऑडियो-वीडियो इलेक्ट्रॉनिक माध्यम से भी हो सकता है, कानून में ये साफ़ लिखा है। यानी दूसरे शहर में बैठा गवाह भी ठीक से गवाही दे सकता है, सिर्फ दूरी अब गवाही में रुकावट नहीं है।"
+          "en": "A very modern update: a witness can now be examined through audio-video electronic means — the law says so expressly (BNSS Sec 310(1)). So a witness sitting in another city can still testify properly; distance alone does not block testimony anymore.",
+          "hi": "एकदम नया बदलाव — अब साक्षी का परीक्षण ऑडियो-वीडियो इलेक्ट्रॉनिक माध्यम से भी हो सकता है, कानून में ये साफ़ लिखा है (BNSS धारा 310(1))। यानी दूसरे शहर में बैठा गवाह भी ठीक से गवाही दे सकता है, सिर्फ दूरी अब गवाही में रुकावट नहीं है।"
         },
         {
-          "en": "And the line every student loves: evidence is weighed, not counted (Sec 135). There is no minimum number of witnesses — one witness, if fully believable, is enough for a conviction. Quality beats quantity, every time.",
-          "hi": "और वो लाइन जो हर छात्र को पसंद आती है — साक्ष्य तौला जाता है, गिना नहीं (धारा 135)। साक्षियों की कोई न्यूनतम संख्या नहीं है — एक ही गवाह, अगर पूरी तरह भरोसेमंद हो, तो दोषसिद्धि के लिए काफ़ी है। संख्या से ज़्यादा गुणवत्ता मायने रखती है।"
+          "en": "And the line every student loves: evidence is weighed, not counted (Sec 139). There is no minimum number of witnesses — one witness, if fully believable, is enough for a conviction. Quality beats quantity, every time.",
+          "hi": "और वो लाइन जो हर छात्र को पसंद आती है — साक्ष्य तौला जाता है, गिना नहीं (धारा 139)। साक्षियों की कोई न्यूनतम संख्या नहीं है — एक ही गवाह, अगर पूरी तरह भरोसेमंद हो, तो दोषसिद्धि के लिए काफ़ी है। संख्या से ज़्यादा गुणवत्ता मायने रखती है।"
         }
       ]
     },

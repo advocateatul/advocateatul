@@ -1262,7 +1262,7 @@
   {
     "term": "accorded, given or granted",
     "def": "[s. 629A, Companies Act]",
-    "hi": "दी गई या"
+    "hi": "दी गई या अनुदत्त की गई"
   },
   {
     "term": "according as the state of business",
@@ -1287,7 +1287,7 @@
   {
     "term": "account",
     "def": "1. a statement of moneys received and paid with calculation of balance; 2. a formal record of debits and credits relating to the person named or caption placed at the head of the ledger account; 3. computation; reckoning; 4. a statement of facts or occurrences",
-    "hi": "लेखा ; हिसाब खाता गणना वृत्तांत ; कैफियत ; विवरण"
+    "hi": "लेखा ; हिसाब ; खाता ; गणना ; वृत्तांत ; कैफियत ; विवरण"
   },
   {
     "term": "account book",
@@ -1297,7 +1297,7 @@
   {
     "term": "account circle",
     "def": "",
-    "hi": "लेखा सरि्कल"
+    "hi": "लेखा सर्किल"
   },
   {
     "term": "account clerk",
@@ -1312,12 +1312,12 @@
   {
     "term": "account for",
     "def": "1. to give an account of; to answer for [s. 195, ill. (b), Indian Contract Act and s. 27C(2), Emigration Act] -; 2. to give a reason for; to tell the cause of [s. 114, ill. (a), Indian Evidence Act]; 3. to render accounts [sch. I, app. F, form No. 10, C.P.C. and s. 143, ill. (a), Indian Contract Act]",
-    "hi": "लेखा जोखा देना ; कैफियत देना कारण बताना लेखा देना ; उत्तरदायी होना"
+    "hi": "लेखा-जोखा देना ; कैफियत देना ; कारण बताना ; लेखा देना ; उत्तरदायी होना"
   },
   {
     "term": "account for the proceeds",
     "def": "[s. 195, ill. (b), Indian Contract Act] -",
-    "hi": "आगमों का लेखा जोखा देना"
+    "hi": "आगमों का लेखा-जोखा देना"
   },
   {
     "term": "account head",
