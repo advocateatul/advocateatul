@@ -3921,7 +3921,7 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           hubPopularBadge: "Popular",
           hubOfficialBadge: "Official",
           hubNoResults: "No results found. Try another keyword.",
-          hubResultActs: "Bare Acts",
+          hubResultActs: "Bare Acts",           hubResultBills: "Bills & Ordinances",
           hubResultLive: "Live Search",
           liveSearchLabel: "Search live for the latest judgements/orders:",
           liveKanoon: "🔍 Indian Kanoon — English · इंडियन कानून — अंग्रेज़ी",
@@ -4204,7 +4204,7 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           hubPopularBadge: "लोकप्रिय",
           hubOfficialBadge: "आधिकारिक",
           hubNoResults: "कोई परिणाम नहीं मिला। कोई अन्य कीवर्ड आज़माएं।",
-          hubResultActs: "बेयर एक्ट",
+          hubResultActs: "बेयर एक्ट",           hubResultBills: "विधेयक व अध्यादेश",
           hubResultLive: "लाइव खोज",
           liveSearchLabel: "ताज़ा निर्णय/आदेश लाइव खोजें:",
           liveKanoon: "🔍 Indian Kanoon — English · इंडियन कानून — अंग्रेज़ी",
@@ -13140,6 +13140,7 @@ function renderDocChecklist() {
         }
         var actHits = (data.bareActs || []).filter(function (a) { return matches(a.name.en, a.name.hi, a.year); }).slice(0, 8);
         if (actHits.length) groups.push({ title: t("hubResultActs"), items: actHits.map(function (a) { return { title: (a.name[lang] || a.name.en), sub: a.itemPage ? "India Code" : "PDF · " + t("hubOfficialBadge"), go: function () { hubActFilter = "all"; switchHubTab("acts"); renderActFilters(); renderActs(); scrollToHubCard(a.name.en); } }; }) });
+        var billHits = (typeof BILLS_LINKS !== "undefined" ? BILLS_LINKS : []).filter(function (b) { return matches(b.tEn, b.tHi, b.dEn, b.dHi, b.url); }).slice(0, 6);         if (billHits.length) groups.push({ title: t("hubResultBills"), items: billHits.map(function (b) { return { title: (lang === "hi" ? b.tHi : b.tEn), sub: String(b.url || "").replace(/^https?:\/\//, "").split("/")[0], go: function () { switchHubTab("bills"); renderBillsPanel(); setTimeout(function () { var cards = document.querySelectorAll("#hubBillsGrid .hub-card"); for (var i = 0; i < cards.length; i++) { var h3 = cards[i].querySelector("h3"); if (h3 && h3.textContent.toLowerCase().indexOf((lang === "hi" ? b.tHi : b.tEn).toLowerCase().slice(0, 24)) !== -1) { document.getElementById("knowledge").scrollIntoView({ behavior: "smooth" }); (function (card) { setTimeout(function () { card.style.animation = "hubFlash 1.6s cubic-bezier(0.22, 1, 0.36, 1)"; setTimeout(function () { card.style.animation = ""; }, 1700); }, 350); })(cards[i]); break; } } }, 80); } }; }) });
         var lib = getUsefulJudgements();
         var jHits = ((lib && lib.items) || []).filter(function (j) { return (typeof libraryItemMatches === "function") ? libraryItemMatches(j, query) : matches(j.caseName, j.caseNameHi, j.citation, j.summary.en, j.summary.hi); }).slice(0, 6);
         if (jHits.length) groups.push({ title: t("hubResultJudgements"), items: jHits.map(function (j) { return { title: (lang === "hi" && j.caseNameHi) ? j.caseNameHi : j.caseName, sub: j.citation, go: function () { document.getElementById("library").scrollIntoView({ behavior: "smooth" }); } }; }) });
