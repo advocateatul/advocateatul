@@ -16039,6 +16039,604 @@
         "hi": "15 अक्टूबर 2026 को सुप्रीम कोर्ट ने अभिनेता राजपाल यादव के चेक बाउंस मामले को मध्यस्थता के लिए भेज दिया, जब उन्होंने 2 करोड़ रुपये कोर्ट में जमा किए। चीफ जस्टिस सूर्यकांत की बेंच ने दोनों पक्षों से बाकी रकम पर समझौता करने को कहा। यह मामला उनकी 2012 की फिल्म के लिए ली गई लगभग 5 करोड़ रुपये की रकम से जुड़ा है। चेक बाउंस होने पर निगोशिएबल इंस्ट्रूमेंट्स एक्ट की धारा 138 के तहत केस दर्ज हुआ। यादव ने कोर्ट को बताया कि बकाया चुकाने के लिए वे अपनी पैतृक संपत्ति बेचने को तैयार हैं। कोर्ट ने शर्तों के साथ उनका पासपोर्ट वापस करने की अनुमति दी।"
       },
       "year": 2026
+    },
+    {
+      "caseName": "Lata Singh v. State of U.P.",
+      "caseNameHi": "लता सिंह बनाम उत्तर प्रदेश राज्य",
+      "citation": "(2006) 5 SCC 475",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/1364215/",
+      "sections": [
+        "ART 21",
+        "ART 19"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "A landmark on the freedom to choose one's life partner. The Supreme Court held that an adult woman has the right to marry a person of her choice, and that no family, caste group or khap panchayat can harass or harm couples who marry across caste or religion. The Court directed police to protect such couples and warned that honour killings would be dealt with sternly.",
+        "hi": "अपनी पसंद के जीवनसाथी को चुनने की स्वतंत्रता पर ऐतिहासिक फैसला। सुप्रीम कोर्ट ने कहा कि वयस्क महिला अपनी पसंद के व्यक्ति से विवाह कर सकती है, और कोई परिवार, जाति समूह या खाप पंचायत अंतरजातीय या अंतरधार्मिक विवाह करने वाले जोड़ों को परेशान या नुकसान नहीं पहुँचा सकता। कोर्ट ने पुलिस को ऐसे जोड़ों की सुरक्षा का निर्देश दिया और ऑनर किलिंग पर सख्त कार्रवाई की चेतावनी दी।"
+      },
+      "year": 2006
+    },
+    {
+      "caseName": "S. Khushboo v. Kanniammal",
+      "caseNameHi": "एस. खुशबू बनाम कन्नियम्माल",
+      "citation": "(2010) 5 SCC 600",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/search/?formInput=S.%20Khushboo%20v.%20Kanniammal",
+      "sections": [
+        "ART 19",
+        "IPC 499",
+        "IPC 500",
+        "BNS 356",
+        "IPC 292",
+        "BNS 294"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Supreme Court protected free speech against moral policing. Actress Khushboo's remarks on pre-marital sex could not be treated as obscene, the Court held, and criminal complaints filed in several states to harass her were quashed. Speech that merely offends social morality is not a crime unless it meets the legal test of obscenity.",
+        "hi": "सुप्रीम कोर्ट ने नैतिक पुलिसिंग के खिलाफ अभिव्यक्ति की स्वतंत्रता की रक्षा की। अभिनेत्री खुशबू की विवाह-पूर्व संबंधों पर टिप्पणी को अश्लील नहीं माना जा सकता, कोर्ट ने कहा, और उन्हें परेशान करने के लिए कई राज्यों में दर्ज आपराधिक शिकायतें रद्द कर दीं। जो बात केवल सामाजिक नैतिकता को ठेस पहुँचाए, वह तब तक अपराध नहीं है जब तक वह अश्लीलता की कानूनी कसौटी पर खरी न उतरे।"
+      },
+      "year": 2010
+    },
+    {
+      "caseName": "Satbir Singh v. State of Haryana",
+      "caseNameHi": "सतबीर सिंह बनाम हरियाणा राज्य",
+      "citation": "(2021) 6 SCC 1",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/59224804/",
+      "sections": [
+        "IPC 304B",
+        "BNS 80",
+        "IPC 498A",
+        "BNS 85"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The leading case on dowry death. The Supreme Court clarified Section 304B IPC: the cruelty or harassment for dowry must be 'soon before her death', but 'soon before' is a relative term judged on the facts, not a fixed period. Once cruelty is shown, the presumption under Section 113B of the Evidence Act shifts the burden to the accused.",
+        "hi": "दहेज मृत्यु पर अग्रणी फैसला। सुप्रीम कोर्ट ने धारा 304B IPC को स्पष्ट किया: दहेज के लिए क्रूरता या उत्पीड़न महिला की मृत्यु से 'शीघ्र पूर्व' होना चाहिए, लेकिन 'शीघ्र पूर्व' कोई निश्चित अवधि नहीं, बल्कि तथ्यों के आधार पर तय होने वाला सापेक्ष शब्द है। क्रूरता सिद्ध हो जाने पर साक्ष्य अधिनियम की धारा 113B के तहत उपधारणा लागू होती है और बोझ अभियुक्त पर आ जाता है।"
+      },
+      "year": 2021
+    },
+    {
+      "caseName": "Rupa Ashok Hurra v. Ashok Hurra",
+      "caseNameHi": "रूपा अशोक हुर्रा बनाम अशोक हुर्रा",
+      "citation": "(2002) 4 SCC 388",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/88551377/",
+      "sections": [
+        "ART 32",
+        "ART 137",
+        "ART 142"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "This case created the 'curative petition' — the last remedy after a review petition is dismissed. A Constitution Bench held that the Supreme Court can correct its own final judgment in rare cases of gross miscarriage of justice, such as a violation of natural justice or bias, through a curative petition filed within the safeguards laid down by the Court.",
+        "hi": "इस मामले ने 'उपचारात्मक याचिका' (क्यूरेटिव पिटीशन) का उपाय बनाया — पुनर्विचार याचिका खारिज होने के बाद अंतिम उपाय। संविधान पीठ ने कहा कि घोर अन्याय, जैसे नैसर्गिक न्याय के उल्लंघन या पक्षपात के दुर्लभ मामलों में सुप्रीम कोर्ट अपने अंतिम निर्णय को सुधार सकता है, और इसके लिए कोर्ट द्वारा तय सुरक्षा उपायों के साथ क्यूरेटिव पिटीशन दायर की जा सकती है।"
+      },
+      "year": 2002
+    },
+    {
+      "caseName": "L. Chandra Kumar v. Union of India",
+      "caseNameHi": "एल. चंद्र कुमार बनाम भारत संघ",
+      "citation": "(1997) 3 SCC 261",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/1152518/",
+      "sections": [
+        "ART 226",
+        "ART 227",
+        "ART 323A",
+        "ART 323B",
+        "ART 32"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Constitution Bench settled the place of tribunals in the Constitution. Parliament may create tribunals under Articles 323A and 323B, but they can never oust the High Courts' power of judicial review under Articles 226 and 227 — that power is part of the basic structure. Tribunal decisions are therefore always open to challenge before a Division Bench of the High Court.",
+        "hi": "संविधान पीठ ने संविधान में अधिकरणों (ट्रिब्यूनल) का स्थान तय किया। संसद अनुच्छेद 323A और 323B के तहत अधिकरण बना सकती है, लेकिन वे अनुच्छेद 226 और 227 के तहत उच्च न्यायालयों की न्यायिक पुनरावलोकन की शक्ति को समाप्त नहीं कर सकते — यह शक्ति मूल संरचना का हिस्सा है। इसलिए अधिकरण के निर्णयों को हमेशा उच्च न्यायालय की खंडपीठ के समक्ष चुनौती दी जा सकती है।"
+      },
+      "year": 1997
+    },
+    {
+      "caseName": "Laxmi v. Union of India",
+      "caseNameHi": "लक्ष्मी बनाम भारत संघ",
+      "citation": "(2014) 4 SCC 427",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/198547773/",
+      "sections": [
+        "IPC 326A",
+        "IPC 326B",
+        "BNS 124",
+        "ART 21",
+        "CRPC 357A",
+        "BNSS 396"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The acid-attack PIL that changed the law for survivors. The Supreme Court ordered strict regulation of acid sales, free medical treatment for victims, and a minimum compensation of Rs. 3 lakh, and directed that acid-attack cases be tried speedily. The directions were later strengthened by follow-up orders in 2015.",
+        "hi": "तेजाब हमले की पीड़िताओं के लिए कानून बदलने वाली जनहित याचिका। सुप्रीम कोर्ट ने तेजाब की बिक्री पर सख्त नियंत्रण, पीड़िताओं के लिए मुफ्त चिकित्सा उपचार और न्यूनतम 3 लाख रुपये का मुआवजा आदेशित किया, और तेजाब हमले के मामलों की शीघ्र सुनवाई का निर्देश दिया। 2015 के अनुवर्ती आदेशों से ये निर्देश और मजबूत हुए।"
+      },
+      "year": 2014
+    },
+    {
+      "caseName": "State of Bihar v. Ramesh Singh",
+      "caseNameHi": "बिहार राज्य बनाम रमेश सिंह",
+      "citation": "(1977) 4 SCC 39",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/search/?formInput=State%20of%20Bihar%20v.%20Ramesh%20Singh",
+      "sections": [
+        "CRPC 227",
+        "CRPC 228",
+        "BNSS 250",
+        "BNSS 251"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The classic authority on framing of charges. The Supreme Court held that at the stage of framing a charge the court must only see whether a prima facie case exists — a strong suspicion founded on the material is enough. The judge must not weigh the evidence minutely or conduct a mini-trial; discharge is allowed only when there is no case at all.",
+        "hi": "आरोप तय करने (फ्रेमिंग ऑफ चार्ज) पर उत्कृष्ट निर्णय। सुप्रीम कोर्ट ने कहा कि आरोप तय करते समय कोर्ट को केवल यह देखना है कि क्या प्रथम दृष्टया मामला बनता है — सामग्री के आधार पर प्रबल संदेह पर्याप्त है। न्यायाधीश को साक्ष्य को बारीकी से तौलना या मिनी-ट्रायल नहीं करना चाहिए; आरोपमुक्ति केवल तब हो जब कोई मामला ही न बनता हो।"
+      },
+      "year": 1977
+    },
+    {
+      "caseName": "E.V. Chinnaiah v. State of Andhra Pradesh",
+      "caseNameHi": "ई. वी. चिन्नैया बनाम आंध्र प्रदेश राज्य",
+      "citation": "(2005) 1 SCC 394",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/746591/",
+      "sections": [
+        "ART 341",
+        "ART 14",
+        "ART 15",
+        "ART 16"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "A Constitution Bench held that the Scheduled Castes form one homogeneous class under Article 341, and a State cannot sub-divide them into groups for reservation. The Presidential list of Scheduled Castes can be changed only by Parliament, not by a State law — a principle later revisited by the Court in 2024.",
+        "hi": "संविधान पीठ ने कहा कि अनुच्छेद 341 के तहत अनुसूचित जातियाँ एक समरूप वर्ग हैं, और कोई राज्य आरक्षण के लिए उन्हें समूहों में बाँट नहीं सकता। अनुसूचित जातियों की राष्ट्रपति-सूची में बदलाव केवल संसद कर सकती है, राज्य का कानून नहीं — इस सिद्धांत पर कोर्ट ने 2024 में पुनर्विचार किया।"
+      },
+      "year": 2004
+    },
+    {
+      "caseName": "Jarnail Singh v. Lachhmi Narain Gupta",
+      "caseNameHi": "जरनैल सिंह बनाम लच्छमी नारायण गुप्ता",
+      "citation": "(2018) 10 SCC 396",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/search/?formInput=Jarnail%20Singh%20v.%20Lachhmi%20Narain%20Gupta",
+      "sections": [
+        "ART 16",
+        "ART 335",
+        "ART 341",
+        "ART 342"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Constitution Bench ruled that the 'creamy layer' principle applies to Scheduled Castes and Scheduled Tribes too, so that the benefits of reservation reach the truly backward among them. It also held that the State need not collect quantifiable data on the backwardness of SCs and STs, since they are presumed backward.",
+        "hi": "संविधान पीठ ने कहा कि 'क्रीमी लेयर' का सिद्धांत अनुसूचित जातियों और जनजातियों पर भी लागू होता है, ताकि आरक्षण का लाभ उनमें से वास्तविक रूप से पिछड़ों तक पहुँचे। कोर्ट ने यह भी कहा कि राज्य को SC/ST के पिछड़ेपन पर मात्रात्मक आँकड़े जुटाने की जरूरत नहीं है, क्योंकि उन्हें पिछड़ा माना जाता है।"
+      },
+      "year": 2018
+    },
+    {
+      "caseName": "Rural Litigation and Entitlement Kendra v. State of U.P.",
+      "caseNameHi": "रूरल लिटिगेशन एंड एनटाइटलमेंट केंद्र बनाम उत्तर प्रदेश राज्य",
+      "citation": "(1985) 2 SCC 431",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/1949293/",
+      "sections": [
+        "ART 21",
+        "ART 32",
+        "ART 48A"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "India's first great environmental case. In the Doon Valley limestone-quarrying matter, the Supreme Court held that the right to life under Article 21 includes the right to a healthy environment, and ordered the closure of mines that were destroying the hills and forests. It balanced ecology against development and gave birth to environmental PILs in India.",
+        "hi": "भारत का पहला बड़ा पर्यावरणीय मामला। दून घाटी में चूना-पत्थर खनन के मामले में सुप्रीम कोर्ट ने कहा कि अनुच्छेद 21 के तहत जीवन के अधिकार में स्वस्थ पर्यावरण का अधिकार भी शामिल है, और पहाड़ियों व जंगलों को नष्ट कर रही खदानों को बंद करने का आदेश दिया। कोर्ट ने पर्यावरण और विकास में संतुलन बनाया और भारत में पर्यावरणीय जनहित याचिकाओं की शुरुआत हुई।"
+      },
+      "year": 1985
+    },
+    {
+      "caseName": "Bhagwan Dass v. State (NCT of Delhi)",
+      "caseNameHi": "भगवान दास बनाम राज्य (राष्ट्रीय राजधानी क्षेत्र दिल्ली)",
+      "citation": "(2011) 6 SCC 396",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/1422914/",
+      "sections": [
+        "IPC 302",
+        "BNS 103",
+        "ART 21"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "A stern judgment against honour killings. The Supreme Court upheld the death sentence for a father who murdered his daughter for marrying against his wishes, holding that honour killings fall in the 'rarest of rare' category. The Court declared khap panchayats illegal and said such killings are a slur on a civilised society.",
+        "hi": "ऑनर किलिंग के खिलाफ सख्त फैसला। सुप्रीम कोर्ट ने अपनी मर्जी से विवाह करने पर बेटी की हत्या करने वाले पिता की मृत्युदंड की सजा बरकरार रखी और कहा कि ऑनर किलिंग 'दुर्लभतम' श्रेणी में आती है। कोर्ट ने खाप पंचायतों को अवैध घोषित किया और कहा कि ऐसी हत्याएँ सभ्य समाज पर कलंक हैं।"
+      },
+      "year": 2011
+    },
+    {
+      "caseName": "Indra Sarma v. V.K.V. Sarma",
+      "caseNameHi": "इंद्रा शर्मा बनाम वी. के. वी. शर्मा",
+      "citation": "(2013) 15 SCC 755",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/192421140/",
+      "sections": [
+        "DV ACT 2",
+        "CRPC 125",
+        "BNSS 144"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The leading case on live-in relationships. The Supreme Court laid down guidelines to decide when a live-in relationship counts as a 'relationship in the nature of marriage' under the Domestic Violence Act — looking at duration, shared household, pooling of resources and holding out to society as spouses. Only such relationships earn the Act's protection and maintenance.",
+        "hi": "लिव-इन संबंधों पर अग्रणी फैसला। सुप्रीम कोर्ट ने घरेलू हिंसा अधिनियम के तहत किसी लिव-इन संबंध को 'विवाह की प्रकृति का संबंध' कब माना जाए, इसके लिए दिशानिर्देश तय किए — अवधि, साझा घर, संसाधनों का साझा उपयोग और समाज के सामने पति-पत्नी के रूप में प्रस्तुत होना देखा जाता है। केवल ऐसे संबंधों को ही अधिनियम की सुरक्षा और भरण-पोषण का अधिकार मिलता है।"
+      },
+      "year": 2013
+    },
+    {
+      "caseName": "D. Velusamy v. D. Patchaiammal",
+      "caseNameHi": "डी. वेलुसामी बनाम डी. पच्चैयम्माल",
+      "citation": "(2010) 10 SCC 469",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/1521881/",
+      "sections": [
+        "CRPC 125",
+        "BNSS 144",
+        "DV ACT 2"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Supreme Court held that a woman in a live-in relationship can claim maintenance under Section 125 CrPC if the relationship is 'in the nature of marriage'. The Court listed the conditions — the couple must hold themselves out as spouses, be of legal age to marry, and live together for a significant period — and distinguished a mere 'keep' from a marriage-like relationship.",
+        "hi": "सुप्रीम कोर्ट ने कहा कि लिव-इन संबंध में रहने वाली महिला धारा 125 CrPC के तहत भरण-पोषण माँग सकती है, यदि वह संबंध 'विवाह की प्रकृति का' हो। कोर्ट ने शर्तें बताईं — दंपती समाज के सामने पति-पत्नी के रूप में प्रस्तुत हों, विवाह की वैध आयु के हों और लंबे समय से साथ रहते हों — और केवल रखैल के संबंध को विवाह जैसे संबंध से अलग किया।"
+      },
+      "year": 2010
+    },
+    {
+      "caseName": "Lalita Toppo v. State of Jharkhand",
+      "caseNameHi": "ललिता टोप्पो बनाम झारखंड राज्य",
+      "citation": "(2019) 13 SCC 796",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/search/?formInput=Lalita%20Toppo%20v.%20State%20of%20Jharkhand",
+      "sections": [
+        "DV ACT 2",
+        "DV ACT 20",
+        "CRPC 125",
+        "BNSS 144"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Supreme Court widened the protection of the Domestic Violence Act. A woman in a live-in relationship — even one that is not a marriage — can seek protection and maintenance under the Act, because the definition of 'domestic relationship' covers relationships in the nature of marriage. The Court held that relief cannot be denied merely because the couple were not legally married.",
+        "hi": "सुप्रीम कोर्ट ने घरेलू हिंसा अधिनियम की सुरक्षा का दायरा बढ़ाया। लिव-इन संबंध में रहने वाली महिला — भले ही वह विवाह न हो — अधिनियम के तहत सुरक्षा और भरण-पोषण माँग सकती है, क्योंकि 'घरेलू संबंध' की परिभाषा में विवाह की प्रकृति के संबंध भी आते हैं। कोर्ट ने कहा कि केवल इसलिए राहत नहीं ठुकराई जा सकती कि दंपती कानूनी रूप से विवाहित नहीं थे।"
+      },
+      "year": 2018
+    },
+    {
+      "caseName": "S. Rangarajan v. P. Jagjivan Ram",
+      "caseNameHi": "एस. रंगराजन बनाम पी. जगजीवन राम",
+      "citation": "(1989) 2 SCC 574",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/341773/",
+      "sections": [
+        "ART 19",
+        "CINEMATOGRAPH ACT 5B"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "A landmark on free speech and film censorship. The Supreme Court allowed the release of a film on reservation, holding that freedom of expression cannot be curbed merely because some group may protest or create trouble. The State must protect free speech, not suppress it in anticipation of violence; prior restraint is justified only in the rarest cases.",
+        "hi": "अभिव्यक्ति की स्वतंत्रता और फिल्म सेंसरशिप पर ऐतिहासिक फैसला। सुप्रीम कोर्ट ने आरक्षण पर बनी फिल्म के प्रदर्शन की अनुमति दी और कहा कि केवल इसलिए अभिव्यक्ति की स्वतंत्रता नहीं रोकी जा सकती कि कोई समूह विरोध कर सकता है या अशांति फैला सकता है। राज्य को अभिव्यक्ति की स्वतंत्रता की रक्षा करनी चाहिए, हिंसा की आशंका में उसे दबाना नहीं; पूर्व-प्रतिबंध केवल दुर्लभतम मामलों में उचित है।"
+      },
+      "year": 1989
+    },
+    {
+      "caseName": "K.A. Abbas v. Union of India",
+      "caseNameHi": "के. ए. अब्बास बनाम भारत संघ",
+      "citation": "(1970) 2 SCC 780",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/search/?formInput=K.A.%20Abbas%20v.%20Union%20of%20India",
+      "sections": [
+        "ART 19",
+        "CINEMATOGRAPH ACT 5B"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Supreme Court upheld the pre-censorship of films as constitutional. Films, the Court said, affect audiences differently from books or newspapers, so prior certification under the Cinematograph Act is a reasonable restriction under Article 19(2). The judgment also laid down that censorship must follow clear principles and cannot be arbitrary.",
+        "hi": "सुप्रीम कोर्ट ने फिल्मों की पूर्व-सेंसरशिप को संवैधानिक ठहराया। कोर्ट ने कहा कि फिल्में किताबों या अखबारों से अलग तरीके से दर्शकों को प्रभावित करती हैं, इसलिए सिनेमैटोग्राफ अधिनियम के तहत पूर्व प्रमाणन अनुच्छेद 19(2) के अधीन युक्तियुक्त प्रतिबंध है। फैसले में यह भी कहा गया कि सेंसरशिप स्पष्ट सिद्धांतों पर होनी चाहिए और मनमानी नहीं हो सकती।"
+      },
+      "year": 1970
+    },
+    {
+      "caseName": "State of Bombay v. F.N. Balsara",
+      "caseNameHi": "बॉम्बे राज्य बनाम एफ. एन. बलसारा",
+      "citation": "AIR 1951 SC 318",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/334293/",
+      "sections": [
+        "ART 19",
+        "ART 47"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "One of the earliest constitutional cases, on the Bombay Prohibition Act. The Supreme Court applied the doctrine of severability — striking down only the unconstitutional parts of the law while saving the rest — and upheld prohibition as a valid restriction in the interest of public health under Article 47. The case remains the leading authority on severability.",
+        "hi": "बॉम्बे मद्यनिषेध अधिनियम पर शुरुआती संवैधानिक मामलों में से एक। सुप्रीम कोर्ट ने पृथक्करणीयता (सेवरेबिलिटी) का सिद्धांत लागू किया — कानून के केवल असंवैधानिक हिस्सों को रद्द कर बाकी को बचाया — और अनुच्छेद 47 के तहत जनस्वास्थ्य के हित में मद्यनिषेध को वैध प्रतिबंध ठहराया। यह मामला पृथक्करणीयता पर अग्रणी प्राधिकार है।"
+      },
+      "year": 1951
+    },
+    {
+      "caseName": "Subhash Desai v. Principal Secretary, Governor of Maharashtra",
+      "caseNameHi": "सुभाष देसाई बनाम प्रधान सचिव, महाराष्ट्र राज्यपाल",
+      "citation": "(2024) 2 SCC 719",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/12168609/",
+      "sections": [
+        "ART 164",
+        "ART 174",
+        "ART 179",
+        "ART 191",
+        "TENTH SCHEDULE"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Constitution Bench on the 2022 Maharashtra political crisis. The Court held that the Governor was wrong to order a floor test without objective material, and that the Speaker — not the Court — must ordinarily decide disqualification petitions under the Tenth Schedule, determining first which faction is the real political party. The correctness of Nabam Rebia was referred to a larger Bench of seven judges.",
+        "hi": "2022 के महाराष्ट्र राजनीतिक संकट पर संविधान पीठ का फैसला। कोर्ट ने कहा कि राज्यपाल का बिना वस्तुनिष्ठ सामग्री के फ्लोर टेस्ट का आदेश देना गलत था, और दसवीं अनुसूची के तहत अयोग्यता याचिकाओं पर सामान्यतः अध्यक्ष को ही निर्णय लेना चाहिए, पहले यह तय करके कि असली राजनीतिक दल कौन-सा गुट है। नबाम रेबिया के फैसले की सहीता सात न्यायाधीशों की बड़ी पीठ को सौंपी गई।"
+      },
+      "year": 2023
+    },
+    {
+      "caseName": "S.P. Sampath Kumar v. Union of India",
+      "caseNameHi": "एस. पी. संपत कुमार बनाम भारत संघ",
+      "citation": "(1987) 1 SCC 124",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/359668/",
+      "sections": [
+        "ART 323A",
+        "ART 226",
+        "ART 227",
+        "ART 32"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Constitution Bench upheld the Administrative Tribunals Act, 1985, allowing tribunals to decide service disputes instead of High Courts. The Court treated tribunal adjudication as a permissible alternative, but insisted that judicial review must survive — a balance later refined in L. Chandra Kumar, which restored High Court review over tribunal decisions.",
+        "hi": "संविधान पीठ ने प्रशासनिक अधिकरण अधिनियम, 1985 को वैध ठहराया, जिससे सेवा विवादों का निर्णय उच्च न्यायालयों के बजाय अधिकरण कर सकते हैं। कोर्ट ने अधिकरणों को स्वीकार्य विकल्प माना, लेकिन न्यायिक पुनरावलोकन बनाए रखने पर जोर दिया — इस संतुलन को बाद में एल. चंद्र कुमार के फैसले ने परिष्कृत किया, जिसने अधिकरणों के निर्णयों पर उच्च न्यायालय की समीक्षा बहाल की।"
+      },
+      "year": 1987
+    },
+    {
+      "caseName": "State of West Bengal v. Anwar Ali Sarkar",
+      "caseNameHi": "पश्चिम बंगाल राज्य बनाम अनवर अली सरकार",
+      "citation": "AIR 1952 SC 75",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/184660633/",
+      "sections": [
+        "ART 14"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The foundation case of Article 14. The Supreme Court struck down the West Bengal Special Courts Act and laid down the twin test of reasonable classification: the classification must rest on an intelligible differentia, and that differentia must have a rational relation to the object of the law. Every equality challenge in India still begins with this test.",
+        "hi": "अनुच्छेद 14 की आधारशिला। सुप्रीम कोर्ट ने पश्चिम बंगाल विशेष न्यायालय अधिनियम को रद्द किया और युक्तियुक्त वर्गीकरण की दोहरी कसौटी तय की: वर्गीकरण किसी समझने योग्य भेद पर आधारित होना चाहिए, और उस भेद का कानून के उद्देश्य से तर्कसंगत संबंध होना चाहिए। भारत में हर समानता की चुनौती आज भी इसी कसौटी से शुरू होती है।"
+      },
+      "year": 1952
+    },
+    {
+      "caseName": "D.B.M. Patnaik v. State of Andhra Pradesh",
+      "caseNameHi": "डी. भुवन मोहन पटनायक बनाम आंध्र प्रदेश राज्य",
+      "citation": "(1975) 3 SCC 185",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/353351/",
+      "sections": [
+        "ART 21",
+        "ART 19",
+        "ART 32"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The first great prisoners'-rights case. The Supreme Court held that convicts are not, by mere reason of conviction, denuded of all their fundamental rights — imprisonment takes away only those freedoms, like free movement, that custody itself makes impossible. The live-wire mechanism atop the jail wall was, however, upheld, since no prisoner has a right to escape from lawful custody.",
+        "hi": "कैदियों के अधिकारों पर पहला बड़ा मामला। सुप्रीम कोर्ट ने कहा कि कैदी केवल सजा के कारण अपने सभी मौलिक अधिकारों से वंचित नहीं हो जाते — कैद से केवल वही स्वतंत्रताएँ छिनती हैं, जैसे स्वतंत्र विचरण, जो हिरासत के कारण ही असंभव हो जाती हैं। जेल की दीवार पर लगी लाइव-वायर व्यवस्था को हालांकि बरकरार रखा गया, क्योंकि किसी कैदी को वैध हिरासत से भागने का अधिकार नहीं है।"
+      },
+      "year": 1974
+    },
+    {
+      "caseName": "Randhir Singh v. Union of India",
+      "caseNameHi": "रणधीर सिंह बनाम भारत संघ",
+      "citation": "(1982) 1 SCC 618",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/1230349/",
+      "sections": [
+        "ART 14",
+        "ART 16",
+        "ART 39"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The leading case on 'equal pay for equal work'. The Supreme Court held that paying different salaries to employees doing the same work, under the same employer, violates Articles 14 and 16 and the directive in Article 39(d). The principle, though a directive, can be enforced as a fundamental right where work is the same in all respects.",
+        "hi": "'समान कार्य के लिए समान वेतन' पर अग्रणी फैसला। सुप्रीम कोर्ट ने कहा कि एक ही नियोक्ता के अधीन समान कार्य करने वाले कर्मचारियों को अलग वेतन देना अनुच्छेद 14 और 16 तथा अनुच्छेद 39(d) के निर्देश का उल्लंघन है। यह सिद्धांत निर्देशक तत्व होते हुए भी मौलिक अधिकार के रूप में लागू किया जा सकता है, जहाँ कार्य सभी तरह से समान हो।"
+      },
+      "year": 1982
+    },
+    {
+      "caseName": "Mukesh Kumar v. State of Uttarakhand",
+      "caseNameHi": "मुकेश कुमार बनाम उत्तराखंड राज्य",
+      "citation": "(2020) 3 SCC 1",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/191551270/",
+      "sections": [
+        "ART 16",
+        "ART 335"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Supreme Court held that there is no fundamental right to claim reservation in appointments or promotions. Articles 16(4) and 16(4-A) are only enabling provisions — the State may provide reservation but cannot be compelled by mandamus to do so, and need not collect quantifiable data when it decides not to provide reservation.",
+        "hi": "सुप्रीम कोर्ट ने कहा कि नियुक्ति या पदोन्नति में आरक्षण माँगने का कोई मौलिक अधिकार नहीं है। अनुच्छेद 16(4) और 16(4-A) केवल समर्थकारी प्रावधान हैं — राज्य आरक्षण दे सकता है, लेकिन परमादेश (मैंडमस) से उसे ऐसा करने के लिए बाध्य नहीं किया जा सकता, और जब राज्य आरक्षण न देने का निर्णय ले तो उसे मात्रात्मक आँकड़े जुटाने की जरूरत भी नहीं है।"
+      },
+      "year": 2020
+    },
+    {
+      "caseName": "B.K. Pavitra v. Union of India",
+      "caseNameHi": "बी. के. पवित्रा बनाम भारत संघ",
+      "citation": "(2019) 16 SCC 129",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/18096795/",
+      "sections": [
+        "ART 16",
+        "ART 335",
+        "ART 14"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Supreme Court upheld Karnataka's 2018 law giving consequential seniority to SC/ST employees promoted on reservation. The Court held that the creamy layer concept applies only at entry into service, not at promotion, and that consequential seniority is a facet of service jurisprudence consistent with Articles 14 and 16.",
+        "hi": "सुप्रीम कोर्ट ने कर्नाटक के 2018 के कानून को बरकरार रखा, जिसमें आरक्षण से पदोन्नत SC/ST कर्मचारियों को परिणामी वरिष्ठता दी गई थी। कोर्ट ने कहा कि क्रीमी लेयर की अवधारणा केवल सेवा में प्रवेश पर लागू होती है, पदोन्नति पर नहीं, और परिणामी वरिष्ठता सेवा न्यायशास्त्र का हिस्सा है जो अनुच्छेद 14 और 16 के अनुरूप है।"
+      },
+      "year": 2019
+    },
+    {
+      "caseName": "Kuldip Nayar v. Union of India",
+      "caseNameHi": "कुलदीप नायर बनाम भारत संघ",
+      "citation": "(2006) 7 SCC 1",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/search/?formInput=Kuldip%20Nayar%20v.%20Union%20of%20India",
+      "sections": [
+        "ART 80",
+        "ART 19",
+        "RP ACT 3"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Constitution Bench upheld the 2003 amendments removing the domicile requirement for Rajya Sabha elections and introducing an open ballot. The Court held that residence in the State is not essential to represent it, since federalism is not territory-based, and that open voting in indirect elections is a valid measure to curb cross-voting and corruption.",
+        "hi": "संविधान पीठ ने 2003 के संशोधनों को बरकरार रखा, जिनसे राज्यसभा चुनाव के लिए अधिवास (डोमिसाइल) की शर्त हटाई गई और खुला मतदान लागू किया गया। कोर्ट ने कहा कि राज्य का प्रतिनिधित्व करने के लिए उस राज्य में रहना जरूरी नहीं है, क्योंकि संघवाद क्षेत्र-आधारित नहीं है, और अप्रत्यक्ष चुनावों में खुला मतदान क्रॉस-वोटिंग और भ्रष्टाचार रोकने का वैध उपाय है।"
+      },
+      "year": 2006
+    },
+    {
+      "caseName": "Rajendra Singh Rana v. Swami Prasad Maurya",
+      "caseNameHi": "राजेंद्र सिंह राणा बनाम स्वामी प्रसाद मौर्य",
+      "citation": "(2007) 4 SCC 270",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/1620629/",
+      "sections": [
+        "ART 191",
+        "ART 102",
+        "TENTH SCHEDULE"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "A Constitution Bench on the Speaker's duty under the anti-defection law. The Court held that when a disqualification petition is filed, the Speaker must decide it as a tribunal and cannot first recognise a split in the party; disqualification is judged on the date the member voluntarily gave up party membership. Delay or refusal to decide is itself open to judicial review.",
+        "hi": "दल-बदल विरोधी कानून के तहत अध्यक्ष के कर्तव्य पर संविधान पीठ का फैसला। कोर्ट ने कहा कि जब अयोग्यता याचिका दायर हो, तो अध्यक्ष को अधिकरण के रूप में उस पर निर्णय लेना चाहिए और पहले दल में विभाजन को मान्यता नहीं दे सकता; अयोग्यता उस तारीख से आँकी जाती है जिस दिन सदस्य ने स्वेच्छा से दल की सदस्यता छोड़ी। निर्णय में देरी या इनकार भी न्यायिक पुनरावलोकन के दायरे में है।"
+      },
+      "year": 2007
+    },
+    {
+      "caseName": "Ravi S. Naik v. Union of India",
+      "caseNameHi": "रवि एस. नाइक बनाम भारत संघ",
+      "citation": "1994 Supp (2) SCC 641",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/554446/",
+      "sections": [
+        "ART 191",
+        "ART 102",
+        "TENTH SCHEDULE"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Supreme Court explained what 'voluntarily giving up membership' of a party means under the Tenth Schedule: it need not be a formal resignation — it can be inferred from conduct, such as joining another party or supporting a rival government. The Speaker, acting as a tribunal, must decide disqualification on the basis of such conduct, and the decision is open to limited judicial review.",
+        "hi": "सुप्रीम कोर्ट ने दसवीं अनुसूची के तहत 'दल की सदस्यता स्वेच्छा से छोड़ना' का अर्थ स्पष्ट किया: इसके लिए औपचारिक इस्तीफा जरूरी नहीं — यह आचरण से भी अनुमानित हो सकता है, जैसे दूसरे दल में शामिल होना या प्रतिद्वंद्वी सरकार का समर्थन करना। अधिकरण के रूप में कार्य करते हुए अध्यक्ष को ऐसे आचरण के आधार पर अयोग्यता तय करनी चाहिए, और उसका निर्णय सीमित न्यायिक पुनरावलोकन के दायरे में है।"
+      },
+      "year": 1994
+    },
+    {
+      "caseName": "K. Krishna Murthy v. Union of India",
+      "caseNameHi": "के. कृष्ण मूर्ति बनाम भारत संघ",
+      "citation": "(2010) 7 SCC 202",
+      "court": {
+        "en": "Supreme Court of India",
+        "hi": "भारत का सर्वोच्च न्यायालय"
+      },
+      "pdfUrl": "https://indiankanoon.org/doc/1451338/",
+      "sections": [
+        "ART 243D",
+        "ART 243T",
+        "ART 14",
+        "ART 15"
+      ],
+      "sourceName": "Indian Kanoon",
+      "summary": {
+        "en": "The Constitution Bench upheld reservations in panchayats and municipalities, including reservation of chairperson posts for SCs, STs, women and backward classes under Articles 243D and 243T. The Court held that the 50% ceiling on vertical reservations applies to local bodies too, and that empirical data is needed before reserving seats for backward classes.",
+        "hi": "संविधान पीठ ने पंचायतों और नगरपालिकाओं में आरक्षण को बरकरार रखा, जिसमें अनुच्छेद 243D और 243T के तहत अध्यक्ष पदों का SC, ST, महिलाओं और पिछड़े वर्गों के लिए आरक्षण भी शामिल है। कोर्ट ने कहा कि आरक्षण की 50% सीमा स्थानीय निकायों पर भी लागू होती है, और पिछड़े वर्गों के लिए सीटें आरक्षित करने से पहले अनुभवजन्य आँकड़े जरूरी हैं।"
+      },
+      "year": 2010
     }
   ]
 }
