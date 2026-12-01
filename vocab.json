@@ -2548,6 +2548,54 @@
       "en": "Wrongdoing or misconduct, especially by a public official.",
       "hi": "गलत काम या दुराचार, खासकर किसी लोक सेवक द्वारा।"
      }
+    },
+    {
+     "en": "Stalking",
+     "hi": "पीछा करना",
+     "example": {
+      "en": "The woman complained to the police that a stranger had been stalking her for weeks.",
+      "hi": "महिला ने पुलिस में शिकायत की कि एक अजनबी हफ्तों से उसका पीछा कर रहा था।"
+     },
+     "definition": {
+      "en": "Repeatedly following, watching or contacting a person despite their clear disinterest, in a way that causes fear or distress; punishable under Section 78 of the BNS.",
+      "hi": "किसी व्यक्ति की स्पष्ट अरुचि के बावजूद बार-बार उसका पीछा करना, उसे देखना या उससे संपर्क करना, जिससे उसे भय या मानसिक कष्ट हो; बीएनएस की धारा 78 के तहत दंडनीय।"
+     }
+    },
+    {
+     "en": "Voyeurism",
+     "hi": "ताक-झाँक",
+     "example": {
+      "en": "The landlord was arrested for voyeurism after a hidden camera was found in the bathroom.",
+      "hi": "बाथरूम में छिपा कैमरा मिलने पर मकान मालिक को ताक-झाँक के आरोप में गिरफ्तार किया गया।"
+     },
+     "definition": {
+      "en": "Watching or recording a person in a private act without their consent; punishable under Section 77 of the BNS.",
+      "hi": "किसी व्यक्ति को उसकी सहमति के बिना निजी कार्य करते हुए देखना या रिकॉर्ड करना; बीएनएस की धारा 77 के तहत दंडनीय।"
+     }
+    },
+    {
+     "en": "Acid Attack",
+     "hi": "तेज़ाब हमला",
+     "example": {
+      "en": "The acid attack victim received free medical treatment and compensation from the State.",
+      "hi": "तेज़ाब हमले की पीड़िता को राज्य से निःशुल्क चिकित्सा और मुआवज़ा मिला।"
+     },
+     "definition": {
+      "en": "Causing grievous hurt by throwing or administering acid or any corrosive substance; punishable under Section 124 of the BNS with a minimum of ten years' imprisonment.",
+      "hi": "तेज़ाब या किसी संक्षारक पदार्थ को फेंककर या देकर गंभीर चोट पहुँचाना; बीएनएस की धारा 124 के तहत न्यूनतम दस वर्ष के कारावास से दंडनीय।"
+     }
+    },
+    {
+     "en": "Human Trafficking",
+     "hi": "मानव तस्करी",
+     "example": {
+      "en": "The police rescued twelve children from a human trafficking racket.",
+      "hi": "पुलिस ने मानव तस्करी के गिरोह से बारह बच्चों को छुड़ाया।"
+     },
+     "definition": {
+      "en": "Recruiting, transporting, harbouring or receiving a person by force, fraud or deceit for exploitation; punishable under Section 143 of the BNS.",
+      "hi": "शोषण के लिए बल, छल या धोखे से किसी व्यक्ति की भर्ती, परिवहन, शरण या प्राप्ति; बीएनएस की धारा 143 के तहत दंडनीय।"
+     }
     }
    ]
   },
@@ -3061,6 +3109,30 @@
       "en": "Short for 'Memorandum of Understanding' — a written record of an agreement between two or more parties, usually not itself a binding contract.",
       "hi": "'Memorandum of Understanding' का संक्षिप्त रूप — दो या अधिक पक्षों के बीच समझौते का लिखित रिकॉर्ड, जो आमतौर पर अपने आप में बाध्यकारी अनुबंध नहीं होता।"
      }
+    },
+    {
+     "en": "Doctrine of Part Performance",
+     "hi": "आंशिक पालन का सिद्धांत",
+     "example": {
+      "en": "The buyer relied on the doctrine of part performance to resist eviction after paying the full price.",
+      "hi": "पूरी कीमत चुकाने के बाद खरीदार ने बेदखली का विरोध करने के लिए आंशिक पालन के सिद्धांत का सहारा लिया।"
+     },
+     "definition": {
+      "en": "Under Section 53A of the Transfer of Property Act, a transferee who has taken possession and acted in part performance of a contract cannot be dispossessed by the transferor even if the transfer deed is unregistered.",
+      "hi": "संपत्ति अंतरण अधिनियम की धारा 53क के तहत, जिस अंतरिती ने कब्ज़ा लेकर संविदा का आंशिक पालन किया हो, उसे अंतरक द्वारा बेदखल नहीं किया जा सकता, भले ही अंतरण विलेख पंजीकृत न हो।"
+     }
+    },
+    {
+     "en": "Subrogation",
+     "hi": "प्रतिस्थापन",
+     "example": {
+      "en": "After repaying the mortgage, the surety claimed subrogation to the bank's rights over the property.",
+      "hi": "बंधक चुकाने के बाद प्रतिभू ने संपत्ति पर बैंक के अधिकारों के प्रतिस्थापन का दावा किया।"
+     },
+     "definition": {
+      "en": "The right of a person who pays off another's debt or mortgage to step into the creditor's shoes and claim the creditor's rights and securities.",
+      "hi": "किसी दूसरे का ऋण या बंधक चुकाने वाले व्यक्ति का लेनदार के स्थान पर आकर उसके अधिकार और प्रतिभूतियाँ माँगने का अधिकार।"
+     }
     }
    ]
   },
@@ -3437,6 +3509,18 @@
      "definition": {
       "en": "Relating to a will, or to the disposal of property after a person's death.",
       "hi": "वसीयत से संबंधित, या किसी व्यक्ति की मृत्यु के बाद संपत्ति के बंटवारे से संबंधित।"
+     }
+    },
+    {
+     "en": "Surrogacy",
+     "hi": "सरोगेसी (किराए की कोख)",
+     "example": {
+      "en": "The couple opted for surrogacy after medical advice that pregnancy was not possible.",
+      "hi": "गर्भधारण संभव न होने की चिकित्सकीय सलाह के बाद दंपति ने सरोगेसी का विकल्प चुना।"
+     },
+     "definition": {
+      "en": "An arrangement where a woman carries and delivers a child for another person or couple; in India, only altruistic surrogacy is permitted under the Surrogacy (Regulation) Act, 2021.",
+      "hi": "वह व्यवस्था जिसमें कोई महिला किसी अन्य व्यक्ति या दंपति के लिए गर्भ धारण करके बच्चे को जन्म देती है; भारत में सरोगेसी (विनियमन) अधिनियम, 2021 के तहत केवल परोपकारी सरोगेसी की अनुमति है।"
      }
     }
    ]
@@ -3866,6 +3950,30 @@
      "definition": {
       "en": "Short for the 'Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002' — the law under which banks can recover loans by enforcing security without first going to court.",
       "hi": "'Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002' का संक्षिप्त रूप — वह कानून जिसके तहत बैंक अदालत जाए बिना प्रतिभूति लागू करके ऋण वसूल सकते हैं।"
+     }
+    },
+    {
+     "en": "Mortgage by Deposit of Title Deeds",
+     "hi": "स्वत्व-विलेख जमा द्वारा बंधक",
+     "example": {
+      "en": "The company raised a loan by mortgage by deposit of title deeds of its factory land.",
+      "hi": "कंपनी ने अपनी फैक्ट्री की भूमि के स्वत्व-विलेख जमा द्वारा बंधक रखकर ऋण लिया।"
+     },
+     "definition": {
+      "en": "A mortgage created by delivering title deeds of immovable property to the creditor with intent to create a security; no registered deed is needed (Section 58(f), Transfer of Property Act).",
+      "hi": "प्रतिभूति बनाने के इरादे से अचल संपत्ति के स्वत्व-विलेख लेनदार को सौंपकर बनाया गया बंधक; इसके लिए पंजीकृत विलेख की आवश्यकता नहीं होती (संपत्ति अंतरण अधिनियम, धारा 58(च))।"
+     }
+    },
+    {
+     "en": "Actionable Claim",
+     "hi": "अनुयोज्य दावा",
+     "example": {
+      "en": "The unpaid salary arrears were assigned as an actionable claim to the new creditor.",
+      "hi": "अवेतन वेतन बकाया को अनुयोज्य दावे के रूप में नए लेनदार को सौंपा गया।"
+     },
+     "definition": {
+      "en": "A claim to a debt or to any beneficial interest in movable property not in the claimant's possession, which can be transferred under Section 130 of the Transfer of Property Act.",
+      "hi": "किसी ऋण या दावेदार के कब्ज़े में न होने वाली चल संपत्ति में हितकारी हित का दावा, जिसका अंतरण संपत्ति अंतरण अधिनियम की धारा 130 के तहत किया जा सकता है।"
      }
     }
    ]
@@ -4435,6 +4543,18 @@
      "definition": {
       "en": "Short for 'Constitution of India' — the supreme law of India, which came into force on 26 January 1950.",
       "hi": "'Constitution of India' का संक्षिप्त रूप — भारत का सर्वोच्च कानून, जो 26 जनवरी 1950 को लागू हुआ।"
+     }
+    },
+    {
+     "en": "Doctrine of Manifest Arbitrariness",
+     "hi": "स्पष्ट मनमानी का सिद्धांत",
+     "example": {
+      "en": "The court struck down the rule by applying the doctrine of manifest arbitrariness.",
+      "hi": "न्यायालय ने स्पष्ट मनमानी के सिद्धांत को लागू करके नियम को रद्द कर दिया।"
+     },
+     "definition": {
+      "en": "A law or State action that is capricious, irrational or without any determining principle can be struck down as violating Article 14; laid down in Shayara Bano v. Union of India (2017).",
+      "hi": "जो विधि या राज्य-कार्य मनमाना, तर्कहीन या बिना किसी निर्धारक सिद्धांत के हो, उसे अनुच्छेद 14 का उल्लंघन मानकर रद्द किया जा सकता है; शायरा बानो बनाम भारत संघ (2017) में प्रतिपादित।"
      }
     }
    ]
@@ -10433,6 +10553,42 @@
       "en": "Short for 'Insolvency and Bankruptcy Code, 2016' — the law on insolvency resolution of companies and individuals, handled by the NCLT.",
       "hi": "'Insolvency and Bankruptcy Code, 2016' का संक्षिप्त रूप — कंपनियों और व्यक्तियों के दिवाला समाधान का कानून, जिस पर NCLT विचार करता है।"
      }
+    },
+    {
+     "en": "Corporate Insolvency Resolution Process",
+     "hi": "कॉर्पोरेट दिवाला समाधान प्रक्रिया",
+     "example": {
+      "en": "The CIRP of the company was completed within 330 days and a resolution plan was approved.",
+      "hi": "कंपनी की कॉर्पोरेट दिवाला समाधान प्रक्रिया 330 दिनों में पूरी हुई और समाधान योजना स्वीकृत हुई।"
+     },
+     "definition": {
+      "en": "The time-bound process under the Insolvency and Bankruptcy Code, 2016, in which a resolution professional takes over a defaulting company and creditors decide whether to revive it through a resolution plan or send it to liquidation.",
+      "hi": "दिवाला और शोधन अक्षमता संहिता, 2016 के तहत समयबद्ध प्रक्रिया, जिसमें समाधान पेशेवर चूककर्ता कंपनी का नियंत्रण लेता है और लेनदार तय करते हैं कि समाधान योजना से उसे पुनर्जीवित किया जाए या परिसमापन में भेजा जाए।"
+     }
+    },
+    {
+     "en": "Operational Creditor",
+     "hi": "परिचालन लेनदार",
+     "example": {
+      "en": "The supplier filed its claim as an operational creditor in the insolvency proceedings.",
+      "hi": "आपूर्तिकर्ता ने दिवाला कार्यवाही में परिचालन लेनदार के रूप में अपना दावा दायर किया।"
+     },
+     "definition": {
+      "en": "A person to whom a corporate debtor owes a debt for goods or services supplied, or employment dues; operational creditors vote in the committee of creditors under the IBC.",
+      "hi": "वह व्यक्ति जिसे कॉर्पोरेट ऋणी द्वारा आपूर्ति किए गए माल या सेवाओं अथवा रोज़गार बकाया का ऋण हो; परिचालन लेनदार आईबीसी के तहत लेनदार समिति में मत देते हैं।"
+     }
+    },
+    {
+     "en": "Liquidation",
+     "hi": "परिसमापन",
+     "example": {
+      "en": "With no resolution plan approved, the tribunal ordered liquidation of the company.",
+      "hi": "कोई समाधान योजना स्वीकृत न होने पर अधिकरण ने कंपनी के परिसमापन का आदेश दिया।"
+     },
+     "definition": {
+      "en": "The process of winding up a company, selling its assets and distributing the proceeds to creditors and shareholders in the order prescribed by Section 53 of the IBC.",
+      "hi": "कंपनी को समेटने, उसकी संपत्तियाँ बेचने और प्राप्त राशि को आईबीसी की धारा 53 में निर्धारित क्रम में लेनदारों और अंशधारकों में बाँटने की प्रक्रिया।"
+     }
     }
    ]
   },
@@ -10482,6 +10638,18 @@
       "hi": "जो मतदाता किसी प्रत्याशी को पसंद नहीं करता, वह नोटा बटन दबा सकता है।"
      },
      "hi": "उपर्युक्त में से कोई नहीं (नोटा)"
+    },
+    {
+     "en": "VVPAT",
+     "hi": "वीवीपैट (मतदाता सत्यापनीय कागज़ लेखापरीक्षा पथ)",
+     "example": {
+      "en": "The voter checked the VVPAT slip to confirm her vote went to the chosen candidate.",
+      "hi": "मतदाता ने वीवीपैट पर्ची देखकर पुष्टि की कि उसका मत चुने हुए उम्मीदवार को गया है।"
+     },
+     "definition": {
+      "en": "A machine attached to an electronic voting machine that prints a paper slip showing the vote cast, letting the voter verify it before it drops into a sealed box.",
+      "hi": "इलेक्ट्रॉनिक मतदान यंत्र से जुड़ी मशीन जो डाले गए मत की कागज़ी पर्ची छापती है, ताकि मतदाता सीलबंद डिब्बे में गिरने से पहले अपने मत की जाँच कर सके।"
+     }
     }
    ]
   },
@@ -10523,6 +10691,18 @@
       "hi": "खनन परियोजना के अनुमोदन से पूर्व पर्यावरणीय प्रभाव आकलन आवश्यक है।"
      },
      "hi": "पर्यावरणीय प्रभाव आकलन"
+    },
+    {
+     "en": "Extended Producer Responsibility",
+     "hi": "विस्तारित उत्पादक दायित्व",
+     "example": {
+      "en": "The manufacturer set up collection centres to meet its extended producer responsibility for e-waste.",
+      "hi": "निर्माता ने ई-कचरे के लिए अपने विस्तारित उत्पादक दायित्व को पूरा करने हेतु संग्रह केंद्र स्थापित किए।"
+     },
+     "definition": {
+      "en": "The legal duty of a producer to take responsibility for its products even after sale, including their collection, recycling or safe disposal — applied in India to plastic waste, e-waste and batteries.",
+      "hi": "उत्पादक का वह कानूनी दायित्व कि वह अपने उत्पादों की बिक्री के बाद भी उनके संग्रह, पुनर्चक्रण या सुरक्षित निपटान की ज़िम्मेदारी ले — भारत में प्लास्टिक कचरे, ई-कचरे और बैटरियों पर लागू।"
+     }
     }
    ]
   },
@@ -10564,6 +10744,42 @@
       "hi": "भौगोलिक संकेत किसी उत्पाद की गुणवत्ता को उसके उद्गम स्थान से जोड़ता है।"
      },
      "hi": "भौगोलिक संकेत"
+    },
+    {
+     "en": "Passing Off",
+     "hi": "छलपूर्ण व्यापार (पासिंग ऑफ)",
+     "example": {
+      "en": "The court restrained the rival firm for passing off its products under a deceptively similar brand name.",
+      "hi": "न्यायालय ने प्रतिद्वंद्वी फर्म को भ्रामक रूप से समान ब्रांड नाम से अपने उत्पाद बेचने पर रोक लगा दी।"
+     },
+     "definition": {
+      "en": "A common-law wrong where one trader misrepresents their goods or services as those of another, trading on the other's goodwill; the remedy is an injunction and damages even without a registered trade mark.",
+      "hi": "वह सामान्य-विधि दोष जिसमें कोई व्यापारी अपने माल या सेवाओं को दूसरे के माल या सेवाओं के रूप में प्रस्तुत करके उसकी ख्याति का लाभ उठाता है; पंजीकृत ट्रेडमार्क न होने पर भी निषेधाज्ञा और हर्जाने का उपचार मिलता है।"
+     }
+    },
+    {
+     "en": "Fair Dealing",
+     "hi": "उचित व्यवहार",
+     "example": {
+      "en": "Quoting a few lines from the book in a review is fair dealing, not infringement.",
+      "hi": "समीक्षा में पुस्तक की कुछ पंक्तियाँ उद्धृत करना उचित व्यवहार है, उल्लंघन नहीं।"
+     },
+     "definition": {
+      "en": "The use of a copyrighted work for purposes such as private study, research, criticism or review, which does not infringe copyright under Section 52 of the Copyright Act, 1957.",
+      "hi": "निजी अध्ययन, अनुसंधान, आलोचना या समीक्षा जैसे उद्देश्यों के लिए प्रतिलिप्यधिकार-युक्त कृति का उपयोग, जो प्रतिलिप्यधिकार अधिनियम, 1957 की धारा 52 के तहत उल्लंघन नहीं माना जाता।"
+     }
+    },
+    {
+     "en": "Compulsory Licence",
+     "hi": "अनिवार्य लाइसेंस",
+     "example": {
+      "en": "The government considered a compulsory licence to make the life-saving drug affordable.",
+      "hi": "सरकार ने जीवनरक्षक दवा को सस्ता बनाने के लिए अनिवार्य लाइसेंस पर विचार किया।"
+     },
+     "definition": {
+      "en": "A licence granted by the Controller of Patents, after three years of a patent's grant, allowing another person to make and sell the patented product on reasonable terms when the patentee fails to meet public demand.",
+      "hi": "पेटेंट स्वीकृति के तीन वर्ष बाद पेटेंट नियंत्रक द्वारा दिया गया लाइसेंस, जिसके तहत पेटेंटधारी द्वारा जनता की माँग पूरी न करने पर कोई अन्य व्यक्ति उचित शर्तों पर पेटेंट-युक्त उत्पाद बना और बेच सकता है।"
+     }
     }
    ]
   }
