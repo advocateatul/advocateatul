@@ -4625,6 +4625,14 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
             panel.style.animation = "";
           }
         });
+        /* Section-search reset (2026-12-02 scan fix): a query typed on one tab hides
+           .hub-card elements in EVERY panel via inline display:none — without this reset
+           the newly shown tab's cards (e.g. the Court Fee Calculator) stay hidden until
+           the user clears the search box by hand. */
+        var ks = document.getElementById("knowledgeSectionSearch");
+        if (ks) ks.value = "";
+        var kb = document.getElementById("knowledge");
+        if (kb) kb.querySelectorAll(".hub-card").forEach(function (el) { el.style.display = ""; });
       }
 
       function renderActFilters() {
