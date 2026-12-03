@@ -1963,6 +1963,7 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           <input type="search" id="updatesSectionSearch" data-i18n-ph="sectionSearchPh" placeholder="Search this section…" aria-label="Search Daily Updates" autocomplete="off" />
         </div>
         <div class="updates-list" id="updatesList"></div>
+        <p class="drafts-no-results" id="updatesNoResults" data-i18n="updatesNoResults" hidden>No updates match your search.</p>
         <p class="updates-note reveal" data-i18n="updatesNote">Summaries are brief explainers, not legal advice. For the complete reasoning, open the linked source article — full judgments are published by the courts and reporting outlets.</p>
       </div>
     </section>
@@ -3838,6 +3839,7 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           detailLaw: "Law affected",
           navLibrary: "⚖️ Important Judgement",
           tabToday: "📅 Today",
+          updatesNoResults: "No updates match your search.",
           tabArchive: "📰 Daily Judgments",
           libraryKicker: "Important judgement",
           libraryTitle: "⚖️ Important Judgement.",
@@ -4125,6 +4127,7 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           detailLaw: "प्रभावित कानून",
           navLibrary: "⚖️ महत्वपूर्ण निर्णय",
           tabToday: "📅 आज",
+          updatesNoResults: "आपकी खोज से कोई अपडेट नहीं मिला।",
           tabArchive: "📰 दैनिक निर्णय",
           libraryKicker: "महत्वपूर्ण निर्णय",
           libraryTitle: "⚖️ महत्वपूर्ण निर्णय।",
@@ -4480,6 +4483,8 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           if (chips) chips.hidden = true;
           renderLegalUpdates();
         }
+        var uq = document.getElementById("updatesSectionSearch");
+        if (uq && uq.value.trim()) uq.dispatchEvent(new Event("input"));
       }
 
       function renderArchiveDates() {
@@ -14523,20 +14528,26 @@ function renderDocChecklist() {
       })();
 
       /* ---------- Per-section search filtering ---------- */
-      function sectionFilter(inputId, itemSelector, rootId) {
+      function sectionFilter(inputId, itemSelector, rootId, noResultsId) {
         var input = document.getElementById(inputId);
         if (!input) return;
         var root = rootId ? document.getElementById(rootId) : document;
         input.addEventListener("input", function () {
           var q = input.value.trim().toLowerCase();
           var items = root.querySelectorAll(itemSelector);
+          var visible = 0;
           items.forEach(function (el) {
-            var text = (el.textContent || "").toLowerCase();
-            el.style.display = (!q || text.indexOf(q) !== -1) ? "" : "none";
+            var show = (!q || (el.textContent || "").toLowerCase().indexOf(q) !== -1);
+            el.style.display = show ? "" : "none";
+            if (show) visible++;
           });
+          if (noResultsId) {
+            var msg = document.getElementById(noResultsId);
+            if (msg) msg.hidden = !(q && visible === 0);
+          }
         });
       }
-      sectionFilter("updatesSectionSearch", ".update-item", "updatesList");
+      sectionFilter("updatesSectionSearch", ".update-item", "updatesList", "updatesNoResults");
       (function () {
         var input = document.getElementById("knowledgeSectionSearch");
         var root = document.getElementById("knowledge");
