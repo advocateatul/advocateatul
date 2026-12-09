@@ -1691,6 +1691,36 @@
     "en": "Promoting Enmity Between Groups & Affray (Sec 196, 194-195 BNS)",
     "hi": "समूहों के बीच शत्रुता फैलाना व दंगा-फसाद (धारा 196, 194-195 BNS)"
    }
+  },
+  {
+   "title": {
+    "en": "Common Intention vs Common Object (Sec 3(5), 190 BNS)",
+    "hi": "सामान्य आशय बनाम सामान्य उद्देश्य (धारा 3(5), 190 BNS)"
+   },
+   "sections": "Sec 3(5) BNS (old Sec 34 IPC); Sec 189-190 BNS (old Sec 141, 149 IPC)",
+   "cases": "Mahbub Shah v. Emperor (1945); Barendra Kumar Ghosh v. King Emperor (1925)",
+   "points": [
+    {
+     "en": "Common intention, Sec 3(5) BNS, is joint liability in one line: when several persons do a criminal act together in furtherance of the intention shared by all, each one is liable as if he had done the whole act alone. It creates no separate offence — it only fixes who answers for the act.",
+     "hi": "सामान्य आशय, धारा 3(5) BNS, एक लाइन में संयुक्त ज़िम्मेदारी है: जब कई लोग सबके साझा आशय को आगे बढ़ाते हुए मिलकर अपराध करें, तो हर एक ऐसे ज़िम्मेदार होगा जैसे पूरा काम उसी ने अकेले किया हो। यह कोई अलग अपराध नहीं बनाती — यह सिर्फ़ तय करती है कि काम का जवाब कौन देगा।"
+    },
+    {
+     "en": "Two things must be proved for Sec 3(5): a meeting of minds, and participation in the act in some form. The plan need not be made days earlier — it can form on the spot, seconds before the act — but mere presence at the scene, without sharing the intention, is not enough.",
+     "hi": "धारा 3(5) के लिए दो बातें साबित करनी होंगी: मन का मिलना, और किसी न किसी रूप में काम में भाग लेना। योजना दिनों पहले बनी हो, यह ज़रूरी नहीं — यह मौके पर, काम से कुछ क्षण पहले भी बन सकती है — लेकिन सिर्फ़ मौके पर मौजूद होना, बिना आशय साझा किए, काफ़ी नहीं है।"
+    },
+    {
+     "en": "Common object, Sec 190 BNS, works differently. It needs an unlawful assembly of five or more persons under Sec 189. If any member commits an offence in prosecution of the assembly's common object, or one the members knew was likely to be committed, every member is guilty of that offence.",
+     "hi": "सामान्य उद्देश्य, धारा 190 BNS, अलग ढंग से काम करता है। इसके लिए धारा 189 के तहत पाँच या अधिक व्यक्तियों का विधिविरुद्ध जमाव चाहिए। अगर कोई सदस्य जमाव के सामान्य उद्देश्य को आगे बढ़ाते हुए अपराध करे, या ऐसा अपराध करे जिसके होने की जानकारी सदस्यों को थी, तो हर सदस्य उस अपराध का दोषी होगा।"
+    },
+    {
+     "en": "The exam distinction is simple to hold: common intention needs at least two persons and a shared plan, and each person must participate; common object needs five or more, no prior plan is necessary, and membership of the assembly itself can be enough — no overt act by each member is required.",
+     "hi": "परीक्षा का अंतर याद रखना आसान है: सामान्य आशय में कम से कम दो व्यक्ति और साझा योजना चाहिए, और हर व्यक्ति का भाग लेना ज़रूरी है; सामान्य उद्देश्य में पाँच या अधिक चाहिए, पहले से योजना ज़रूरी नहीं, और जमाव की सदस्यता ही काफ़ी हो सकती है — हर सदस्य का अलग से कोई कार्य करना ज़रूरी नहीं।"
+    },
+    {
+     "en": "In court, do not plead both sections blindly. Ask what the evidence actually shows: a pre-arranged plan between a few accused points to Sec 3(5); a crowd acting with one object points to Sec 190. Charging the wrong one, or both without facts for each, is exactly where such cases break in cross-examination.",
+     "hi": "कोर्ट में दोनों धाराएँ आँख बंद करके मत लगाओ। देखो कि सबूत असल में क्या दिखाता है: कुछ अभियुक्तों के बीच पहले से बनी योजना धारा 3(5) की ओर इशारा करती है; एक उद्देश्य से काम करती भीड़ धारा 190 की ओर। ग़लत धारा लगाना, या बिना तथ्यों के दोनों लगाना, यही वह जगह है जहाँ ऐसे मामले जिरह में टूटते हैं।"
+    }
+   ]
   }
  ],
  "bnss": [
@@ -2216,8 +2246,8 @@
    "cases": "State of Gujarat v Natwar Harchandji Thakor (2005) on plea bargaining principles; Murlidhar Meghraj Loya v State of Maharashtra (1976) — bargaining disapproved before the law existed",
    "points": [
     {
-     "en": "Plea bargaining lets an accused who has been charge-sheeted apply to the court to plead guilty in exchange for a lighter sentence. It applies only where the offence is punishable with imprisonment up to 7 years, and not where it is an offence against a woman or a child below 14, nor a socio-economic offence notified by the government — note the child limit here is below 14, which is different from the earlier topic's any-age bar, so keep the two topics separate.",
-     "hi": "प्ली बार्गेनिंग में चार्जशीट हो चुके अभियुक्त को न्यायालय में दोषी होने की याचिका देकर हल्की सज़ा के बदले आवेदन करने की सुविधा मिलती है। यह सिर्फ वहां लागू है जहां अपराध 7 साल तक की कैद से दंडनीय हो, और महिला या 14 से कम उम्र के बच्चे के खिलाफ अपराध में नहीं, न ही सरकार द्वारा अधिसूचित सामाजिक-आर्थिक अपराध में — यहां बच्चे की सीमा 14 से कम है, जो पहले विषय के किसी भी उम्र वाले प्रतिबंध से अलग है, इसलिए दोनों विषयों को अलग रखो।"
+     "en": "Plea bargaining lets an accused who has been charge-sheeted apply to the court to plead guilty in exchange for a lighter sentence. It applies only where the offence is punishable with imprisonment up to 7 years, and not where the offence affects the socio-economic condition of the country or is committed against a woman or a child — under BNSS the bar covers a child of any age, wider than the old CrPC bar for a child below fourteen.",
+     "hi": "प्ली बार्गेनिंग आरोप-पत्रित अभियुक्त को हल्की सज़ा के बदले दोष स्वीकार करने के लिए न्यायालय में आवेदन करने देती है। यह सिर्फ़ वहाँ लागू होती है जहाँ अपराध सात वर्ष तक के कारावास से दंडनीय हो, और वहाँ नहीं जहाँ अपराध देश की सामाजिक-आर्थिक स्थिति को प्रभावित करे या किसी महिला या बच्चे के विरुद्ध किया गया हो — BNSS में यह रोक किसी भी आयु के बच्चे को शामिल करती है, जो चौदह वर्ष से कम आयु के बच्चे वाली पुरानी CrPC रोक से व्यापक है।"
     },
     {
      "en": "The procedure starts with the accused filing an application with a brief description of the case and an affidavit that it is voluntary. Then the court examines the accused in camera, without the presence of the other party, to confirm voluntariness, and if satisfied, issues notice to the prosecutor, investigating officer and victim — that private examination is the safeguard against a forced guilty plea.",
@@ -2240,7 +2270,7 @@
      "hi": "अंत में एक व्यावहारिक सलाह — प्ली बार्गेनिंग शमनीय प्रकार के वाणिज्यिक और संपत्ति अपराधों में सबसे उपयोगी है, जहां अभियुक्त निश्चितता चाहता है और पीड़ित जल्दी मुआवज़ा चाहता है। लेकिन जहां अभियुक्त तथ्यों से ही इनकार करता है वहां इसकी सलाह कभी मत देना, क्योंकि दोषी याचिका बाद में वापस नहीं ली जा सकती — एक बार याचिका दे दी तो उसे वापस लेकर तथ्यों पर लड़ाई नहीं लड़ी जा सकती।"
     }
    ],
-   "sections": "Sec 289-300 BNSS (Sec 265A-265L CrPC); Sec 290 (application), Sec 293 (victim participation), Sec 294 (mutually satisfactory disposition), Sec 295 (sentencing)",
+   "sections": "Sec 289-300 BNSS (Sec 265A-265L CrPC); Sec 290 (application), Sec 291 (victim participation in disposition meeting), Sec 292 (report of disposition), Sec 293 (disposal & sentencing), Sec 294 (judgment), Sec 295 (finality)",
    "title": {
     "en": "Plea Bargaining — Procedure, Victim's Role & Limits (Sec 289-300 BNSS)",
     "hi": "सौदा अभिवाक् — प्रक्रिया, पीड़ित की भूमिका और सीमाएँ (धारा 289-300 BNSS)"
@@ -3177,6 +3207,36 @@
     "en": "Arrest — Detailed Study: Procedure, Rights & Remedies (Sec 35-47 BNSS)",
     "hi": "गिरफ्तारी — विस्तृत अध्ययन: प्रक्रिया, अधिकार व उपचार (धारा 35-47 BNSS)"
    }
+  },
+  {
+   "title": {
+    "en": "Further Investigation & Supplementary Charge Sheet (Sec 193(9) BNSS)",
+    "hi": "अग्रिम अन्वेषण व पूरक आरोप-पत्र (धारा 193(9) BNSS)"
+   },
+   "sections": "Sec 193(9) BNSS (old Sec 173(8) CrPC); Sec 193(3) BNSS (police report)",
+   "cases": "Ram Lal Narang v. State (Delhi Admn.) (1979); Vinubhai Haribhai Malaviya v. State of Gujarat (2019)",
+   "points": [
+    {
+     "en": "Filing the charge sheet does not close the police file forever. Sec 193(9) BNSS says further investigation is not barred after the report under Sec 193(3) is sent to the Magistrate — if the officer obtains further evidence, oral or documentary, a further report goes to the Magistrate. That further report is what lawyers call the supplementary charge sheet.",
+     "hi": "आरोप-पत्र दाखिल होने से पुलिस की फाइल हमेशा के लिए बंद नहीं हो जाती। धारा 193(9) BNSS कहती है कि धारा 193(3) के तहत रिपोर्ट मजिस्ट्रेट को भेजने के बाद भी अग्रिम अन्वेषण पर रोक नहीं है — अगर अधिकारी को और सबूत मिले, मौखिक या दस्तावेज़ी, तो मजिस्ट्रेट को आगे की रिपोर्ट भेजी जाएगी। इसी आगे की रिपोर्ट को वकील पूरक आरोप-पत्र कहते हैं।"
+    },
+    {
+     "en": "BNSS added one clear control that the old CrPC did not state in the section: further investigation during the trial needs the permission of the court trying the case, and it must be completed within ninety days, extendable only with the court's permission. Note the words 'during the trial' — the permission and the clock are tied to that stage.",
+     "hi": "BNSS ने एक साफ़ नियंत्रण जोड़ा जो पुरानी CrPC की धारा में नहीं लिखा था: विचारण के दौरान अग्रिम अन्वेषण के लिए मामले का विचारण कर रहे न्यायालय की अनुमति चाहिए, और यह नब्बे दिनों में पूरा करना होगा, बढ़ोतरी सिर्फ़ न्यायालय की अनुमति से होगी। 'विचारण के दौरान' शब्दों पर ध्यान दो — अनुमति और समय-सीमा उसी चरण से जुड़े हैं।"
+    },
+    {
+     "en": "Further investigation is not reinvestigation. Further investigation adds new material to the old file; reinvestigation throws the old investigation away and starts fresh, which courts allow only in exceptional situations. Mixing up the two words in an application can cost you the relief you actually wanted.",
+     "hi": "अग्रिम अन्वेषण पुनः अन्वेषण नहीं है। अग्रिम अन्वेषण पुरानी फाइल में नई सामग्री जोड़ता है; पुनः अन्वेषण पुराने अन्वेषण को हटाकर नए सिरे से शुरू करता है, जिसकी अनुमति न्यायालय सिर्फ़ अपवादात्मक स्थितियों में देते हैं। आवेदन में इन दो शब्दों को गड़बड़ करना तुम्हें वह राहत भी खो सकता है जो तुम असल में चाहते थे।"
+    },
+    {
+     "en": "Either side may need it. The prosecution may find a missing witness, a forensic report or a new accused; the accused or the victim may show that a material line of inquiry was never pursued. In Vinubhai Malaviya, the Supreme Court recognised the Magistrate's power to direct further investigation even after the charge sheet, before the trial begins.",
+     "hi": "इसकी ज़रूरत दोनों पक्षों को पड़ सकती है। अभियोजन को कोई छूटा गवाह, फॉरेंसिक रिपोर्ट या नया अभियुक्त मिल सकता है; अभियुक्त या पीड़ित दिखा सकता है कि जाँच की कोई महत्वपूर्ण दिशा कभी चली ही नहीं। विनुभाई मालवीया मामले में सुप्रीम कोर्ट ने माना कि मजिस्ट्रेट आरोप-पत्र के बाद भी, विचारण शुरू होने से पहले, अग्रिम अन्वेषण का निर्देश दे सकता है।"
+    },
+    {
+     "en": "Practically, always read the supplementary report against the first charge sheet line by line: what is new, who is newly named, and whether the new material helps or hurts the earlier story. And remember, a pending further investigation does not by itself cancel an accused's default-bail right under Sec 187 if the first report was not filed in time.",
+     "hi": "व्यवहार में, पूरक रिपोर्ट को हमेशा पहले आरोप-पत्र से पंक्ति-दर-पंक्ति मिलाकर पढ़ो: नया क्या है, नया नाम किसका आया है, और नई सामग्री पुरानी कहानी को मज़बूत करती है या कमज़ोर। और याद रखो, चल रहा अग्रिम अन्वेषण अपने आप धारा 187 के तहत अभियुक्त के डिफ़ॉल्ट ज़मानत के अधिकार को खत्म नहीं करता, अगर पहली रिपोर्ट समय पर दाखिल नहीं हुई थी।"
+    }
+   ]
   }
  ],
  "bsa": [
@@ -4523,6 +4583,66 @@
     "en": "Burden of Proving Exceptions & Facts Within Special Knowledge (Sec 104, 106, 120 BSA)",
     "hi": "अपवाद सिद्ध करने का भार व विशेष ज्ञान वाले तथ्य (धारा 104, 106, 120 BSA)"
    }
+  },
+  {
+   "title": {
+    "en": "Res Gestae — Facts Forming Part of the Same Transaction (Sec 4 BSA)",
+    "hi": "रेस जेस्टे — एक ही संव्यवहार का भाग बनने वाले तथ्य (धारा 4 BSA)"
+   },
+   "sections": "Sec 4 BSA (old Sec 6 Indian Evidence Act); Sec 3 BSA (evidence of relevant facts)",
+   "cases": "Gentela Vijayavardhan Rao v. State of A.P. (1996); Sukhar v. State of U.P. (1999)",
+   "points": [
+    {
+     "en": "Sec 4 BSA makes relevant those facts which, though not themselves in issue, are so connected with a fact in issue that they form part of the same transaction — whether they happened at the same time and place or at different times and places. Lawyers call this the doctrine of res gestae: the whole story, not just the final act.",
+     "hi": "धारा 4 BSA उन तथ्यों को सुसंगत बनाती है जो खुद विवाद में न होते हुए भी विवाद के तथ्य से इतने जुड़े हों कि एक ही संव्यवहार का भाग बनें — चाहे वे एक ही समय और स्थान पर हुए हों या अलग-अलग समय और स्थान पर। वकील इसे रेस जेस्टे का सिद्धांत कहते हैं: पूरी कहानी, सिर्फ़ आख़िरी काम नहीं।"
+    },
+    {
+     "en": "The classic use is a spontaneous statement made during or immediately after the event — a victim crying out the attacker's name while running from the spot, or a bystander's shout as the blow falls. Because the mind had no time to invent a story, the law treats such words as part of the event itself, not as a later narration.",
+     "hi": "इसका सबसे जाना-पहचाना उपयोग घटना के दौरान या तुरंत बाद दिया गया सहज कथन है — पीड़ित का मौके से भागते हुए हमलावर का नाम चिल्लाना, या वार पड़ते ही किसी दर्शक की चीख। क्योंकि मन को कहानी गढ़ने का समय नहीं मिला, कानून ऐसे शब्दों को घटना का ही भाग मानता है, बाद का बयान नहीं।"
+    },
+    {
+     "en": "Timing and continuity decide everything. A statement after a long gap, after talking to others or after reaching home and thinking it over, loses the spontaneity that Sec 4 protects. In Sukhar, the Supreme Court refused to treat a delayed statement as res gestae for exactly this reason.",
+     "hi": "समय और निरंतरता ही सब कुछ तय करते हैं। लंबे अंतराल के बाद, दूसरों से बात करके या घर पहुँचकर सोच-विचार के बाद दिया गया कथन वह सहजता खो देता है जिसकी रक्षा धारा 4 करती है। सुखर मामले में सुप्रीम कोर्ट ने ठीक इसी कारण देरी से दिए कथन को रेस जेस्टे मानने से इनकार किया था।"
+    },
+    {
+     "en": "Res gestae is not only about words. Acts forming one continuous chain — chasing, snatching, fleeing, throwing away the weapon — can all be relevant under Sec 4 even if each act alone is not the offence charged. The test is connection as one transaction, not identity of time and place.",
+     "hi": "रेस जेस्टे सिर्फ़ शब्दों के बारे में नहीं है। एक निरंतर कड़ी बनाने वाले कार्य — पीछा करना, छीनना, भागना, हथियार फेंक देना — धारा 4 के तहत सुसंगत हो सकते हैं, भले ही हर कार्य अकेले आरोपित अपराध न हो। कसौटी एक संव्यवहार के रूप में जुड़ाव है, समय और स्थान का एक होना नहीं।"
+    },
+    {
+     "en": "Do not confuse Sec 4 with a dying declaration under Sec 26(a) BSA. A dying declaration is relevant because the maker is dead and it states the cause of death; res gestae is relevant because it is part of the transaction, and the maker may be alive and available as a witness. The same words can sometimes satisfy both — plead the basis carefully.",
+     "hi": "धारा 4 को धारा 26(a) BSA के तहत मृत्युकालिक कथन से मत मिलाओ। मृत्युकालिक कथन इसलिए सुसंगत है क्योंकि कहने वाला मर चुका है और वह मृत्यु का कारण बताता है; रेस जेस्टे इसलिए सुसंगत है क्योंकि वह संव्यवहार का भाग है, और कहने वाला जीवित होकर गवाह भी बन सकता है। वही शब्द कभी-कभी दोनों में आ सकते हैं — आधार सोचकर रखो।"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Motive, Preparation & Conduct (Sec 6 BSA)",
+    "hi": "हेतु, तैयारी व आचरण (धारा 6 BSA)"
+   },
+   "sections": "Sec 6 BSA (old Sec 8 Indian Evidence Act); Sec 4-5 BSA (same transaction; occasion, cause or effect)",
+   "cases": "Mulakh Raj v. Satish Kumar (1992); State (Delhi Admn.) v. Pali Ram (1979)",
+   "points": [
+    {
+     "en": "Sec 6 BSA opens three doors at once: any fact showing a motive for the offence, any fact showing preparation for it, and the previous or subsequent conduct of a party — or of the person against whom the offence was committed — if that conduct influences or is influenced by a fact in issue.",
+     "hi": "धारा 6 BSA एक साथ तीन दरवाज़े खोलती है: अपराध का हेतु दिखाने वाला कोई तथ्य, उसकी तैयारी दिखाने वाला कोई तथ्य, और किसी पक्ष का — या उस व्यक्ति का जिसके विरुद्ध अपराध हुआ — पूर्व या पश्चात आचरण, अगर वह आचरण विवाद के तथ्य को प्रभावित करता हो या उससे प्रभावित होता हो।"
+    },
+    {
+     "en": "Motive answers 'why', not 'who'. A proved motive strengthens a circumstantial chain, but motive alone can never convict; and where direct evidence is clear and trustworthy, failure to prove motive does not by itself destroy the prosecution case. Both halves of that sentence matter in argument.",
+     "hi": "हेतु 'क्यों' का जवाब देता है, 'कौन' का नहीं। साबित हेतु परिस्थितिजन्य कड़ी को मज़बूत करता है, लेकिन अकेला हेतु कभी दोषसिद्ध नहीं कर सकता; और जहाँ प्रत्यक्ष साक्ष्य साफ़ और भरोसेमंद हो, वहाँ हेतु साबित न होना अपने आप अभियोजन का मामला नहीं गिराता। बहस में इस वाक्य के दोनों हिस्से महत्वपूर्ण हैं।"
+    },
+    {
+     "en": "Preparation is the arranging of means — buying the poison, procuring the weapon, watching the victim's routine. Preparation by itself is generally not punishable, but as evidence it is powerful: it connects the accused to the act before the act happens. Keep it distinct from attempt, which begins when execution starts.",
+     "hi": "तैयारी साधन जुटाना है — ज़हर खरीदना, हथियार हासिल करना, पीड़ित की दिनचर्या देखना। तैयारी अपने आप में आमतौर पर दंडनीय नहीं है, लेकिन साक्ष्य के रूप में यह शक्तिशाली है: यह अभियुक्त को कार्य होने से पहले ही कार्य से जोड़ देती है। इसे प्रयास से अलग रखो, जो तब शुरू होता है जब कार्य का निष्पादन शुरू हो।"
+    },
+    {
+     "en": "Subsequent conduct is the part students underuse: absconding, hiding the weapon, washing blood-stained clothes, giving a false explanation, or suddenly selling the stolen property. Each is relevant under Sec 6 — but absconding alone is a weak circumstance, because an innocent person may also run from fear of the police.",
+     "hi": "पश्चात आचरण वह हिस्सा है जिसका छात्र कम उपयोग करते हैं: फ़रार होना, हथियार छिपाना, खून से सने कपड़े धोना, झूठा स्पष्टीकरण देना, या अचानक चोरी की संपत्ति बेच देना। हर एक धारा 6 के तहत सुसंगत है — लेकिन अकेला फ़रार होना कमज़ोर परिस्थिति है, क्योंकि निर्दोष व्यक्ति भी पुलिस के डर से भाग सकता है।"
+    },
+    {
+     "en": "One caution from the section itself: statements are not 'conduct' unless they accompany and explain an act. A bare statement does not become relevant just by calling it conduct. But a statement made to a person, or in his presence and hearing, which affects his conduct, is relevant — that is how a complaint made to the victim's face can come in.",
+     "hi": "धारा की अपनी एक सावधानी: कथन 'आचरण' नहीं होते, जब तक वे किसी कार्य के साथ हों और उसे स्पष्ट न करें। कोई कोरा कथन सिर्फ़ उसे आचरण कह देने से सुसंगत नहीं हो जाता। लेकिन किसी व्यक्ति से, या उसकी उपस्थिति और सुनने में दिया गया कथन, जो उसके आचरण को प्रभावित करे, सुसंगत है — इसी तरह पीड़ित के सामने की गई शिकायत साक्ष्य में आ सकती है।"
+    }
+   ]
   }
  ],
  "cpc": [
@@ -6037,6 +6157,36 @@
     "en": "Temporary Injunction — Detailed Study (Order XXXIX CPC)",
     "hi": "अस्थायी निषेधाज्ञा — विस्तृत अध्ययन (आदेश XXXIX CPC)"
    }
+  },
+  {
+   "title": {
+    "en": "Admissions & Judgment on Admissions (Order XII CPC)",
+    "hi": "स्वीकृतियाँ व स्वीकृति पर निर्णय (आदेश XII CPC)"
+   },
+   "sections": "Order XII Rules 1-6 CPC; Sec 53-58 BSA (admissions in civil cases)",
+   "cases": "Uttam Singh Duggal & Co. Ltd. v. United Bank of India (2000); Charanjit Lal Mehra v. Kamal Saroj Mahajan (2005)",
+   "points": [
+    {
+     "en": "Order XII CPC lets a party call on the other side to admit facts or documents, so that what is not really in dispute need not be proved at trial. A notice to admit facts under Rule 4, and to admit documents under Rule 2, are small tools that can shorten a civil suit a great deal.",
+     "hi": "आदेश XII CPC किसी पक्ष को दूसरे पक्ष से तथ्य या दस्तावेज़ स्वीकार करने को कहने देता है, ताकि जो असल में विवाद में नहीं है उसे विचारण में साबित न करना पड़े। नियम 4 के तहत तथ्य स्वीकार करने का नोटिस, और नियम 2 के तहत दस्तावेज़ स्वीकार करने का नोटिस, छोटे साधन हैं जो दीवानी मुकदमे को बहुत छोटा कर सकते हैं।"
+    },
+    {
+     "en": "The strongest provision is Rule 6: where admissions of fact have been made, in the pleadings or otherwise, the court may at any stage of the suit, on a party's application or on its own motion, make such order or give such judgment as it thinks fit having regard to those admissions. The suit can end, wholly or partly, without a full trial.",
+     "hi": "सबसे मज़बूत प्रावधान नियम 6 है: जहाँ तथ्यों की स्वीकृतियाँ की गई हों, अभिवचनों में या अन्यथा, वहाँ न्यायालय मुकदमे के किसी भी चरण में, किसी पक्ष के आवेदन पर या स्वप्रेरणा से, उन स्वीकृतियों को ध्यान में रखकर ऐसा आदेश दे सकता है या ऐसा निर्णय सुना सकता है जो वह उचित समझे। मुकदमा, पूरा या आंशिक, पूर्ण विचारण के बिना खत्म हो सकता है।"
+    },
+    {
+     "en": "But the admission must be clear, unambiguous and unconditional. A vague line in the written statement, an admission coupled with a condition, or a statement that needs explanation will not support a Rule 6 judgment. Courts read the pleading as a whole — one helpful sentence torn out of context is not an admission.",
+     "hi": "लेकिन स्वीकृति साफ़, असंदिग्ध और बिना शर्त होनी चाहिए। लिखित कथन की कोई अस्पष्ट पंक्ति, शर्त के साथ जुड़ी स्वीकृति, या स्पष्टीकरण माँगने वाला कथन नियम 6 के निर्णय का आधार नहीं बनेगा। न्यायालय अभिवचन को पूरा पढ़ते हैं — संदर्भ से तोड़ी गई एक सहायक पंक्ति स्वीकृति नहीं होती।"
+    },
+    {
+     "en": "Admissions can come from more places than the written statement: replies to notices, letters, emails, statements in earlier proceedings, or answers to interrogatories. That is why the pre-suit correspondence file matters — a careless reply to a legal notice often becomes the other side's best exhibit.",
+     "hi": "स्वीकृतियाँ लिखित कथन से अधिक जगहों से आ सकती हैं: नोटिसों के जवाब, पत्र, ईमेल, पहले की कार्यवाहियों में दिए कथन, या परिप्रश्नों के उत्तर। इसीलिए मुकदमे से पहले के पत्र-व्यवहार की फाइल महत्वपूर्ण है — कानूनी नोटिस का लापरवाह जवाब अक्सर दूसरे पक्ष का सबसे अच्छा प्रदर्श बन जाता है।"
+    },
+    {
+     "en": "For the defendant, the lesson is defensive drafting: deny specifically what is false, admit only what is truly undeniable, and never leave a material allegation unanswered, because an evasive or silent pleading can be treated as an admission. For the plaintiff, Rule 6 is worth trying early — even a partial judgment narrows the trial.",
+     "hi": "प्रतिवादी के लिए सबक रक्षात्मक प्रारूपण है: जो झूठ है उसका विशेष रूप से खंडन करो, सिर्फ़ वही स्वीकार करो जो सचमुच इनकार के योग्य नहीं, और किसी महत्वपूर्ण आरोप को अनुत्तरित मत छोड़ो, क्योंकि टालमटोल वाला या मौन अभिवचन स्वीकृति माना जा सकता है। वादी के लिए नियम 6 जल्दी आज़माने योग्य है — आंशिक निर्णय भी विचारण को संकरा कर देता है।"
+    }
+   ]
   }
  ],
  "majorActs": [
@@ -7527,6 +7677,36 @@
     "en": "Wildlife (Protection) Act, 1972 — Key Provisions",
     "hi": "वन्य जीव (संरक्षण) अधिनियम, 1972 — मुख्य प्रावधान"
    }
+  },
+  {
+   "title": {
+    "en": "Registration Act, 1908 — Compulsory Registration & Effect of Non-Registration",
+    "hi": "रजिस्ट्रीकरण अधिनियम, 1908 — अनिवार्य रजिस्ट्रीकरण व अरजिस्ट्रीकरण का प्रभाव"
+   },
+   "sections": "Sec 17, 23, 49 Registration Act, 1908; Sec 54 Transfer of Property Act, 1882",
+   "cases": "Suraj Lamp & Industries (P) Ltd. v. State of Haryana (2012); K.B. Saha & Sons (P) Ltd. v. Development Consultant Ltd. (2008)",
+   "points": [
+    {
+     "en": "Sec 17 of the Registration Act lists documents that must be registered. The ones a district-court lawyer meets daily: gift deeds of immovable property, and non-testamentary instruments that create, declare, assign, limit or extinguish a right in immovable property worth one hundred rupees or more — in practice, every sale deed of land or a house.",
+     "hi": "रजिस्ट्रीकरण अधिनियम की धारा 17 उन दस्तावेज़ों की सूची देती है जिनका रजिस्ट्रीकरण अनिवार्य है। जिला न्यायालय के वकील को रोज़ मिलने वाले ये हैं: अचल संपत्ति के दान-पत्र, और ऐसे गैर-वसीयती लिखत जो सौ रुपये या अधिक मूल्य की अचल संपत्ति में अधिकार बनाते, घोषित करते, सौंपते, सीमित करते या समाप्त करते हैं — व्यवहार में, ज़मीन या मकान का हर विक्रय-पत्र।"
+    },
+    {
+     "en": "Leases are the other trap: a lease of immovable property for a term exceeding one year, or reserving a yearly rent, needs registration. A so-called eleven-month rent agreement is popular precisely because it stays outside this rule — but if the real arrangement is longer, calling it eleven months will not save it.",
+     "hi": "पट्टे दूसरा जाल हैं: एक वर्ष से अधिक अवधि के लिए, या वार्षिक किराया आरक्षित करने वाला अचल संपत्ति का पट्टा रजिस्ट्रीकरण माँगता है। तथाकथित ग्यारह-महीने का किराया करार ठीक इसीलिए लोकप्रिय है क्योंकि वह इस नियम से बाहर रहता है — लेकिन अगर असली व्यवस्था लंबी है, तो उसे ग्यारह महीने कह देने से वह नहीं बचेगा।"
+    },
+    {
+     "en": "Timing matters too. Under Sec 23, a document must generally be presented for registration within four months of its execution. Miss that window and the document may become incapable of registration, however genuine the transaction was — advise clients to register at once, not 'when needed'.",
+     "hi": "समय भी महत्वपूर्ण है। धारा 23 के तहत दस्तावेज़ आमतौर पर उसके निष्पादन के चार महीनों के भीतर रजिस्ट्रीकरण के लिए प्रस्तुत करना होता है। वह अवधि चूक जाओ तो दस्तावेज़ रजिस्ट्रीकरण के अयोग्य हो सकता है, लेन-देन कितना भी सच्चा क्यों न रहा हो — मुवक्किलों को सलाह दो कि तुरंत रजिस्ट्री कराएँ, 'जब ज़रूरत पड़े तब' नहीं।"
+    },
+    {
+     "en": "Sec 49 states the consequence of not registering a compulsorily registrable document: it does not affect the immovable property, and it cannot be received as evidence of the transaction. Two narrow doors remain open — it may be used as evidence of a contract in a suit for specific performance, or for a collateral purpose, such as proving the nature of possession.",
+     "hi": "धारा 49 अनिवार्य रूप से रजिस्ट्रीकरण योग्य दस्तावेज़ का रजिस्ट्रीकरण न कराने का परिणाम बताती है: वह अचल संपत्ति को प्रभावित नहीं करता, और लेन-देन के साक्ष्य के रूप में ग्रहण नहीं किया जा सकता। दो संकीर्ण दरवाज़े खुले रहते हैं — वह विशिष्ट पालन के मुकदमे में संविदा के साक्ष्य के रूप में, या संपार्श्विक प्रयोजन के लिए, जैसे कब्ज़े की प्रकृति साबित करने के लिए, उपयोग हो सकता है।"
+    },
+    {
+     "en": "Remember Suraj Lamp: a sale through an agreement to sell, general power of attorney and will — the famous 'GPA sale' — does not transfer title. Title in immovable property passes only by a registered sale deed. Whenever a client brings a GPA set and calls himself the owner, this is the first correction to make.",
+     "hi": "सूरज लैम्प याद रखो: विक्रय करार, सामान्य मुख्तारनामा और वसीयत के ज़रिए बिक्री — प्रसिद्ध 'GPA बिक्री' — स्वामित्व अंतरित नहीं करती। अचल संपत्ति में स्वामित्व सिर्फ़ रजिस्ट्रीकृत विक्रय-पत्र से जाता है। जब भी कोई मुवक्किल GPA सेट लाकर खुद को मालिक कहे, यही पहला सुधार करना है।"
+    }
+   ]
   }
  ],
  "constitution": [
