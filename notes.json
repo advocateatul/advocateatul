@@ -4620,7 +4620,7 @@
     "hi": "हेतु, तैयारी व आचरण (धारा 6 BSA)"
    },
    "sections": "Sec 6 BSA (old Sec 8 Indian Evidence Act); Sec 4-5 BSA (same transaction; occasion, cause or effect)",
-   "cases": "Mulakh Raj v. Satish Kumar (1992); State (Delhi Admn.) v. Pali Ram (1979)",
+   "cases": "Mulakh Raj v. Satish Kumar, (1992) 3 SCC 43; State (Delhi Admn.) v. Pali Ram, (1979) 2 SCC 158",
    "points": [
     {
      "en": "Sec 6 BSA opens three doors at once: any fact showing a motive for the offence, any fact showing preparation for it, and the previous or subsequent conduct of a party — or of the person against whom the offence was committed — if that conduct influences or is influenced by a fact in issue.",
@@ -4651,8 +4651,8 @@
     "en": "Jurisdiction of Civil Courts (Sec 9, 15-25)",
     "hi": "दीवानी न्यायालयों का क्षेत्राधिकार (धारा 9, 15-25)"
    },
-   "sections": "Sec 9 (jurisdiction), Sec 15-20 (place of suing), Sec 21-21A (objections)",
-   "cases": "Dhulabhai v. State of MP (jurisdiction exclusion test)",
+   "sections": "Sec 9 (jurisdiction), Sec 15-20 (place of suing), Sec 21-21A (objections), Sec 22-25 (transfer of suits)",
+   "cases": "Dhulabhai v. State of M.P., AIR 1969 SC 78 (jurisdiction exclusion test)",
    "points": [
     {
      "en": "Section 9 is the starting point: a civil court can hear any suit of a civil nature. The only exception is when a law bars it expressly or by necessary implication — and if there is doubt, the court leans towards having jurisdiction, not away from it.",
@@ -4673,6 +4673,10 @@
     {
      "en": "If you think the court lacks jurisdiction, say so at the very start — do not wait. Once issues are settled and the case has moved on, an appellate court will not disturb it unless there has actually been a failure of justice.",
      "hi": "कोर्ट को हक़ नहीं है, ये बात सबसे पहले ही उठानी होती है, बाद में नहीं। एक बार वादपद तय हो गए और मामला आगे बढ़ गया, तो अपील वाली कोर्ट तभी दख़ल देगी जब सच में न्याय में गड़बड़ हुई हो।"
+    },
+    {
+     "en": "Transfer of a suit is Sec 22-25: where two or more courts can try it, the defendant may seek transfer to another competent court (Sec 22-23); the District Court and the High Court have the general power to transfer or withdraw a suit (Sec 24); and the Supreme Court can transfer a case from one State to another where it is expedient for the ends of justice (Sec 25).",
+     "hi": "वाद का अंतरण धारा 22-25 में है: जहाँ दो या अधिक न्यायालय विचारण कर सकते हों, वहाँ प्रतिवादी अन्य सक्षम न्यायालय में अंतरण माँग सकता है (धारा 22-23); ज़िला न्यायालय और उच्च न्यायालय को वाद अंतरित या वापस लेने की सामान्य शक्ति है (धारा 24); और सर्वोच्च न्यायालय न्याय के उद्देश्यों हेतु समीचीन होने पर मामला एक राज्य से दूसरे राज्य में अंतरित कर सकता है (धारा 25)।"
     }
    ]
   },
@@ -4682,7 +4686,7 @@
     "hi": "प्राङ्न्याय (धारा 11)"
    },
    "sections": "Sec 11 CPC",
-   "cases": "Satyadhyan Ghosal v. Deorajin Debi; Daryao v. State of UP (writ res judicata)",
+   "cases": "Satyadhyan Ghosal v. Deorajin Debi, AIR 1960 SC 941; Daryao v. State of U.P., AIR 1961 SC 1457 (writ res judicata)",
    "points": [
     {
      "en": "Res judicata means one simple thing: you cannot re-litigate what has already been decided. If the same issue, between the same parties, was finally decided by a competent court in an earlier suit, no court will try it again.",
