@@ -3006,9 +3006,10 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
     if (e && e.detail === "handwrittenNotesData" && journeyDoc) render(journeyDoc);
   });
   /* Password lock (2026-12-14, Atul: Journey sirf wohi padh sake). Password
-     verified server-side by the proxy /docs endpoint (same as the old
-     Documents gate); no password or hash in this file. Journey data is
-     fetched ONLY after unlock. Unlock remembered in sessionStorage only. */
+     verified server-side by the proxy /journey endpoint (same password as
+     the old Documents gate); no password or hash in this file. Journey
+     data lives ONLY on the server (KV) and is returned after unlock;
+     cached in sessionStorage only. */
   var LOCK_KEY = "akl-journey-unlocked";
   var lockBox = document.getElementById("llJourneyLock");
   var gateForm = document.getElementById("llJourneyGateForm");
@@ -3017,12 +3018,21 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
   var lockBtn = document.getElementById("llJourneyLockBtn");
   var journeyList = document.getElementById("llJourneyList");
   var journeyLoaded = false;
+  function applyJourneyData(bundle) {
+    if (!bundle || !bundle.journey) return false;
+    window.LL_JOURNEY_DETAIL = bundle.detail || null;
+    try { if (window.akLoad) window.akLoad("handwrittenNotesData"); } catch (e) {}
+    renderAndRefresh(bundle.journey);
+    return true;
+  }
   function loadJourney() {
     if (journeyLoaded) return;
-    journeyLoaded = true;
-    try { if (window.akLoad) window.akLoad("handwrittenNotesData"); } catch (e) {}
-    fetch("journey_detail.json").then(function (r) { return r.json(); }).then(function (d) { window.LL_JOURNEY_DETAIL = d; if (journeyDoc) render(journeyDoc); }).catch(function () {});
-    fetch("journey.json").then(function (r) { return r.json(); }).then(renderAndRefresh).catch(function () { journeyLoaded = false; });
+    var cached = null;
+    try { cached = window.sessionStorage.getItem("akl-journey-data"); } catch (e) {}
+    if (cached) {
+      try { if (applyJourneyData(JSON.parse(cached))) { journeyLoaded = true; return; } } catch (e) {}
+    }
+    showLocked();
   }
   function showUnlocked() {
     if (lockBox) lockBox.hidden = true;
@@ -3039,13 +3049,13 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
     if (lockBox) lockBox.hidden = false;
     if (gateInput) gateInput.value = "";
     if (gateMsg) gateMsg.textContent = "";
-    try { window.sessionStorage.removeItem(LOCK_KEY); } catch (e) {}
+    try { window.sessionStorage.removeItem(LOCK_KEY); window.sessionStorage.removeItem("akl-journey-data"); } catch (e) {}
   }
   if (lockBtn) lockBtn.addEventListener("click", showLocked);
   if (gateForm) gateForm.addEventListener("submit", function (event) {
     event.preventDefault();
     if (gateMsg) gateMsg.textContent = "Check ho raha hai… · Checking…";
-    fetch("https://lawassist-proxy.atul40874.workers.dev/docs", {
+    fetch("https://lawassist-proxy.atul40874.workers.dev/journey", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ password: gateInput ? gateInput.value : "" })
@@ -3056,9 +3066,19 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
         return;
       }
       if (!r.ok) throw new Error("bad");
-      try { window.sessionStorage.setItem(LOCK_KEY, "1"); } catch (e) {}
-      if (gateMsg) gateMsg.textContent = "";
-      showUnlocked();
+      return r.json().then(function (bundle) {
+        if (!bundle || !bundle.journey) throw new Error("bad");
+        try {
+          window.sessionStorage.setItem(LOCK_KEY, "1");
+          window.sessionStorage.setItem("akl-journey-data", JSON.stringify(bundle));
+        } catch (e) {}
+        if (gateMsg) gateMsg.textContent = "";
+        journeyLoaded = true;
+        if (lockBox) lockBox.hidden = true;
+        if (journeyList) journeyList.hidden = false;
+        if (lockBtn) lockBtn.hidden = false;
+        applyJourneyData(bundle);
+      });
     }).catch(function () {
       if (gateMsg) gateMsg.textContent = "Abhi check nahi ho pa raha, dobara try karein. · Could not check right now, please try again.";
     });
@@ -12322,7 +12342,7 @@ function renderDocChecklist() {
            fetches the live index.html and compares this number — a higher live
            version means an update is waiting, so the refresh reloads to load it.
            Bump this (and the vNNN-rebuild comment) on every deploy. */
-        window.AK_BUILD = 216;
+        window.AK_BUILD = 217;
         initCustomPullToRefresh();
         /* Deep-link: #draft-<id> opens that draft directly */
         (function () {
@@ -17486,6 +17506,86 @@ function respond(q, sysOverride) {
   document.querySelectorAll(".live-hi-btn").forEach(function(b){
     b.addEventListener("click", function(){ window.open(b.getAttribute("data-hi-url"), "_blank", "noopener"); });
   });
+})();
+</script>
+
+<!-- Password gate for Bookmarks + Meri To-Do List (2026-12-14, Atul) -->
+<style>
+#akGateModal[hidden]{display:none!important}
+.ak-gate-card{max-width:420px;width:calc(100% - 32px);text-align:center}
+.ak-gate-card input{width:100%;box-sizing:border-box;padding:12px;border:1px solid #d1d5db;border-radius:10px;font:inherit;margin:12px 0}
+.ak-gate-card button[type=submit]{width:100%;padding:12px;border:none;border-radius:10px;background:#1e1e1e;color:#F5F5F5;font:inherit;font-weight:700;cursor:pointer}
+#akGateMsg{min-height:1.4em;font-size:.9rem;color:#b91c1c}
+</style>
+<div id="akGateModal" class="auth-modal" hidden>
+  <div class="auth-card ak-gate-card" role="dialog" aria-modal="true" aria-labelledby="akGateTitle">
+    <button type="button" class="auth-close" id="akGateClose" aria-label="Close">&times;</button>
+    <h3 id="akGateTitle">&#128274; Sirf Advocate Atul ke liye</h3>
+    <p>Ye hissa sirf Advocate Atul ke liye hai. &middot; This section is private.</p>
+    <form id="akGateForm">
+      <input type="password" id="akGatePassword" autocomplete="current-password" placeholder="Password" aria-label="Password">
+      <div id="akGateMsg" role="status"></div>
+      <button type="submit">Kholo &middot; Unlock</button>
+    </form>
+  </div>
+</div>
+<script>
+(function () {
+  "use strict";
+  var pending = null;
+  function unlocked() { try { return window.sessionStorage.getItem("akl-journey-unlocked") === "1"; } catch (e) { return false; } }
+  function modal() { return document.getElementById("akGateModal"); }
+  function show(action) {
+    pending = action;
+    var m = modal(); if (m) m.hidden = false;
+    var inp = document.getElementById("akGatePassword");
+    if (inp) { inp.value = ""; setTimeout(function () { inp.focus(); }, 50); }
+    var msg = document.getElementById("akGateMsg"); if (msg) msg.textContent = "";
+  }
+  function hide() { var m = modal(); if (m) m.hidden = true; pending = null; }
+  var form = document.getElementById("akGateForm");
+  if (form) form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var inp = document.getElementById("akGatePassword");
+    var msg = document.getElementById("akGateMsg");
+    if (msg) msg.textContent = "Check ho raha hai\u2026 \u00b7 Checking\u2026";
+    fetch("https://lawassist-proxy.atul40874.workers.dev/docs", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ password: inp ? inp.value : "" })
+    }).then(function (r) {
+      if (r.status === 403) {
+        if (msg) msg.textContent = "Galat password hai, dobara try karein. \u00b7 Incorrect password.";
+        if (inp) inp.select();
+        return;
+      }
+      if (!r.ok) throw new Error("bad");
+      try { window.sessionStorage.setItem("akl-journey-unlocked", "1"); } catch (e) {}
+      var action = pending; hide();
+      if (action) action();
+    }).catch(function () {
+      if (msg) msg.textContent = "Abhi check nahi ho pa raha, dobara try karein. \u00b7 Could not check right now.";
+    });
+  });
+  var close = document.getElementById("akGateClose");
+  if (close) close.addEventListener("click", hide);
+  document.addEventListener("click", function (ev) {
+    if (unlocked()) return;
+    var node = ev.target;
+    if (!node || !node.closest) return;
+    var bm = node.closest("#navBookmarksBtn");
+    if (bm) {
+      ev.preventDefault(); ev.stopPropagation();
+      show(function () { bm.click(); });
+      return;
+    }
+    var a = node.closest("a[href*='to-do-list']");
+    if (a) {
+      ev.preventDefault(); ev.stopPropagation();
+      var href = a.href;
+      show(function () { window.open(href, "_blank", "noopener"); });
+    }
+  }, true);
 })();
 </script>
 </body>
