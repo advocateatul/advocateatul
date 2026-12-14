@@ -2824,6 +2824,18 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
   .ll-journey-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
   .ll-journey-links button { cursor: pointer; background: transparent; border: 1px solid rgba(0,0,0,.35); border-radius: 999px; padding: 6px 14px; font: inherit; font-size: .85rem; }
   .ll-journey-secs { font-size: .78rem; opacity: .65; }
+  .ll-journey-lock { border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 22px 20px; background: #f9fcff; text-align: center; }
+  html[data-theme="dark"] .ll-journey-lock { background: #000418; }
+  .ll-journey-lock h3 { margin: 0 0 8px; font-size: 1.05rem; }
+  .ll-journey-lock p { font-size: .9rem; line-height: 1.65; color: var(--muted, #555); margin: 0 0 14px; }
+  html[data-theme="dark"] .ll-journey-lock p { color: #c9cdd6; }
+  .ll-journey-gate-form { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .ll-journey-gate-form input { font: inherit; font-size: 1rem; padding: 10px 14px; border: 1px solid rgba(0,0,0,.35); border-radius: 999px; min-width: 0; flex: 1 1 200px; max-width: 320px; background: transparent; color: inherit; }
+  html[data-theme="dark"] .ll-journey-gate-form input { border-color: rgba(255,255,255,.4); }
+  .ll-journey-gate-form button, .ll-journey-lock-btn { cursor: pointer; font: inherit; font-size: .95rem; padding: 10px 22px; border-radius: 999px; border: 1px solid rgba(0,0,0,.35); background: #1e1e1e; color: #F5F5F5; }
+  html[data-theme="dark"] .ll-journey-gate-form button, html[data-theme="dark"] .ll-journey-lock-btn { background: #f9fcff; color: #222; border-color: rgba(255,255,255,.4); }
+  .ll-journey-gate-msg { min-height: 1.4em; margin: 12px 0 0 !important; }
+  .ll-journey-lock-btn { margin: 0 0 14px; }
 </style>
 <section class="library" id="ll-journey" aria-labelledby="ll-journey-title">
   <div class="shell">
@@ -2834,9 +2846,18 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
       </div>
       <p>From FIR to appeal, each step links only to notes, judgements and drafts verified for that step. Steps with no verified link show no link. · FIR से अपील तक, हर चरण केवल उसी चरण के लिए सत्यापित नोट्स, निर्णयों और प्रारूपों से जुड़ता है। जिस चरण का कोई सत्यापित लिंक नहीं है, वहाँ कोई लिंक नहीं दिखता।</p>
     </div>
-    <ol class="ll-journey-list reveal" id="llJourneyList">
-      <li>Loading… / लोड हो रहा है…</li>
-    </ol>
+    <div class="ll-journey-lock reveal" id="llJourneyLock">
+      <h3>🔒 Ye hissa sirf Advocate Atul ke liye hai · This section is private</h3>
+      <p>Password daalkar kholein. · Enter the password to open.</p>
+      <form class="ll-journey-gate-form" id="llJourneyGateForm">
+        <label for="llJourneyPassword" style="position:absolute;left:-9999px">Password · पासवर्ड</label>
+        <input id="llJourneyPassword" type="password" autocomplete="current-password" placeholder="Password · पासवर्ड" required />
+        <button type="submit">🔓 Unlock · खोलें</button>
+      </form>
+      <p class="ll-journey-gate-msg" id="llJourneyGateMsg" aria-live="polite"></p>
+    </div>
+    <button type="button" class="ll-journey-lock-btn" id="llJourneyLockBtn" hidden>🔒 Lock · ताला लगाएँ</button>
+    <ol class="ll-journey-list reveal" id="llJourneyList" hidden></ol>
   </div>
 </section>
 <script>
@@ -2981,13 +3002,70 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
   /* Note labels come from loaded notes data; refresh them once it arrives. */
   var journeyDoc = null;
   function renderAndRefresh(doc) { journeyDoc = doc; render(doc); }
-  try { if (window.akLoad) window.akLoad("handwrittenNotesData"); } catch (e) {}
   document.addEventListener("ak-data", function (e) {
     if (e && e.detail === "handwrittenNotesData" && journeyDoc) render(journeyDoc);
   });
-  if (window.LL_JOURNEY) { renderAndRefresh(window.LL_JOURNEY); return; }
-  fetch("journey_detail.json").then(function (r) { return r.json(); }).then(function (d) { window.LL_JOURNEY_DETAIL = d; if (journeyDoc) render(journeyDoc); }).catch(function () {});
-  fetch("journey.json").then(function (r) { return r.json(); }).then(renderAndRefresh).catch(function () { /* no data: loading line stays, nothing guessed */ });
+  /* Password lock (2026-12-14, Atul: Journey sirf wohi padh sake). Password
+     verified server-side by the proxy /docs endpoint (same as the old
+     Documents gate); no password or hash in this file. Journey data is
+     fetched ONLY after unlock. Unlock remembered in sessionStorage only. */
+  var LOCK_KEY = "akl-journey-unlocked";
+  var lockBox = document.getElementById("llJourneyLock");
+  var gateForm = document.getElementById("llJourneyGateForm");
+  var gateInput = document.getElementById("llJourneyPassword");
+  var gateMsg = document.getElementById("llJourneyGateMsg");
+  var lockBtn = document.getElementById("llJourneyLockBtn");
+  var journeyList = document.getElementById("llJourneyList");
+  var journeyLoaded = false;
+  function loadJourney() {
+    if (journeyLoaded) return;
+    journeyLoaded = true;
+    try { if (window.akLoad) window.akLoad("handwrittenNotesData"); } catch (e) {}
+    fetch("journey_detail.json").then(function (r) { return r.json(); }).then(function (d) { window.LL_JOURNEY_DETAIL = d; if (journeyDoc) render(journeyDoc); }).catch(function () {});
+    fetch("journey.json").then(function (r) { return r.json(); }).then(renderAndRefresh).catch(function () { journeyLoaded = false; });
+  }
+  function showUnlocked() {
+    if (lockBox) lockBox.hidden = true;
+    if (journeyList) journeyList.hidden = false;
+    if (lockBtn) lockBtn.hidden = false;
+    loadJourney();
+  }
+  function showLocked() {
+    journeyDoc = null;
+    journeyLoaded = false;
+    window.LL_JOURNEY_DETAIL = null;
+    if (journeyList) { journeyList.innerHTML = ""; journeyList.hidden = true; }
+    if (lockBtn) lockBtn.hidden = true;
+    if (lockBox) lockBox.hidden = false;
+    if (gateInput) gateInput.value = "";
+    if (gateMsg) gateMsg.textContent = "";
+    try { window.sessionStorage.removeItem(LOCK_KEY); } catch (e) {}
+  }
+  if (lockBtn) lockBtn.addEventListener("click", showLocked);
+  if (gateForm) gateForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (gateMsg) gateMsg.textContent = "Check ho raha hai… · Checking…";
+    fetch("https://lawassist-proxy.atul40874.workers.dev/docs", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ password: gateInput ? gateInput.value : "" })
+    }).then(function (r) {
+      if (r.status === 403) {
+        if (gateMsg) gateMsg.textContent = "Galat password hai, dobara try karein. · Incorrect password, please try again.";
+        if (gateInput) gateInput.select();
+        return;
+      }
+      if (!r.ok) throw new Error("bad");
+      try { window.sessionStorage.setItem(LOCK_KEY, "1"); } catch (e) {}
+      if (gateMsg) gateMsg.textContent = "";
+      showUnlocked();
+    }).catch(function () {
+      if (gateMsg) gateMsg.textContent = "Abhi check nahi ho pa raha, dobara try karein. · Could not check right now, please try again.";
+    });
+  });
+  var wasUnlocked = false;
+  try { wasUnlocked = window.sessionStorage.getItem(LOCK_KEY) === "1"; } catch (e) {}
+  if (wasUnlocked) showUnlocked();
 })();
 </script>
 <!-- ================= END CRIMINAL-CASE JOURNEY TIMELINE ================= -->
@@ -12244,7 +12322,7 @@ function renderDocChecklist() {
            fetches the live index.html and compares this number — a higher live
            version means an update is waiting, so the refresh reloads to load it.
            Bump this (and the vNNN-rebuild comment) on every deploy. */
-        window.AK_BUILD = 215;
+        window.AK_BUILD = 216;
         initCustomPullToRefresh();
         /* Deep-link: #draft-<id> opens that draft directly */
         (function () {
@@ -17288,7 +17366,7 @@ function respond(q, sysOverride) {
 (function () {
   if (window.__akCollapseDone) return;
   window.__akCollapseDone = true;
-  var TARGETS = ['practice', 'ecourts-help', 'library', 'knowledge', 'citizen-rights', 'bail-ref', 'bail-types', 'paper-decoder', 'arrest-timeline', 'sessions-trial', 'other-trials', 'deadline-calc', 'drafts', 'doc-checklist', 'exam-prep', 'notes', 'vocabulary', 'll-journey', 'faq'];
+  var TARGETS = ['practice', 'ecourts-help', 'library', 'knowledge', 'citizen-rights', 'bail-ref', 'bail-types', 'paper-decoder', 'arrest-timeline', 'sessions-trial', 'other-trials', 'deadline-calc', 'drafts', 'doc-checklist', 'exam-prep', 'notes', 'vocabulary', 'faq'];
   var SHOW = '▼ Show content · सामग्री दिखाएँ';
   var HIDE = '▲ Hide content · सामग्री छिपाएँ';
   var saved = {};
