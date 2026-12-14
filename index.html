@@ -1819,6 +1819,7 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
             <a href="#vocabulary" role="menuitem" data-i18n="navVocab">📖 Legal Vocabulary</a>
             <button type="button" id="requestBtn" role="menuitem" data-i18n="navRequest">📝 Request a Draft</button>
             <a href="https://muse.ai/s/to-do-list-wxz6xqognxvxd8i/oJH2ou4SnljBj51nJ_W-ZEkEOJnfNMs6gx1-9ekhr1o" target="_blank" rel="noopener" role="menuitem">✅ Meri To-Do List · मेरी टू-डू लिस्ट</a>
+            <a href="#mere-liye" role="menuitem">🔒 Mere Liye · मेरे लिए</a>
             <button type="button" id="installAppBtn" role="menuitem" data-i18n="navInstall" hidden>📲 Install App</button>
             <button type="button" id="navSettingsBtn" role="menuitem"><span id="navSettingsLabel">⚙️ Settings</span><span id="navUpdateDot" class="set-dot" hidden></span></button>
             <div class="nav-more-sep" role="separator"></div>
@@ -3155,6 +3156,249 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
 </div>
       </div>
     </section>
+
+
+    <!-- Mere Liye private section (2026-12-15, Atul): FAQ, Draft Guide, Bail Checker + Classification, Useful Links, Legal Dictionary, Courts — password-gated, not public. -->
+    <section class="draft-guide" id="mere-liye" aria-labelledby="mere-liye-title">
+      <div class="shell">
+        <div class="draft-guide-head reveal">
+          <div>
+            <p class="kicker">Private · निजी</p>
+            <h2 id="mere-liye-title">🔒 Mere Liye · मेरे लिए</h2>
+          </div>
+          <p>Ye hissa sirf Advocate Atul ke liye hai. · This section is private.</p>
+        </div>
+        <div class="ll-journey-lock" id="mlLock">
+          <h3>🔒 Ye hissa sirf Advocate Atul ke liye hai · This section is private</h3>
+          <p>Password daalkar kholein. · Enter the password to open.</p>
+          <form class="ll-journey-gate-form" id="mlGateForm">
+            <label for="mlPassword" style="position:absolute;left:-9999px">Password · पासवर्ड</label>
+            <input id="mlPassword" type="password" autocomplete="current-password" placeholder="Password · पासवर्ड" required />
+            <button type="submit">🔓 Unlock · खोलें</button>
+          </form>
+          <p class="ll-journey-gate-msg" id="mlGateMsg" aria-live="polite"></p>
+        </div>
+        <button type="button" class="ll-journey-lock-btn" id="mlLockBtn" hidden>🔒 Lock · ताला लगाएँ</button>
+        <div id="mlContent" hidden></div>
+        <template id="mlTemplate">
+          <div class="ml-block" id="mlFaqBlock">
+            <h3>❓ FAQ · अक्सर पूछे जाने वाले सवाल</h3>
+            <div class="section-search" role="search"><input type="search" id="mlFaqSearch" placeholder="Search a question… / सवाल खोजें…" aria-label="Search questions" autocomplete="off" /></div>
+            <p class="drafts-note" id="mlFaqCount"></p>
+            <div id="mlFaqList"></div>
+          </div>
+          <div class="ml-block" id="mlDraftGuideBlock">
+            <h3>📋 Draft Guide · ड्राफ्ट गाइड</h3>
+            <div class="section-search" role="search"><input type="search" id="mlDraftGuideSearch" placeholder="Search the guide… / गाइड खोजें…" aria-label="Search Draft Guide" autocomplete="off" /></div>
+            <p class="drafts-note" id="mlDraftGuideCount"></p>
+            <div class="guide-grid" id="mlDraftGuideGrid"></div>
+          </div>
+          <div class="ml-block" id="mlBailBlock">
+            <h3>🔓 Bail Checker · ज़मानत जाँच — Will I Get Bail? · ज़मानत मिलेगी या नहीं?</h3>
+            <div class="section-search" role="group" aria-label="Bail checker"><select id="mlBailSelect" aria-label="Choose section" style="flex:1 1 auto;min-width:0;width:100%;max-width:100%;height:42px;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:0 12px;font:500 .85rem var(--sans);border-radius:999px;outline:none"></select></div>
+            <div id="mlBailResult"></div>
+            <h4>⚖️ Classification of Offences · अपराधों का वर्गीकरण</h4>
+            <div class="section-search" role="search"><input type="search" id="mlClassifSearch" placeholder="Search section or offence… / धारा या अपराध खोजें…" aria-label="Search classification" autocomplete="off" /></div>
+            <p class="drafts-note" id="mlClassifCount"></p>
+            <div id="mlClassifList"></div>
+          </div>
+          <div class="ml-block" id="mlLinksBlock">
+            <h3>🔗 Useful Links · उपयोगी लिंक</h3>
+            <h3 style="margin:28px 0 10px;font-size:1.05rem;">All-India Search · पूरे भारत में खोज</h3>
+        <div class="live-bar">
+          <a class="live-btn" href="https://indiankanoon.org/" target="_blank" rel="noopener">🔍 Indian Kanoon — Search · इंडियन कानून — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://indiankanoon-org.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://indiankanoon-org.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" target="_blank" rel="noopener">🔍 Indian Kanoon — Hindi · इंडियन कानून — हिंदी</a>
+          <a class="live-btn" href="https://judgments.ecourts.gov.in" target="_blank" rel="noopener">⚖️ eCourts Judgments — Search · ई-कोर्ट निर्णय — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://judgments-ecourts-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://hindi.livelaw.in" target="_blank" rel="noopener">📰 Live Law — Hindi · लाइव लॉ — हिंदी</a>
+        </div>
+        <h3 style="margin:28px 0 10px;font-size:1.05rem;">Supreme Court · सर्वोच्च न्यायालय</h3>
+        <div class="live-bar">
+          <a class="live-btn" href="https://verdictfinder.sci.gov.in" target="_blank" rel="noopener">Supreme Court — Verdict Finder (Search) · सर्वोच्च न्यायालय — वर्डिक्ट फाइंडर (खोज)</a><button type="button" class="live-hi-btn" data-hi-url="https://verdictfinder-sci-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://www.sci.gov.in/landmark-judgment-summaries/" target="_blank" rel="noopener">Supreme Court — Landmark Summaries · सर्वोच्च न्यायालय — महत्वपूर्ण सारांश</a><button type="button" class="live-hi-btn" data-hi-url="https://www-sci-gov-in.translate.goog/landmark-judgment-summaries/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+        </div>
+        <h3 style="margin:28px 0 10px;font-size:1.05rem;">High Courts · उच्च न्यायालय</h3>
+        <div class="live-bar">
+          <a class="live-btn" href="http://elegalix.allahabadhighcourt.in/elegalix/StartWebSearch.do" target="_blank" rel="noopener">Allahabad — Search · इलाहाबाद — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://elegalix-allahabadhighcourt-in.translate.goog/elegalix/StartWebSearch.do?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://elegalix.allahabadhighcourt.in/elegalix/AllHeadLines.do" target="_blank" rel="noopener">Allahabad — List · इलाहाबाद — सूची</a><button type="button" class="live-hi-btn" data-hi-url="https://elegalix-allahabadhighcourt-in.translate.goog/elegalix/AllHeadLines.do?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://www.bombayhighcourt.nic.in/judfbench.php?auth=am9mbGFnPUomcGFnZW5vPTE=" target="_blank" rel="noopener">Bombay — List · बम्बई — सूची</a><button type="button" class="live-hi-btn" data-hi-url="https://www-bombayhighcourt-nic-in.translate.goog/judfbench.phpauth=am9mbGFnPUomcGFnZW5vPTE=&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://calcuttahighcourt.gov.in/Order-Judgments?side=P" target="_blank" rel="noopener">Calcutta — Search · कलकत्ता — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://calcuttahighcourt-gov-in.translate.goog/Order-Judgmentsside=P&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://edhcr.nic.in/" target="_blank" rel="noopener">Delhi — Search · दिल्ली — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://edhcr-nic-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://www.mhc.tn.gov.in/judis" target="_blank" rel="noopener">Madras — Search · मद्रास — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://www-mhc-tn-gov-in.translate.goog/judis?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://karnatakajudiciary.kar.nic.in/case_status.php" target="_blank" rel="noopener">Karnataka — Search · कर्नाटक — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://karnatakajudiciary-kar-nic-in.translate.goog/case_status.php?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://hckinfo.kerala.gov.in/" target="_blank" rel="noopener">Kerala — Search · केरल — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://hckinfo-kerala-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://gujarathc-casestatus.nic.in/gujarathc/NCSearch.jsp" target="_blank" rel="noopener">Gujarat — Search · गुजरात — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://gujarathc-casestatus-nic-in.translate.goog/gujarathc/NCSearch.jsp?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://gujarathighcourt.nic.in/gujaratijudgments" target="_blank" rel="noopener">Gujarat — Gujarati Judgments · गुजरात — गुजराती निर्णय</a><button type="button" class="live-hi-btn" data-hi-url="https://gujarathighcourt-nic-in.translate.goog/gujaratijudgments?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://gujarathighcourt-nic-in.translate.goog/gujaratijudgments?_x_tr_sl=gu&_x_tr_tl=hi&_x_tr_hl=hi" target="_blank" rel="noopener">Gujarat — Gujarati Judgments (Hindi) · गुजरात — गुजराती निर्णय (हिंदी में)</a>
+          <a class="live-btn" href="https://hcraj.nic.in/hcraj/repJudgments.php?estt=P" target="_blank" rel="noopener">Rajasthan — List · राजस्थान — सूची</a><button type="button" class="live-hi-btn" data-hi-url="https://hcraj-nic-in.translate.goog/hcraj/repJudgments.phpestt=P&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://highcourtchd.gov.in/" target="_blank" rel="noopener">Punjab &amp; Haryana — Court Site · पंजाब और हरियाणा — कोर्ट साइट</a><button type="button" class="live-hi-btn" data-hi-url="https://highcourtchd-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://mphc.gov.in/case-status" target="_blank" rel="noopener">Madhya Pradesh — Search · मध्य प्रदेश — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://mphc-gov-in.translate.goog/case-status?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://patnahighcourt.gov.in/" target="_blank" rel="noopener">Patna — Court Site · पटना — कोर्ट साइट</a><button type="button" class="live-hi-btn" data-hi-url="https://patnahighcourt-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://hcservices.ecourts.gov.in/" target="_blank" rel="noopener">Orissa — Search · उड़ीसा — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://hcservices-ecourts-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://indiankanoon.org/search/?formInput=Jharkhand%20High%20Court%20judgments" target="_blank" rel="noopener">Jharkhand — Indian Kanoon Search · झारखंड — इंडियन कानून खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://indiankanoon-org.translate.goog/search/formInput=Jharkhand%20High%20Court%20judgments&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://highcourt.cg.gov.in/Afr/index.php" target="_blank" rel="noopener">Chhattisgarh — List · छत्तीसगढ़ — सूची</a><button type="button" class="live-hi-btn" data-hi-url="https://highcourt-cg-gov-in.translate.goog/Afr/index.php?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://indiankanoon.org/search/?formInput=Uttarakhand%20High%20Court%20judgments" target="_blank" rel="noopener">Uttarakhand — Indian Kanoon Search · उत्तराखंड — इंडियन कानून खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://indiankanoon-org.translate.goog/search/formInput=Uttarakhand%20High%20Court%20judgments&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://hphighcourt.nic.in/" target="_blank" rel="noopener">Himachal Pradesh — Court Site · हिमाचल प्रदेश — कोर्ट साइट</a><button type="button" class="live-hi-btn" data-hi-url="https://hphighcourt-nic-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://indiankanoon.org/search/?formInput=Jammu%20Kashmir%20High%20Court%20judgments" target="_blank" rel="noopener">Jammu &amp; Kashmir and Ladakh — Indian Kanoon Search · जम्मू-कश्मीर और लद्दाख — इंडियन कानून खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://indiankanoon-org.translate.goog/search/formInput=Jammu%20Kashmir%20High%20Court%20judgments&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://ghconline.gov.in/" target="_blank" rel="noopener">Gauhati — Court Site · गुवाहाटी — कोर्ट साइट</a><button type="button" class="live-hi-btn" data-hi-url="https://ghconline-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://hcmimphal.nic.in/judgmentOption.html" target="_blank" rel="noopener">Manipur — Search · मणिपुर — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://hcmimphal-nic-in.translate.goog/judgmentOption.html?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://hcmimphal.nic.in/judgment_order_translated.html" target="_blank" rel="noopener">Manipur — Translated Orders · मणिपुर — अनुवादित आदेश</a><button type="button" class="live-hi-btn" data-hi-url="https://hcmimphal-nic-in.translate.goog/judgment_order_translated.html?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://mhcapp.meghalayahighcourt.nic.in/v2" target="_blank" rel="noopener">Meghalaya — Search · मेघालय — खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://mhcapp-meghalayahighcourt-nic-in.translate.goog/v2?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://thc.nic.in/" target="_blank" rel="noopener">Tripura — Court Site · त्रिपुरा — कोर्ट साइट</a><button type="button" class="live-hi-btn" data-hi-url="https://thc-nic-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://indiankanoon.org/search/?formInput=Telangana%20High%20Court%20judgments" target="_blank" rel="noopener">Telangana — Indian Kanoon Search · तेलंगाना — इंडियन कानून खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://indiankanoon-org.translate.goog/search/formInput=Telangana%20High%20Court%20judgments&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://aphc.gov.in/view.php" target="_blank" rel="noopener">Andhra Pradesh — Search &amp; List · आंध्र प्रदेश — खोज और सूची</a><button type="button" class="live-hi-btn" data-hi-url="https://aphc-gov-in.translate.goog/view.php?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://hcs.gov.in/hcs/" target="_blank" rel="noopener">Sikkim — List · सिक्किम — सूची</a><button type="button" class="live-hi-btn" data-hi-url="https://hcs-gov-in.translate.goog/hcs/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+        </div>
+        <h3 style="margin:28px 0 10px;font-size:1.05rem;">Tribunals · अधिकरण</h3>
+        <div class="live-bar">
+          <a class="live-btn" href="https://cgat.gov.in/" target="_blank" rel="noopener">CAT — Court Site · केंद्रीय प्रशासनिक अधिकरण — कोर्ट साइट</a><button type="button" class="live-hi-btn" data-hi-url="https://cgat-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://efiling.nclt.gov.in/casehistorybeforeloginmenutrue.drt" target="_blank" rel="noopener">NCLT — Case Search · राष्ट्रीय कंपनी विधि अधिकरण — केस खोज</a><button type="button" class="live-hi-btn" data-hi-url="https://efiling-nclt-gov-in.translate.goog/casehistorybeforeloginmenutrue.drt?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://cestat.gov.in/" target="_blank" rel="noopener">CESTAT — Court Site · सीमा शुल्क अपीलीय अधिकरण — कोर्ट साइट</a><button type="button" class="live-hi-btn" data-hi-url="https://cestat-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://itat.gov.in/judicial/tribunalorders" target="_blank" rel="noopener">ITAT — Orders · आयकर अपीलीय अधिकरण — आदेश</a><button type="button" class="live-hi-btn" data-hi-url="https://itat-gov-in.translate.goog/judicial/tribunalorders?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://www.greentribunal.gov.in/judgementOrder/zonalbenchwise" target="_blank" rel="noopener">NGT — Orders · राष्ट्रीय हरित अधिकरण — आदेश</a><button type="button" class="live-hi-btn" data-hi-url="https://www-greentribunal-gov-in.translate.goog/judgementOrder/zonalbenchwise?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+        </div>
+        <h3 style="margin:28px 0 10px;font-size:1.05rem;">Draft Formats — Outside Links · ड्राफ्ट फॉर्मेट — बाहरी लिंक</h3>
+        <div class="live-bar">
+          <a class="live-btn" href="https://www.sci.gov.in/forms/" target="_blank" rel="noopener">Supreme Court Forms · सर्वोच्च न्यायालय फॉर्म</a><button type="button" class="live-hi-btn" data-hi-url="https://www-sci-gov-in.translate.goog/forms/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://services.ecourts.gov.in/" target="_blank" rel="noopener">eCourts Forms for Advocates · ई-कोर्ट अधिवक्ता फॉर्म</a><button type="button" class="live-hi-btn" data-hi-url="https://services-ecourts-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://delhihighcourt.nic.in/web/online-forms-downloadable-forms" target="_blank" rel="noopener">Delhi HC Forms · दिल्ली उच्च न्यायालय फॉर्म</a><button type="button" class="live-hi-btn" data-hi-url="https://delhihighcourt-nic-in.translate.goog/web/online-forms-downloadable-forms?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://e-jagriti.gov.in/" target="_blank" rel="noopener">e-Jagriti (Consumer) · ई-जागृति (उपभोक्ता)</a><button type="button" class="live-hi-btn" data-hi-url="https://e-jagriti-gov-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://nalsa.gov.in/legal-aid/" target="_blank" rel="noopener">NALSA Legal Aid · नालसा विधिक सहायता</a><button type="button" class="live-hi-btn" data-hi-url="https://nalsa-gov-in.translate.goog/legal-aid/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://delhi.nalsa.gov.in/legal-aid/" target="_blank" rel="noopener">NALSA Legal Aid (Delhi) · नालसा विधिक सहायता (दिल्ली)</a><button type="button" class="live-hi-btn" data-hi-url="https://delhi-nalsa-gov-in.translate.goog/legal-aid/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://www.advocatekhoj.com/library/legalforms/formsfor/index.php?Fno=delhihighcourt.php" target="_blank" rel="noopener">AdvocateKhoj — Delhi HC Forms · एडवोकेट खोज — दिल्ली उच्च न्यायालय फॉर्म</a><button type="button" class="live-hi-btn" data-hi-url="https://www-advocatekhoj-com.translate.goog/library/legalforms/formsfor/index.phpFno=delhihighcourt.php&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://www.advocatekhoj.com/library/legalforms/uttarpradesh/index.php" target="_blank" rel="noopener">AdvocateKhoj — UP Forms · एडवोकेट खोज — उत्तर प्रदेश फॉर्म</a><button type="button" class="live-hi-btn" data-hi-url="https://www-advocatekhoj-com.translate.goog/library/legalforms/uttarpradesh/index.php?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://www.advocatekhoj.com/library/legalforms/affidavits/index.php?Fno=notices1.php" target="_blank" rel="noopener">AdvocateKhoj — Affidavits &amp; Notices · एडवोकेट खोज — शपथपत्र और नोटिस</a><button type="button" class="live-hi-btn" data-hi-url="https://www-advocatekhoj-com.translate.goog/library/legalforms/affidavits/index.phpFno=notices1.php&_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://www.aaptaxlaw.com/Legal-formats-Suits-affidavits-Criminal-Complaints-Additional-Documents.html" target="_blank" rel="noopener">Aap Tax Law Formats · आप टैक्स लॉ फॉर्मेट</a><button type="button" class="live-hi-btn" data-hi-url="https://www-aaptaxlaw-com.translate.goog/Legal-formats-Suits-affidavits-Criminal-Complaints-Additional-Documents.html?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+          <a class="live-btn" href="https://getnyay.in/" target="_blank" rel="noopener">GetNyay · गेट न्याय</a><button type="button" class="live-hi-btn" data-hi-url="https://getnyay-in.translate.goog/?_x_tr_sl=en&_x_tr_tl=hi&_x_tr_hl=hi" aria-label="Hindi me kholein" style="border:1px solid currentColor;background:transparent;color:inherit;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.4;cursor:pointer">हिं</button>
+        </div>
+      
+          </div>
+          <div class="ml-block" id="mlDictBlock">
+            <h3>📚 Legal Dictionary · विधिक शब्दकोश</h3>
+            <div class="section-search" role="search"><input type="search" id="mlDictSearch" placeholder="Search the dictionary… / शब्दकोश में खोजें…" aria-label="Search legal dictionary" autocomplete="off" /></div>
+            <p class="drafts-note" id="mlDictCount"></p>
+            <div id="mlDictList"></div>
+          </div>
+          <div class="ml-block" id="mlCourtsBlock">
+            <h3>🏛️ Courts · न्यायालय</h3>
+            <div class="hub-grid">
+              <article class="hub-card"><h3>Supreme Court of India · सर्वोच्च न्यायालय</h3><p>The apex court of India — cause lists, judgments, case status and filing information. / भारत का शीर्ष न्यायालय — वाद सूची, निर्णय, केस स्थिति और दाखिल करने की जानकारी।</p><div class="hub-card-actions"><a class="hub-btn solid" href="https://sci.gov.in" target="_blank" rel="noopener">Visit site · वेबसाइट देखें</a></div></article>
+              <article class="hub-card"><h3>Allahabad High Court · इलाहाबाद उच्च न्यायालय</h3><p>Allahabad High Court — case status, cause lists and orders for UP's principal High Court. / इलाहाबाद उच्च न्यायालय — UP के प्रमुख उच्च न्यायालय की केस स्थिति, वाद सूची और आदेश।</p><div class="hub-card-actions"><a class="hub-btn solid" href="https://www.allahabadhighcourt.in" target="_blank" rel="noopener">Visit site · वेबसाइट देखें</a></div></article>
+              <article class="hub-card"><h3>eCourts · ई-कोर्ट</h3><p>National eCourts portal — check case status, orders and cause lists of district and subordinate courts across India. / राष्ट्रीय ई-कोर्ट पोर्टल — भारत भर के जिला व अधीनस्थ न्यायालयों की केस स्थिति, आदेश और वाद सूची देखें।</p><div class="hub-card-actions"><a class="hub-btn solid" href="https://ecourts.gov.in/ecourts_home" target="_blank" rel="noopener">Visit site · वेबसाइट देखें</a></div></article>
+            </div>
+          </div>
+        </template>
+      </div>
+    </section>
+<style>
+#mere-liye .ml-block{margin-top:36px}
+#mere-liye .ml-block>h3{font-size:1.2rem;margin:0 0 14px}
+#mere-liye details{border:1px solid var(--line,#ddd);border-radius:12px;padding:12px 16px;margin:10px 0}
+#mere-liye summary{cursor:pointer;font-weight:600}
+</style>
+<script>
+(function () {
+  "use strict";
+  var KEY = "akl-journey-unlocked";
+  var loaded = false;
+  function el(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function bi(v) { if (!v) return ""; if (typeof v === "string") return v; return (v.en || "") + (v.hi ? " · " + v.hi : ""); }
+  function unlocked() { try { return window.sessionStorage.getItem(KEY) === "1"; } catch (e) { return false; } }
+  function showUnlocked() {
+    var lock = el("mlLock"), content = el("mlContent"), btn = el("mlLockBtn"), tpl = el("mlTemplate");
+    if (lock) lock.hidden = true;
+    if (btn) btn.hidden = false;
+    if (content) {
+      content.hidden = false;
+      if (!loaded && tpl) { content.appendChild(tpl.content.cloneNode(true)); loaded = true; initTools(); }
+    }
+  }
+  function showLocked() {
+    var lock = el("mlLock"), content = el("mlContent"), btn = el("mlLockBtn");
+    if (content) { content.innerHTML = ""; content.hidden = true; }
+    loaded = false;
+    if (btn) btn.hidden = true;
+    if (lock) lock.hidden = false;
+    var inp = el("mlPassword"); if (inp) inp.value = "";
+    var msg = el("mlGateMsg"); if (msg) msg.textContent = "";
+    try { window.sessionStorage.removeItem(KEY); window.sessionStorage.removeItem("akl-journey-data"); } catch (e) {}
+  }
+  function initTools() {
+    fetch("faq.json").then(function (r) { return r.json(); }).then(function (d) {
+      var items = d.items || [], list = el("mlFaqList"), count = el("mlFaqCount"), search = el("mlFaqSearch");
+      function render() {
+        var q = (search && search.value || "").toLowerCase();
+        var shown = items.filter(function (it) { return !q || (bi(it.q) + " " + bi(it.a)).toLowerCase().indexOf(q) !== -1; });
+        if (count) count.textContent = shown.length + " / " + items.length;
+        if (list) list.innerHTML = shown.map(function (it) { return "<details><summary>" + esc(bi(it.q)) + "</summary><p>" + esc(bi(it.a)) + "</p></details>"; }).join("");
+      }
+      if (search) search.addEventListener("input", render);
+      render();
+    }).catch(function () {});
+    fetch("drafts.json").then(function (r) { return r.json(); }).then(function (d) {
+      var items = d.drafts || [], grid = el("mlDraftGuideGrid"), count = el("mlDraftGuideCount"), search = el("mlDraftGuideSearch");
+      function render() {
+        var q = (search && search.value || "").toLowerCase();
+        var shown = items.filter(function (it) { return !q || (bi(it.title) + " " + bi(it.use) + " " + bi(it.sections)).toLowerCase().indexOf(q) !== -1; }).slice(0, 60);
+        if (count) count.textContent = shown.length + " / " + items.length;
+        if (grid) grid.innerHTML = shown.map(function (it) { return "<article class='hub-card'><h3>" + esc(bi(it.title)) + "</h3><p>" + esc(bi(it.use)) + "</p><p>" + esc(bi(it.sections)) + "</p><p>" + esc(bi(it.filedIn)) + "</p></article>"; }).join("");
+      }
+      if (search) search.addEventListener("input", render);
+      render();
+    }).catch(function () {});
+    fetch("bailref.json").then(function (r) { return r.json(); }).then(function (d) {
+      var rows = d.rows || [], sel = el("mlBailSelect"), res = el("mlBailResult");
+      if (sel) {
+        sel.innerHTML = "<option value=''>Choose section · धारा चुनें</option>" + rows.map(function (r2, i) { return "<option value='" + i + "'>BNS " + esc(r2.sec) + " — " + esc(bi(r2.offence)) + "</option>"; }).join("");
+        sel.addEventListener("change", function () {
+          var r2 = rows[Number(sel.value)];
+          if (!r2 || !res) { if (res) res.innerHTML = ""; return; }
+          res.innerHTML = "<p><strong>BNS " + esc(r2.sec) + " — " + esc(bi(r2.offence)) + "</strong></p><p>" + (r2.bailable ? "Bailable · ज़मानती" : "Non-bailable · गैर-ज़मानती") + "</p><p>" + esc(bi(r2.punishment)) + "</p><p>" + esc(bi(r2.court)) + "</p>";
+        });
+      }
+      var list = el("mlClassifList"), count = el("mlClassifCount"), search = el("mlClassifSearch");
+      function renderC() {
+        var q = (search && search.value || "").toLowerCase();
+        var shown = rows.filter(function (r2) { return !q || (r2.sec + " " + bi(r2.offence)).toLowerCase().indexOf(q) !== -1; }).slice(0, 60);
+        if (count) count.textContent = shown.length + " / " + rows.length;
+        if (list) list.innerHTML = shown.map(function (r2) { return "<p><strong>BNS " + esc(r2.sec) + "</strong> — " + esc(bi(r2.offence)) + " · " + (r2.bailable ? "Bailable · ज़मानती" : "Non-bailable · गैर-ज़मानती") + " · " + esc(bi(r2.court)) + "</p>"; }).join("");
+      }
+      if (search) search.addEventListener("input", renderC);
+      renderC();
+    }).catch(function () {});
+    fetch("dictionary.json").then(function (r) { return r.json(); }).then(function (d) {
+      var items = Array.isArray(d) ? d : (d.items || []), list = el("mlDictList"), count = el("mlDictCount"), search = el("mlDictSearch");
+      function render() {
+        var q = (search && search.value || "").toLowerCase().trim();
+        var shown = q ? items.filter(function (it) { return (it.term || "").toLowerCase().indexOf(q) !== -1; }).slice(0, 50) : items.slice(0, 50);
+        if (count) count.textContent = shown.length + " / " + items.length;
+        if (list) list.innerHTML = shown.map(function (it) { return "<p><strong>" + esc(it.term) + "</strong> — " + esc(it.def || "") + (it.hi ? " · " + esc(it.hi) : "") + "</p>"; }).join("");
+      }
+      if (search) search.addEventListener("input", render);
+      render();
+    }).catch(function () {});
+  }
+  var form = el("mlGateForm");
+  if (form) form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var inp = el("mlPassword"), msg = el("mlGateMsg");
+    if (msg) msg.textContent = "Check ho raha hai… · Checking…";
+    fetch("https://lawassist-proxy.atul40874.workers.dev/docs", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ password: inp ? inp.value : "" })
+    }).then(function (r) {
+      if (r.status === 403) { if (msg) msg.textContent = "Galat password hai, dobara try karein. · Incorrect password."; if (inp) inp.select(); return; }
+      if (!r.ok) throw new Error("bad");
+      try { window.sessionStorage.setItem(KEY, "1"); } catch (e) {}
+      if (msg) msg.textContent = "";
+      showUnlocked();
+    }).catch(function () { if (msg) msg.textContent = "Abhi check nahi ho pa raha, dobara try karein. · Could not check right now."; });
+  });
+  var btn = el("mlLockBtn");
+  if (btn) btn.addEventListener("click", showLocked);
+  if (unlocked()) showUnlocked();
+})();
+</script>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="shell">
@@ -12342,7 +12586,7 @@ function renderDocChecklist() {
            fetches the live index.html and compares this number — a higher live
            version means an update is waiting, so the refresh reloads to load it.
            Bump this (and the vNNN-rebuild comment) on every deploy. */
-        window.AK_BUILD = 217;
+        window.AK_BUILD = 218;
         initCustomPullToRefresh();
         /* Deep-link: #draft-<id> opens that draft directly */
         (function () {
