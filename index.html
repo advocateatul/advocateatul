@@ -2040,9 +2040,26 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
               <p data-i18n="cfDescUP">Court fee for civil suits and appeals in Uttar Pradesh — Court Fees Act, 1870, Schedule I (ad valorem, uncapped).</p>
               <div class="hub-card-actions"><button type="button" class="hub-btn solid" id="cfOpenUPBtn" data-i18n="cfOpen">Open Calculator</button></div>
             </article>
+            <article class="hub-card cf-card">
+              <div class="hub-card-meta"><span class="hub-badge" data-i18n="hubOfficialBadge">Official</span></div>
+              <h3 data-i18n="cfTitleDelhi">⚖️ Delhi Court Fee Calculator</h3>
+              <p data-i18n="cfDescDelhi">Court fee for civil suits and appeals in Delhi — Court Fees Act, 1870, Schedule I (pre-2012 table, uncapped).</p>
+              <div class="hub-card-actions"><button type="button" class="hub-btn solid" id="cfOpenDelhiBtn" data-i18n="cfOpen">Open Calculator</button></div>
+            </article>
+          </div>
           <div class="cf-panel" id="cfPanel" hidden>
             <div class="hub-card-meta"><span id="cfStateBadge">UP · Schedule I</span></div>
             <div class="cf-form">
+              <div class="cf-field">
+                <label for="cfState" data-i18n="cfState">State</label>
+                <select id="cfState">
+                  <option value="up" data-i18n="cfStateUP" selected>Uttar Pradesh</option>
+                  <option value="delhi" data-i18n="cfStateDelhi">Delhi</option>
+                  <option value="maharashtra">Maharashtra · महाराष्ट्र</option>
+                  <option value="bihar">Bihar · बिहार</option>
+                  <option value="madhya_pradesh">Madhya Pradesh · मध्य प्रदेश</option>
+                </select>
+              </div>
               <div class="cf-field">
                 <label for="cfType" data-i18n="cfType">Case / document type</label>
                 <select id="cfType">
@@ -2079,6 +2096,15 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
                 <li data-i18n="cfFeeCopyOther">Copy of any other record/document — ₹1 per 360 words</li>
                 <li data-i18n="cfFeeVakalat">Vakalatnama — ₹1.50 (other courts); ₹5 (High Court)</li>
                 <li data-i18n="cfFeeWrit">Writ petition (Article 226/227), High Court — ₹100</li>
+              </ul>
+            </div>
+            <div class="cf-other" id="cfOtherDelhi" hidden>
+              <h4 data-i18n="cfOtherTitleDelhi">Other common fees (Delhi)</h4>
+              <ul>
+                <li data-i18n="cfFeeCopyJudgmentDelhi">Copy of a judgment/order (not a decree) — subordinate court ₹1.25; High Court ₹2.65</li>
+                <li data-i18n="cfFeeCopyDecreeDelhi">Copy of a decree — subordinate court ₹2.65; High Court ₹5.25</li>
+                <li data-i18n="cfFeeCopyOtherDelhi">Copy of any other record/document — ₹0.65 per 360 words</li>
+                <li data-i18n="cfFeeVakalatDelhi">Vakalatnama — ₹1.25 (other courts); ₹2.65 (High Court)</li>
               </ul>
             </div>
             <p class="cf-disclaimer" id="cfDisclaimer" data-i18n="cfDisclaimer">Indicative only — actual fee as per the current Court Fees Act table applicable in UP; verify before filing.</p>
@@ -2769,6 +2795,202 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
       </div>
     </section>
 
+<!-- ================= CRIMINAL-CASE JOURNEY TIMELINE — FRAGMENT (coordinator: paste as-is) =================
+  WHAT: A step-by-step timeline FIR → Investigation → Chargesheet → Trial →
+    Appeal. Each step links ONLY to notes / judgements / drafts whose link was
+    verified (section match, or — for exactly one draft, flagged in its basis —
+    the draft's own title naming the step's subject). Steps with no verified
+    link show no link; the Appeal step deliberately has no judgement link
+    (see journey.json "no_judgment_note").
+  DATA: journey.json must sit beside index.html. The script also honours
+    window.LL_JOURNEY if the coordinator inlines the JSON instead of fetching.
+    If neither is available, the section shows a short loading line and nothing
+    else — no guessed content.
+  INSERTION ANCHOR (exact): immediately BEFORE this line in index.html:
+      <section class="vocabulary" id="vocabulary" aria-labelledby="vocab-title">
+    i.e. right after the closing </section> of <section class="notes" id="notes">.
+    Do NOT paste inside any <script> block.
+  JUMPS: reuse the same public paths as the research snippet (library search
+    input event, window.jumpToDraft, notes search + index-item click). The
+    helper is defined here guarded, so this snippet also works standalone.
+  LANGUAGE: every label and text EN + HI together. -->
+<style>
+  .ll-journey-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+  .ll-journey-step { border: 1px solid var(--line, #ddd); border-radius: 14px; padding: 18px 20px; background: #f9fcff; }
+  html[data-theme="dark"] .ll-journey-step { background: #000418; }
+  .ll-journey-step h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .ll-journey-step p, .ll-journey-step li { font-size: .9rem; line-height: 1.65; color: var(--muted, #555); }
+  html[data-theme="dark"] .ll-journey-step p, html[data-theme="dark"] .ll-journey-step li { color: #c9cdd6; }
+  .ll-journey-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .ll-journey-links button { cursor: pointer; background: transparent; border: 1px solid rgba(0,0,0,.35); border-radius: 999px; padding: 6px 14px; font: inherit; font-size: .85rem; }
+  .ll-journey-secs { font-size: .78rem; opacity: .65; }
+</style>
+<section class="library" id="ll-journey" aria-labelledby="ll-journey-title">
+  <div class="shell">
+    <div class="library-head reveal">
+      <div>
+        <p class="kicker">Case journey · मामले की यात्रा</p>
+        <h2 id="ll-journey-title">🛤️ Criminal Case Journey — Step by Step · आपराधिक मामले की यात्रा — चरण दर चरण</h2>
+      </div>
+      <p>From FIR to appeal, each step links only to notes, judgements and drafts verified for that step. Steps with no verified link show no link. · FIR से अपील तक, हर चरण केवल उसी चरण के लिए सत्यापित नोट्स, निर्णयों और प्रारूपों से जुड़ता है। जिस चरण का कोई सत्यापित लिंक नहीं है, वहाँ कोई लिंक नहीं दिखता।</p>
+    </div>
+    <ol class="ll-journey-list reveal" id="llJourneyList">
+      <li>Loading… / लोड हो रहा है…</li>
+    </ol>
+  </div>
+</section>
+<script>
+(function () {
+  "use strict";
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function lang() { return document.documentElement.lang === "hi" ? "hi" : "en"; }
+  /* Jump helpers (guarded shared copy; see research_logic.js for the same set). */
+  if (!window.llJump) {
+    (function () {
+      function evInput(el) { try { el.dispatchEvent(new Event("input", { bubbles: true })); } catch (e) {} }
+      function toLib(name) {
+        var inp = document.getElementById("librarySectionSearch");
+        if (inp) { inp.value = name; evInput(inp); }
+        var sec = document.getElementById("library");
+        if (sec && sec.scrollIntoView) sec.scrollIntoView({ behavior: "smooth" });
+      }
+      function toDraft(id) {
+        try { if (window.akLoad) window.akLoad("legalDraftsData"); } catch (e) {}
+        if (window.jumpToDraft) { window.jumpToDraft(id); return; }
+        var s = document.getElementById("drafts");
+        if (s && s.scrollIntoView) s.scrollIntoView({ behavior: "smooth" });
+      }
+      function toNoteById(noteId) {
+        /* noteId is "subject:index". Title lookup needs loaded notes data. */
+        var parts = String(noteId).split(":");
+        var subj = parts[0], ti = parseInt(parts[1], 10);
+        var sec = document.getElementById("notes");
+        function attempt() {
+          var data = window.AK_STORE && window.AK_STORE.handwrittenNotesData;
+          var t = data && data[subj] && data[subj][ti];
+          var inp = document.getElementById("notesSearchInput");
+          if (t && inp) { inp.value = (t.title && t.title.en) || ""; evInput(inp); }
+          var btn = document.querySelector('.notes-index-item[data-subj="' + subj + '"][data-ti="' + ti + '"]');
+          if (btn) { btn.click(); return true; }
+          return false;
+        }
+        try { if (window.akLoad) window.akLoad("handwrittenNotesData"); } catch (e) {}
+        if (!attempt() && sec && sec.scrollIntoView) sec.scrollIntoView({ behavior: "smooth" });
+      }
+      window.llJump = { judgment: toLib, draft: toDraft, noteById: toNoteById };
+    })();
+  }
+  /* If another snippet defined llJump first (research_logic.js), add the
+     note-by-id jump it does not carry, so journey note buttons work either way. */
+  if (window.llJump && !window.llJump.noteById) {
+    window.llJump.noteById = function (noteId) {
+      var parts = String(noteId).split(":");
+      var subj = parts[0], ti = parseInt(parts[1], 10);
+      var data = window.AK_STORE && window.AK_STORE.handwrittenNotesData;
+      var t = data && data[subj] && data[subj][ti];
+      var titleEn = t && t.title ? (t.title.en || "") : "";
+      if (window.llJump.note) window.llJump.note(subj, ti, titleEn);
+    };
+  }
+  function noteTitle(noteId, cb) {
+    /* Best-effort label for a note link: title from loaded data, else the id. */
+    var parts = String(noteId).split(":");
+    var data = window.AK_STORE && window.AK_STORE.handwrittenNotesData;
+    var t = data && data[parts[0]] && data[parts[0]][parseInt(parts[1], 10)];
+    cb(t && t.title ? ((t.title.en || "") + (t.title.hi ? " / " + t.title.hi : "")) : noteId);
+  }
+  function render(doc) {
+    var list = document.getElementById("llJourneyList");
+    if (!list || !doc || !doc.steps) return;
+    list.innerHTML = "";
+    doc.steps.forEach(function (st) {
+      var li = document.createElement("li");
+      li.className = "ll-journey-step";
+      var h = document.createElement("h3");
+      h.textContent = st.step + ". " + st.title.en + " · " + st.title.hi;
+      li.appendChild(h);
+      var about = document.createElement("p");
+      about.textContent = st.about.en + " / " + st.about.hi;
+      li.appendChild(about);
+      var det = null;
+      try {
+        var all = window.LL_JOURNEY_DETAIL && window.LL_JOURNEY_DETAIL.steps;
+        (all || []).forEach(function (e) { if (e.step === st.step) det = e; });
+      } catch (e) {}
+      if (det && det.detail) {
+        var dp = document.createElement("p");
+        dp.className = "ll-journey-detail";
+        dp.textContent = det.detail.en + " / " + det.detail.hi;
+        li.appendChild(dp);
+      }
+      if (det && det.checklist && det.checklist.length) {
+        var ch = document.createElement("p");
+        ch.innerHTML = "<strong>Checklist · जाँच-सूची</strong>";
+        li.appendChild(ch);
+        var cul = document.createElement("ul");
+        det.checklist.forEach(function (c) {
+          var cli = document.createElement("li");
+          cli.textContent = "☐ " + c.en + " / " + c.hi;
+          cul.appendChild(cli);
+        });
+        li.appendChild(cul);
+      }
+      var ul = document.createElement("ul");
+      (st.substeps || []).forEach(function (s) {
+        var sli = document.createElement("li");
+        sli.textContent = s.en + " / " + s.hi;
+        ul.appendChild(sli);
+      });
+      li.appendChild(ul);
+      var secs = document.createElement("p");
+      secs.className = "ll-journey-secs";
+      secs.textContent = "Sections · धाराएँ: " + (st.sections || []).join(" · ");
+      li.appendChild(secs);
+      var wrap = document.createElement("div");
+      wrap.className = "ll-journey-links";
+      (st.links || []).forEach(function (lk) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.title = lk.basis || "";
+        if (lk.type === "judgment") {
+          b.textContent = "⚖️ " + lk.id;
+          b.addEventListener("click", function () { window.llJump.judgment(lk.id); });
+        } else if (lk.type === "draft") {
+          b.textContent = "🗂️ " + lk.id;
+          b.addEventListener("click", function () { window.llJump.draft(lk.id); });
+        } else if (lk.type === "note") {
+          b.textContent = "📒 " + lk.id;
+          noteTitle(lk.id, function (label) { b.textContent = "📒 " + label; });
+          b.addEventListener("click", function () {
+            if (window.llJump.noteById) window.llJump.noteById(lk.id);
+            else if (window.llJump.note) window.llJump.note(lk.id.split(":")[0], parseInt(lk.id.split(":")[1], 10), "");
+          });
+        }
+        wrap.appendChild(b);
+      });
+      if (wrap.childNodes.length) li.appendChild(wrap);
+      if (st.no_judgment_note) {
+        var nj = document.createElement("p");
+        nj.textContent = (lang() === "hi" ? st.no_judgment_note.hi : st.no_judgment_note.en) +
+          " / " + (lang() === "hi" ? st.no_judgment_note.en : st.no_judgment_note.hi);
+        li.appendChild(nj);
+      }
+      list.appendChild(li);
+    });
+  }
+  /* Note labels come from loaded notes data; refresh them once it arrives. */
+  var journeyDoc = null;
+  function renderAndRefresh(doc) { journeyDoc = doc; render(doc); }
+  try { if (window.akLoad) window.akLoad("handwrittenNotesData"); } catch (e) {}
+  document.addEventListener("ak-data", function (e) {
+    if (e && e.detail === "handwrittenNotesData" && journeyDoc) render(journeyDoc);
+  });
+  if (window.LL_JOURNEY) { renderAndRefresh(window.LL_JOURNEY); return; }
+  fetch("journey_detail.json").then(function (r) { return r.json(); }).then(function (d) { window.LL_JOURNEY_DETAIL = d; if (journeyDoc) render(journeyDoc); }).catch(function () {});
+  fetch("journey.json").then(function (r) { return r.json(); }).then(renderAndRefresh).catch(function () { /* no data: loading line stays, nothing guessed */ });
+})();
+</script>
+<!-- ================= END CRIMINAL-CASE JOURNEY TIMELINE ================= -->
     <section class="vocabulary" id="vocabulary" aria-labelledby="vocab-title">
       <div class="shell">
         <div class="vocab-head reveal">
@@ -3029,6 +3251,8 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           cfDesc: "Court fee for civil suits and appeals in Uttar Pradesh and Delhi — Court Fees Act, 1870, Schedule I (ad valorem).",
           cfTitleUP: "🏛️ UP Court Fee Calculator",
           cfDescUP: "Court fee for civil suits and appeals in Uttar Pradesh — Court Fees Act, 1870, Schedule I (ad valorem, uncapped).",
+          cfTitleDelhi: "⚖️ Delhi Court Fee Calculator",
+          cfDescDelhi: "Court fee for civil suits and appeals in Delhi — Court Fees Act, 1870, Schedule I (pre-2012 table, uncapped).",
           cfOpen: "Open Calculator",
           cfClose: "Close",
           cfType: "Case / document type",
@@ -3061,6 +3285,17 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           cfDisclaimer: "Indicative only — actual fee as per the current Court Fees Act table applicable in UP; verify before filing.",
           cfSource: "Source: Court Fees Act, 1870 — Schedules I & II, as applicable in Uttar Pradesh.",
           cfReadAct: "Read the Act (India Code)",
+          cfState: "State",
+          cfStateUP: "Uttar Pradesh",
+          cfStateDelhi: "Delhi",
+          cfOtherTitleDelhi: "Other common fees (Delhi)",
+          cfFeeCopyJudgmentDelhi: "Copy of a judgment/order (not a decree) — subordinate court ₹1.25; High Court ₹2.65",
+          cfFeeCopyDecreeDelhi: "Copy of a decree — subordinate court ₹2.65; High Court ₹5.25",
+          cfFeeCopyOtherDelhi: "Copy of any other record/document — ₹0.65 per 360 words",
+          cfFeeVakalatDelhi: "Vakalatnama — ₹1.25 (other courts); ₹2.65 (High Court)",
+          cfDisclaimerDelhi: "Indicative only — actual fee as per the current Court Fees Act table applicable in Delhi; verify before filing.",
+          cfDisclaimerExtra: "Indicative only — actual fee as per the current Court Fees Act table applicable in the selected state; verify before filing.",          cfSourceDelhi: "Source: Court Fees Act, 1870 — Schedule I and the Table of Rates annexed to it, as applicable in Delhi.",
+          cfAboveFmt: "Above ₹{n}",
           hubFreeBadge: "Free",
           hubFilterAll: "All",
           hubFilterPopular: "Popular",
@@ -3226,6 +3461,8 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           cfDesc: "उत्तर प्रदेश और दिल्ली में सिविल वाद और अपील हेतु न्यायालय शुल्क — न्यायालय शुल्क अधिनियम, 1870, अनुसूची I (मूल्यानुसार)।",
           cfTitleUP: "🏛️ यूपी कोर्ट फीस कैलकुलेटर",
           cfDescUP: "उत्तर प्रदेश में दीवानी मुकदमों और अपीलों की कोर्ट फीस — कोर्ट फीस अधिनियम, 1870, अनुसूची I (मूल्यानुसार, बिना सीमा)।",
+          cfTitleDelhi: "⚖️ दिल्ली कोर्ट फीस कैलकुलेटर",
+          cfDescDelhi: "दिल्ली में दीवानी मुकदमों और अपीलों की कोर्ट फीस — कोर्ट फीस अधिनियम, 1870, अनुसूची I (2012 से पहले की तालिका, बिना सीमा)।",
           cfOpen: "कैलकुलेटर खोलें",
           cfClose: "बंद करें",
           cfType: "वाद / दस्तावेज़ का प्रकार",
@@ -3258,6 +3495,17 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           cfDisclaimer: "केवल सांकेतिक — वास्तविक शुल्क उत्तर प्रदेश में लागू वर्तमान Court Fees Act तालिका के अनुसार देय होगा; दाखिल करने से पहले सत्यापित करें।",
           cfSource: "स्रोत: न्यायालय शुल्क अधिनियम, 1870 — अनुसूची I व II (उत्तर प्रदेश में यथा-लागू)।",
           cfReadAct: "अधिनियम पढ़ें (India Code)",
+          cfState: "राज्य",
+          cfStateUP: "उत्तर प्रदेश",
+          cfStateDelhi: "दिल्ली",
+          cfOtherTitleDelhi: "अन्य सामान्य शुल्क (दिल्ली)",
+          cfFeeCopyJudgmentDelhi: "निर्णय/आदेश की प्रति (डिक्री नहीं) — अधीनस्थ न्यायालय ₹1.25; उच्च न्यायालय ₹2.65",
+          cfFeeCopyDecreeDelhi: "डिक्री की प्रति — अधीनस्थ न्यायालय ₹2.65; उच्च न्यायालय ₹5.25",
+          cfFeeCopyOtherDelhi: "अभिलेख के अन्य दस्तावेज़ की प्रति — ₹0.65 प्रति 360 शब्द",
+          cfFeeVakalatDelhi: "वकालतनामा — ₹1.25 (अन्य न्यायालय); ₹2.65 (उच्च न्यायालय)",
+          cfDisclaimerDelhi: "केवल सांकेतिक — वास्तविक शुल्क दिल्ली में लागू वर्तमान Court Fees Act तालिका के अनुसार देय होगा; दाखिल करने से पहले सत्यापित करें।",
+          cfDisclaimerExtra: "केवल सांकेतिक — वास्तविक शुल्क चुने राज्य में लागू वर्तमान Court Fees Act तालिका के अनुसार देय होगा; दाखिल करने से पहले सत्यापित करें।",          cfSourceDelhi: "स्रोत: न्यायालय शुल्क अधिनियम, 1870 — अनुसूची I तथा उससे संलग्न दर-तालिका (दिल्ली में यथा-लागू)।",
+          cfAboveFmt: "₹{n} से अधिक",
           hubFreeBadge: "मुफ्त",
           hubFilterAll: "सभी",
           hubFilterPopular: "लोकप्रिय",
@@ -3666,17 +3914,237 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
          SOURCES-DELHI.md. Case types mirror UP (Art. 1 suit/appeal; Art. 4
          review on/after 90th day full; Art. 5 review before 90th day half;
          Art. 2 possession under SRA s.6 half) — all verified in the Delhi text. */
+      var CF_SEGS_DELHI = [
+        { upTo: 100, unit: 5, rate: 0.5, abs: true },
+        { upTo: 500, unit: 10, rate: 1, abs: true },
+        { upTo: 1000, unit: 10, rate: 1.5, abs: true },
+        { upTo: 5000, unit: 100, rate: 12.2 },
+        { upTo: 10000, unit: 250, rate: 24.4 },
+        { upTo: 20000, unit: 500, rate: 36.5 },
+        { upTo: 30000, unit: 1000, rate: 48.8 },
+        { upTo: 50000, unit: 2000, rate: 48.8 },
+        { upTo: Infinity, unit: 5000, rate: 48.8 }
+      ];
+      function cfRound2(x) { return Math.round(x * 100) / 100; }
+      function cfDelhiFeeAt(v) {
+        var prev = 0, prevFee = 0, i, s;
+        for (i = 0; i < CF_SEGS_DELHI.length; i++) {
+          s = CF_SEGS_DELHI[i];
+          if (v <= s.upTo) {
+            return s.abs ? cfRound2(Math.ceil(v / s.unit) * s.rate)
+                         : cfRound2(prevFee + Math.ceil((v - prev) / s.unit) * s.rate);
+          }
+          prevFee = s.abs ? cfRound2(Math.ceil(s.upTo / s.unit) * s.rate)
+                          : cfRound2(prevFee + Math.ceil((s.upTo - prev) / s.unit) * s.rate);
+          prev = s.upTo;
+        }
+        return prevFee;
+      }
+      function cfAdValoremDelhi(v) {
+        var rows = [], prev = 0, prevFee = 0, i, s, top, feeTop;
+        for (i = 0; i < CF_SEGS_DELHI.length; i++) {
+          if (v <= prev) break;
+          s = CF_SEGS_DELHI[i];
+          top = Math.min(v, s.upTo);
+          feeTop = cfDelhiFeeAt(top);
+          rows.push({ from: prev, to: s.upTo, amount: top - prev, unit: s.unit, rate: s.rate, fee: cfRound2(feeTop - prevFee) });
+          prevFee = feeTop;
+          prev = s.upTo;
+        }
+        return { rows: rows, total: prevFee };
+      }
+      /* ---- advance-batch2: extra-state court-fee registry (A11) ---- */
+      /* Maharashtra + Bihar VERIFIED and enabled (batch 2). Maharashtra: Bombay
+         High Court official text as on 9 May 2024, Schedule I Art. 1 (Mah. 18 of
+         2002); the Mah. 10 of 2018 table is NOT in force (see snippet warning) and
+         must replace this entry wholesale if ever notified. Bihar: India Code,
+         Court Fees Act 1870 as on 8 July 2026, Schedule I Art. 1 (Bihar Act 4 of
+         2008) + paise-rounding rule (Bihar Act 13 of 2010) via cfBiharFee.
+         MP, Rajasthan, Haryana are NOT enabled: no current, complete, official
+         slab table could be verified (MP: no current official table found;
+         Rajasthan: Schedule I text not obtainable + unexamined 11 of 2020;
+         Haryana: Rs 800 discontinuity at the Rs 30 lakh row, Gazette original
+         needed). Shipping any of those figures would risk an invented fee. */
+      var CF_EXTRA_STATES = {};
+/* ============================================================================
+   STATES WORKSTREAM — Court Fee Calculator, verified extra states (batch 2)
+   FRAGMENT ONLY — paste into the calculator script section of index.html.
+   DO NOT paste the UP or Delhi code again; this fragment only ADDS entries
+   to the existing `CF_EXTRA_STATES` registry (batch 1 left it intentionally
+   empty) and adds one Bihar rounding wrapper.
+
+   Official sources (see fee_tables.json for the full audit trail):
+     Maharashtra — Bombay High Court official legislation PDF, Maharashtra
+       Court-fees Act, 1959, text as on 9 May 2024, Schedule I Article 1
+       (as substituted by Mah. 18 of 2002, s. 7).
+       https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1959.36.pdf
+     Bihar — India Code, Court Fees Act, 1870, as on 8 July 2026, Bihar
+       amendments to Schedule I Article 1 (Bihar Act 4 of 2008, s. 2).
+       https://indiacode.gov.in/server/api/core/bitstreams/eea3ca0a-d99b-4883-81b1-ad9653d12e6f/content
+
+   WARNING — Maharashtra: do NOT replace this table with the Mah. Act X of
+   2018 table (base Rs 1,10,430 at Rs 25,00,000, cap Rs 10,00,000). That Act
+   had NOT come into force till 22 April 2024 (footnote 7 in the High Court
+   text itself), so its amendments are not incorporated in the operative
+   text. If a commencement notification for Mah. 10 of 2018 is ever issued,
+   this entry must be REPLACED, not silently edited.
+   ========================================================================== */
+
+/* ---- Maharashtra: operative Schedule I Article 1 (Mah. 18 of 2002) ---- */
+/* Encoding note: the first slab is a FLAT Rs 200 for any value up to
+   Rs 1,000. Encoding it as {upTo:1000, unit:1000, rate:200} makes the
+   existing generic engine return exactly 200 for 0 < value <= 1000, and
+   exactly 200 as the base for larger values — identical to the Act text.
+   "or part thereof" is already the engine's ceil-per-slab behaviour. */
+CF_EXTRA_STATES.maharashtra = {
+  label: "Maharashtra · महाराष्ट्र",
+  slabs: [
+    { upTo: 1000,    unit: 1000,   rate: 200  },
+    { upTo: 5000,    unit: 100,    rate: 12   },
+    { upTo: 10000,   unit: 100,    rate: 15   },
+    { upTo: 20000,   unit: 500,    rate: 75   },
+    { upTo: 30000,   unit: 1000,   rate: 100  },
+    { upTo: 50000,   unit: 2000,   rate: 100  },
+    { upTo: 100000,  unit: 5000,   rate: 150  },
+    { upTo: 1100000, unit: 10000,  rate: 200  },
+    { upTo: Infinity, unit: 100000, rate: 1200 }
+  ],
+  cap: 300000,
+  source: "Maharashtra Court-fees Act, 1959, Schedule I Art. 1 — Bombay High Court official text as on 9 May 2024",
+  /* Hand-checked: Rs 1,00,000 -> 6,430; Rs 11,00,000 -> 26,430;
+     Rs 1,00,00,000 -> 1,33,230; cap binds above about Rs 2.38 crore. */
+  badge: "Schedule I Art. 1 · अधिकतम Rs 3,00,000 · Max Rs 3,00,000"
+};
+
+/* ---- Bihar: Schedule I Article 1 (Bihar Act 4 of 2008) ---- */
+/* Percentage-of-excess brackets; unit 1 with fractional rates reproduces
+   every printed base exactly: 4,500 at 30,000; 51,500 at 5,00,000;
+   1,26,500 at 20,00,000; 2,06,500 at 1,00,00,000. Cap binds at 2,87,00,000. */
+CF_EXTRA_STATES.bihar = {
+  label: "Bihar · बिहार",
+  slabs: [
+    { upTo: 30000,    unit: 1, rate: 0.15  },
+    { upTo: 500000,   unit: 1, rate: 0.10  },
+    { upTo: 2000000,  unit: 1, rate: 0.05  },
+    { upTo: 10000000, unit: 1, rate: 0.01  },
+    { upTo: Infinity, unit: 1, rate: 0.005 }
+  ],
+  cap: 300000,
+  source: "Court Fees Act, 1870, Schedule I Art. 1 (Bihar) — India Code text as on 8 July 2026",
+  /* Hand-checked: Rs 30,000 -> 4,500; Rs 5,00,000 -> 51,500;
+     Rs 20,00,000 -> 1,26,500; Rs 1,00,00,000 -> 2,06,500. */
+  badge: "Schedule I Art. 1 · अधिकतम Rs 3,00,000 · Max Rs 3,00,000"
+};
+
+/* ---- Madhya Pradesh (batch 8: MP Act 6 of 2008, s. 3; cap Rs 1,50,000; minimum Rs 100 — see cfExtraFee) ---- */
+CF_EXTRA_STATES.madhya_pradesh = {
+  label: "Madhya Pradesh · मध्य प्रदेश",
+  slabs: [
+    { upTo: 500000,   unit: 1, rate: 0.12 },
+    { upTo: 1000000,  unit: 1, rate: 0.07 },
+    { upTo: Infinity, unit: 1, rate: 0.03 }
+  ],
+  cap: 150000,
+  source: "Court Fees Act, 1870, Schedule I Art. 1-A (MP) — Court Fees (Madhya Pradesh Amendment) Act, 2008 (No. 6 of 2008), s. 3, in force 02.04.2008",
+  badge: "Schedule I Art. 1-A · अधिकतम Rs 1,50,000 · Max Rs 1,50,000"
+};
+
+/* ---- Bihar rounding wrapper (REQUIRED — do not skip) ---- */
+/* India Code, Bihar amendments: "Any fee payable under Schedule-I and
+   Schedule-II ... calculated in paise shall be rounded off in rupee"
+   (Bihar Act 13 of 2010, s. 2). The generic engine can return paise
+   fractions for odd valuations (e.g. 15% of Rs 19,999 = Rs 2,999.85),
+   so the PAYABLE total must be rounded to the nearest rupee. This follows
+   the existing Delhi precedent of a state-specific function alongside
+   the generic engine. Integration (one line, in cfExtraFee or cfRender):
+     if (state === "bihar") r.total = Math.round(r.total);
+   Slab rows are shown as computed (pre-rounding); the total shown to the
+   user is the rounded, payable figure, which can differ from the row sum
+   by less than Rs 1. Example: Rs 19,999 -> rows sum 2,999.85, payable 3,000. */
+function cfBiharFee(v) {
+  var r = cfAdValoremGeneric(v, CF_EXTRA_STATES.bihar.slabs, CF_EXTRA_STATES.bihar.cap);
+  r.total = Math.round(r.total);
+  return r;
+}
+
+/* ---- States deliberately NOT added here (see states_report.md) ---- */
+/* Madhya Pradesh: ADDED batch 8 (MP Act 6 of 2008, s. 3; cap Rs 1,50,000; minimum Rs 100). */
+/* Rajasthan:    no current, complete, official Article 1 text obtained; */
+/*               India Code Act page lists Schedule I but does not expose */
+/*               its text. Batch 8: the 2020 amendment (11 of 2020) touches */
+/*               s. 21 only, not Schedule I Art. 1 — still withheld pending */
+/*               Gazette s. 28 + commencement. */
+/* Haryana:      Haryana Act 16 of 2009 table found, but the Rs 30 lakh   */
+/*               row prints base Rs 1,38,000 while the cumulative chain   */
+/*               gives Rs 1,38,800 (next base 1,76,300 proves the chain),  */
+/*               an unresolved Rs 800 discontinuity — held pending the    */
+/*               Haryana Gazette original. DO NOT ship the Haryana table  */
+/*               until that original resolves which figure is correct.    */
+/*               Batch 8: corrigendum (1 Oct 2009) read — tail rate is    */
+/*               0.5%, not 5%; still withheld pending Gazette p. 220.     */
+      function cfAdValoremGeneric(v, slabs, cap) {
+        var rows = [], total = 0, prev = 0, i, s, inSlab, units, fee;
+        for (i = 0; i < slabs.length; i++) {
+          if (v <= prev) break;
+          s = slabs[i];
+          inSlab = Math.min(v, s.upTo) - prev;
+          units = Math.ceil(inSlab / s.unit);
+          fee = units * s.rate;
+          rows.push({ from: prev, to: s.upTo, amount: inSlab, unit: s.unit, rate: s.rate, fee: fee });
+          total += fee;
+          prev = s.upTo;
+        }
+        if (cap != null && total > cap) total = cap;
+        return { rows: rows, total: total };
+      }
+      function cfExtraFee(state, v) {
+        var s = CF_EXTRA_STATES[state];
+        if (!s) return null;
+        if (state === "bihar") return cfBiharFee(v);
+        /* MP minimum fee (Art. 1-A proviso): totals below Rs 100 rise to Rs 100. No MP rounding rule located — paise shown as computed. */
+        if (state === "madhya_pradesh") { var mr = cfAdValoremGeneric(v, s.slabs, s.cap); mr.total = Math.max(mr.total, 100); return mr; }
+        return cfAdValoremGeneric(v, s.slabs, s.cap);
+      }
+      function cfStateKey() {
+        var el = document.getElementById("cfState");
+        var v = el && el.value;
+        return (v === "delhi" || v === "maharashtra" || v === "bihar" || v === "madhya_pradesh") ? v : "up";
+      }
       function cfApplyState() {
+        var st = cfStateKey();
         var badge = document.getElementById("cfStateBadge");
         var dis = document.getElementById("cfDisclaimer");
         var src = document.getElementById("cfSourceText");
         var lk = document.getElementById("cfSourceLink");
         var ou = document.getElementById("cfOtherUP");
-        if (badge) badge.textContent = "UP \u00B7 Schedule I";
-        if (dis) dis.textContent = t("cfDisclaimer");
-        if (src) src.textContent = t("cfSource");
-        if (lk) { lk.href = "https://indiacode.gov.in/server/api/core/bitstreams/eea3ca0a-d99b-4883-81b1-ad9653d12e6f/content"; lk.textContent = t("cfReadAct"); }
-        if (ou) ou.hidden = false;
+        var od = document.getElementById("cfOtherDelhi");
+        if (st === "delhi") {
+          if (badge) badge.textContent = "Delhi · Schedule I";
+          if (dis) dis.textContent = t("cfDisclaimerDelhi");
+          if (src) src.textContent = t("cfSourceDelhi");
+          if (lk) { lk.href = "https://indiacode.gov.in/server/api/core/bitstreams/eea3ca0a-d99b-4883-81b1-ad9653d12e6f/content"; lk.textContent = t("cfReadAct"); }
+          if (ou) ou.hidden = true;
+          if (od) od.hidden = false;
+        } else if (CF_EXTRA_STATES[st]) {
+          var ent = CF_EXTRA_STATES[st];
+          if (badge) badge.textContent = ent.label;
+          if (dis) dis.textContent = t("cfDisclaimerExtra");
+          if (src) src.textContent = ent.source;
+          if (lk) {
+            if (st === "maharashtra") { lk.href = "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1959.36.pdf"; lk.textContent = (document.documentElement.lang === "hi" ? "अधिनियम पढ़ें (बॉम्बे उच्च न्यायालय)" : "Read the Act (Bombay High Court)"); }
+            else { lk.href = "https://indiacode.gov.in/server/api/core/bitstreams/eea3ca0a-d99b-4883-81b1-ad9653d12e6f/content"; lk.textContent = t("cfReadAct"); }
+          }
+          if (st === "madhya_pradesh" && lk) { lk.href = "https://mphc.gov.in/upload/jabalpur/MPHCJB/2011/MA/1774/MA_1774_2011_FinalOrder_15-Sep-2015.pdf"; lk.textContent = (document.documentElement.lang === "hi" ? "आदेश पढ़ें (मध्य प्रदेश उच्च न्यायालय)" : "Read the order (MP High Court)"); }
+          if (ou) ou.hidden = true;
+          if (od) od.hidden = true;
+        } else {
+          if (badge) badge.textContent = "UP · Schedule I";
+          if (dis) dis.textContent = t("cfDisclaimer");
+          if (src) src.textContent = t("cfSource");
+          if (lk) { lk.href = "https://indiacode.gov.in/server/api/core/bitstreams/eea3ca0a-d99b-4883-81b1-ad9653d12e6f/content"; lk.textContent = t("cfReadAct"); }
+          if (ou) ou.hidden = false;
+          if (od) od.hidden = true;
+        }
         var res = document.getElementById("cfResult");
         if (res && !res.hidden) cfRender();
       }
@@ -3705,13 +4173,14 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
         if (!v || v <= 0 || !isFinite(v)) { errEl.hidden = false; resEl.hidden = true; return; }
         errEl.hidden = true;
         var factor = (typeEl.value === "reviewEarly" || typeEl.value === "possession") ? 0.5 : 1;
-        var r = cfAdValorem(v);
+        var cfSt = cfStateKey();
+        var r = (cfSt === "delhi") ? cfAdValoremDelhi(v) : (CF_EXTRA_STATES[cfSt] ? cfExtraFee(cfSt, v) : cfAdValorem(v));
         var tbody = document.getElementById("cfRows");
         if (tbody) {
           tbody.textContent = "";
           r.rows.forEach(function (row) {
             var tr = document.createElement("tr");
-            var slabTxt = (row.to === Infinity) ? t("cfAbove") : ("\u20B9" + cfFmtAmt(row.from) + " \u2013 \u20B9" + cfFmtAmt(row.to));
+            var slabTxt = (row.to === Infinity) ? ((cfSt === "delhi") ? t("cfAboveFmt").replace("{n}", cfFmtAmt(row.from)) : t("cfAbove")) : ("\u20B9" + cfFmtAmt(row.from) + " \u2013 \u20B9" + cfFmtAmt(row.to));
             var cells = [slabTxt, "\u20B9" + cfFmtAmt(row.amount), "\u20B9" + cfFmt(row.rate) + " " + t("cfPer") + " \u20B9" + cfFmtAmt(row.unit), "\u20B9" + cfFmt(row.fee)];
             cells.forEach(function (c) {
               var td = document.createElement("td");
@@ -3731,15 +4200,22 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
         if (totEl) totEl.textContent = "\u20B9" + cfFmt(r.total * factor);
         resEl.hidden = false;
       }
-      function cfOpen() {
+      function cfOpenState(state) {
+        var stateEl = document.getElementById("cfState");
         var panel = document.getElementById("cfPanel");
-        if (!panel) return;
-        panel.hidden = !panel.hidden;
+        if (!stateEl || !panel) return;
+        var wasOpen = !panel.hidden;
+        var sameState = (stateEl.value === state);
+        stateEl.value = state;
+        cfApplyState();
+        panel.hidden = (wasOpen && sameState);
         if (!panel.hidden) { var inp = document.getElementById("cfValue"); if (inp) inp.focus(); }
       }
       (function () {
         var upBtn = document.getElementById("cfOpenUPBtn");
-        if (upBtn) upBtn.addEventListener("click", cfOpen);
+        if (upBtn) upBtn.addEventListener("click", function () { cfOpenState("up"); });
+        var dlBtn = document.getElementById("cfOpenDelhiBtn");
+        if (dlBtn) dlBtn.addEventListener("click", function () { cfOpenState("delhi"); });
         var panel = document.getElementById("cfPanel");
         if (!panel) return;
         var calcBtn = document.getElementById("cfCalcBtn");
@@ -3753,6 +4229,8 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           var res = document.getElementById("cfResult");
           if (res && !res.hidden) cfRender();
         });
+        var stateEl = document.getElementById("cfState");
+        if (stateEl) stateEl.addEventListener("change", cfApplyState);
         cfApplyState();
         var langBtns = document.querySelectorAll("[data-language]");
         for (var i = 0; i < langBtns.length; i++) {
@@ -11766,7 +12244,7 @@ function renderDocChecklist() {
            fetches the live index.html and compares this number — a higher live
            version means an update is waiting, so the refresh reloads to load it.
            Bump this (and the vNNN-rebuild comment) on every deploy. */
-        window.AK_BUILD = 214;
+        window.AK_BUILD = 215;
         initCustomPullToRefresh();
         /* Deep-link: #draft-<id> opens that draft directly */
         (function () {
@@ -16810,7 +17288,7 @@ function respond(q, sysOverride) {
 (function () {
   if (window.__akCollapseDone) return;
   window.__akCollapseDone = true;
-  var TARGETS = ['practice', 'ecourts-help', 'library', 'knowledge', 'citizen-rights', 'bail-ref', 'bail-types', 'paper-decoder', 'arrest-timeline', 'sessions-trial', 'other-trials', 'deadline-calc', 'drafts', 'doc-checklist', 'exam-prep', 'notes', 'vocabulary', 'faq'];
+  var TARGETS = ['practice', 'ecourts-help', 'library', 'knowledge', 'citizen-rights', 'bail-ref', 'bail-types', 'paper-decoder', 'arrest-timeline', 'sessions-trial', 'other-trials', 'deadline-calc', 'drafts', 'doc-checklist', 'exam-prep', 'notes', 'vocabulary', 'll-journey', 'faq'];
   var SHOW = '▼ Show content · सामग्री दिखाएँ';
   var HIDE = '▲ Hide content · सामग्री छिपाएँ';
   var saved = {};
