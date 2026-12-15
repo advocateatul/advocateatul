@@ -4716,7 +4716,7 @@
     "hi": "अभिवचन — वादपत्र व लिखित कथन (आदेश VI-VIII)"
    },
    "sections": "Order VI (pleadings generally), Order VII (plaint), Order VIII (written statement)",
-   "cases": "Ganesh Trading Co. v. Moji Ram (liberal amendment)",
+   "cases": "Ganesh Trading Co. v. Moji Ram (1978) 2 SCC 91 (liberal amendment)",
    "points": [
     {
      "en": "Pleadings are just the two sides' written case — the plaint and the written statement. The golden rule: state only material facts, not the evidence you will use to prove them, keep it concise, and get it verified by the party.",
@@ -4727,16 +4727,16 @@
      "hi": "वादपत्र में बुनियादी चीज़ें होनी ही चाहिए — किस कोर्ट में, कौन पक्ष हैं, वाद कारण क्या है, कोर्ट को हक़ क्यों है, मूल्यांकन कितना है और क्या राहत चाहिए। और कोर्ट फ़ीस का ध्यान रखो — कम हुई तो आदेश VII नियम 11 में वादपत्र नामंज़ूर भी हो सकता है।"
     },
     {
-     "en": "The written statement under Order VIII is the defendant's reply, and time matters: file it within 30 days, extendable to 90, and now 120 with costs. One more trap — a vague, evasive denial will not do; you must deny each allegation specifically.",
-     "hi": "लिखित कथन (आदेश VIII) प्रतिवादी का जवाब है, और समय यहाँ जान है — 30 दिन में दाख़िल करो, 90 तक बढ़ सकता है, अब खर्चे के साथ 120 तक। और गोलमोल इनकार से काम नहीं चलेगा, हर आरोप का साफ़-साफ़ खंडन करना होगा।"
+     "en": "The written statement under Order VIII is the defendant's reply, and time matters: file it within 30 days of service of summons, extendable by the court up to 90 days for reasons recorded in writing. The 120-day outer limit with costs, after which the right to file is forfeited, applies only to commercial disputes. One more trap — a vague, evasive denial will not do; you must deny each allegation specifically.",
+     "hi": "लिखित कथन (आदेश VIII) प्रतिवादी का जवाब है, और समय यहाँ जान है — समन की तामील से 30 दिन में दाख़िल करो; कोर्ट लिखित कारणों से 90 दिन तक बढ़ा सकती है। खर्चे के साथ 120 दिन की अंतिम सीमा, जिसके बाद दाख़िल करने का हक़ ख़त्म हो जाता है, सिर्फ़ वाणिज्यिक विवादों में है। और गोलमोल इनकार से काम नहीं चलेगा, हर आरोप का साफ़-साफ़ खंडन करना होगा।"
     },
     {
      "en": "Set-off and counter-claim sound similar but are not the same. Set-off (Order VIII Rule 6) is when the defendant says, you owe me an ascertained sum of money too, adjust it in this very suit — while a counter-claim (Rule 6A) is the defendant's own separate claim, treated like a cross-suit.",
      "hi": "मुजरा (आदेश VIII नियम 6) और प्रतिदावा (नियम 6A) सुनने में एक जैसे लगते हैं, पर हैं नहीं। मुजरा यानी प्रतिवादी कहे कि वादी का भी उस पर तय रकम का बकाया है, उसी केस में काट लो। प्रतिदावा यानी प्रतिवादी का अपना अलग दावा, जिसे उल्टा वाद जैसा माना जाता है।"
     },
     {
-     "en": "Amendment under Order VI Rule 17 is quite liberal — you can amend at any stage if it is necessary for justice. But the court will say no if the amendment changes the very nature of the suit, or if it is mala fide or badly delayed.",
-     "hi": "संशोधन (आदेश VI नियम 17) के मामले में कोर्ट काफ़ी उदार है — न्याय के लिए किसी भी चरण में अभिवचन बदला जा सकता है। पर अगर इससे वाद की शक्ल ही बदल जाए, या बात दुर्भावना से या बहुत देर से उठाई गई हो, तो मना भी हो सकता है।"
+     "en": "Amendment under Order VI Rule 17 is quite liberal before the trial begins — the court may allow it at any stage if it is necessary to decide the real questions in controversy. But after the trial has commenced, no amendment is allowed unless the party shows that despite due diligence it could not have been raised earlier; and the court will also say no if the amendment changes the very nature of the suit, or if it is mala fide or badly delayed.",
+     "hi": "संशोधन (आदेश VI नियम 17) विचारण शुरू होने से पहले काफ़ी उदार है — असली विवाद तय करने के लिए ज़रूरी हो तो कोर्ट किसी भी चरण में अनुमति दे सकती है। पर विचारण शुरू हो जाने के बाद संशोधन तभी होगा जब पक्षकार दिखाए कि पूरी सावधानी के बावजूद बात पहले नहीं उठाई जा सकती थी; और अगर इससे वाद की शक्ल ही बदल जाए, या बात दुर्भावना से या बहुत देर से उठाई गई हो, तो कोर्ट मना भी कर सकती है।"
     }
    ]
   },
@@ -4745,8 +4745,8 @@
     "en": "Trial of Civil Suits (Order XVIII)",
     "hi": "दीवानी वादों का विचारण (आदेश XVIII)"
    },
-   "sections": "Order XIV (issues), Order XVI (witnesses), Order XVIII (hearing)",
-   "cases": "Bharat Barrel v. Amin Chand (admissions)",
+   "sections": "Order IX (ex parte), Order XIV (issues), Order XVI (witnesses), Order XVIII (hearing), Order XX (judgment)",
+   "cases": "Bharat Barrel & Drum Mfg. Co. v. Amin Chand Payrelal (1999) 3 SCC 35 (burden of proof / presumption)",
    "points": [
     {
      "en": "A civil trial moves in a fixed order, so learn the sequence: issues are framed (Order XIV), then the plaintiff's evidence, then the defendant's evidence, then arguments, then judgment. Issues are simply the disputed facts or law that come out of the pleadings.",
@@ -4761,8 +4761,8 @@
      "hi": "सबूत में मुख्य परीक्षण अब शपथपत्र से होता है (आदेश XVIII नियम 4), 2002 के संशोधन के बाद यही तरीका है, इससे कोर्ट का समय बचता है। पर जिरह अब भी मुँह-ज़बानी होती है, और दस्तावेज़ आते ही प्रदर्शित करके चिह्नित कर दिए जाते हैं।"
     },
     {
-     "en": "Judgment under Order XX should be pronounced in open court within 30 days of arguments. And it cannot be vague — it must decide all the issues, with reasons for each.",
-     "hi": "फ़ैसला (आदेश XX) बहस ख़त्म होने के 30 दिन के अंदर खुले कोर्ट में सुनाया जाना चाहिए। और अधूरा नहीं चलेगा — हर वादपद का फ़ैसला कारणों के साथ होना चाहिए।"
+     "en": "Judgment under Order XX Rule 1 is pronounced in open court. If it is not pronounced at once, every endeavour must be made to pronounce it within 30 days of the conclusion of hearing; in exceptional circumstances the future day fixed shall not ordinarily be beyond 60 days. And it cannot be vague — it must decide all the issues, with reasons for each.",
+     "hi": "फ़ैसला (आदेश XX नियम 1) खुले कोर्ट में सुनाया जाता है। अगर तुरंत न सुनाया जाए तो सुनवाई ख़त्म होने के 30 दिन के अंदर सुनाने का हर प्रयास होना चाहिए; असाधारण हालात में तय की गई अगली तारीख़ आम तौर पर 60 दिन से आगे नहीं होनी चाहिए। और अधूरा नहीं चलेगा — हर वादपद का फ़ैसला कारणों के साथ होना चाहिए।"
     },
     {
      "en": "If the defendant simply does not turn up, the court can proceed ex parte and pass a decree. The defendant is not helpless, though — they can apply under Order IX Rule 13 to set it aside, but they must show sufficient cause for their absence.",
@@ -4776,7 +4776,7 @@
     "hi": "अपीलें (धारा 96, 100; आदेश XLI-XLIII)"
    },
    "sections": "Sec 96 (first appeal), Sec 100 (second appeal), Order XLI-XLIII",
-   "cases": "Kshitish Chandra v. Commissioner of Ranchi (second appeal scope)",
+   "cases": "Kshitish Chandra Purkait v. Santosh Kumar Purkait (1997) 5 SCC 438 (second appeal scope)",
    "points": [
     {
      "en": "A first appeal under Section 96 lies from every original decree — that is the broad right. You can raise questions of both fact and law, and the time limit is 30 or 90 days under limitation law.",
@@ -4787,8 +4787,8 @@
      "hi": "धारा 100 के तहत दूसरी अपील काफ़ी संकरी है — सिर्फ़ हाई कोर्ट में, और सिर्फ़ विधि के सारवान प्रश्न पर। यहाँ तथ्यों को दोबारा तौला नहीं जाएगा, और समय 90 दिन का है।"
     },
     {
-     "en": "Not every order can be appealed, but Order XLIII lists the ones that can. The common examples to remember: rejection of a plaint, interim injunction orders, and rejection of a review.",
-     "hi": "हर आदेश के ख़िलाफ़ अपील नहीं होती, पर आदेश XLIII में कुछ ख़ास आदेश गिनाए गए हैं। याद रखने वाले उदाहरण — वादपत्र की नामंज़ूरी, अंतरिम निषेधाज्ञा का आदेश, और पुनर्विलोकन की ख़ारिजी।"
+     "en": "Not every order can be appealed, but Order XLIII Rule 1 lists the ones that can. The common examples to remember: return of a plaint to the proper court, interim injunction orders, and a remand order. Do not confuse these — rejection of a plaint is a decree appealable under Section 96, and rejection of a review application is not appealable at all.",
+     "hi": "हर आदेश के ख़िलाफ़ अपील नहीं होती, पर आदेश XLIII नियम 1 में कुछ ख़ास आदेश गिनाए गए हैं। याद रखने वाले उदाहरण — वादपत्र सही कोर्ट को लौटाना, अंतरिम निषेधाज्ञा का आदेश, और रिमांड का आदेश। इन्हें मिलाना मत — वादपत्र की नामंज़ूरी डिक्री है, उसके ख़िलाफ़ धारा 96 में अपील होती है, और पुनर्विलोकन आवेदन की ख़ारिजी के ख़िलाफ़ अपील होती ही नहीं।"
     },
     {
      "en": "Two no-appeal points that examiners love: no appeal lies against a consent decree (Section 96(3)), and none in petty suits below the threshold (Section 96(4)).",
