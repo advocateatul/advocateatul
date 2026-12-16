@@ -4941,8 +4941,8 @@
     "en": "Execution of Decrees (Order XXI)",
     "hi": "डिक्रियों का निष्पादन (आदेश XXI)"
    },
-   "sections": "Order XXI; Sec 47 (questions in execution), Sec 51 (modes)",
-   "cases": "Jai Narain Ram Lundia v. Kedar Nath Khetan (executing court limits)",
+   "sections": "Order XXI; Sec 47 (questions in execution), Sec 51 (modes), Sec 56 (no arrest of woman in money decree); Limitation Act Art. 135-136",
+   "cases": "Jai Narain Ram Lundia v. Kedar Nath Khetan, AIR 1956 SC 359 (executing court cannot go behind decree)",
    "points": [
     {
      "en": "Section 51 lists the tools for execution — think of it as the menu. Delivery of property, attachment and sale, arrest and detention, appointment of a receiver, or any other manner the case needs.",
@@ -4953,12 +4953,12 @@
      "hi": "निष्पादन वाली कोर्ट डिक्री के पीछे नहीं जा सकती, यानी वो ये नहीं देख सकती कि डिक्री सही थी या नहीं। धारा 47 में सिर्फ़ इतना तय हो सकता है कि निष्पादन, उन्मोचन या तुष्टि से जुड़ा सवाल क्या है।"
     },
     {
-     "en": "Arrest in execution is not automatic, even for a money decree — wilful default must be proved. And there are limits: no arrest of women or minors, and a subsistence allowance is required.",
-     "hi": "निष्पादन में गिरफ़्तारी अपने आप नहीं होती, धन डिक्री में भी जानबूझकर चूक साबित करनी होगी। और सीमाएँ भी हैं — महिला या नाबालिग की गिरफ़्तारी नहीं, और निर्वाह भत्ता देना ज़रूरी है।"
+     "en": "Arrest in execution is not automatic, even for a money decree — after giving the judgment-debtor a chance to show cause, the court must record reasons, for example that he has the means to pay but refuses or neglects to pay (proviso to Section 51). And there is a hard limit: a woman cannot be arrested or detained in civil prison in execution of a money decree (Section 56); a subsistence allowance is also required.",
+     "hi": "निष्पादन में गिरफ़्तारी अपने आप नहीं होती, धन डिक्री में भी नहीं — निर्णीत-ऋणी को कारण बताने का मौक़ा देने के बाद कोर्ट को कारण लिखने होंगे, जैसे कि उसके पास भुगतान का साधन है पर वह इनकार करता है या टालता है (धारा 51 का परंतुक)। और एक पक्की सीमा है — धन डिक्री के निष्पादन में महिला को गिरफ़्तार करके सिविल कारागार में नहीं रखा जा सकता (धारा 56); निर्वाह भत्ता भी देना ज़रूरी है।"
     },
     {
-     "en": "For limitation, remember two numbers: 12 years for execution of a decree (Article 136, Limitation Act), and 3 years for the first application in some cases. Missing the clock here means losing the right to execute.",
-     "hi": "परिसीमा के दो नंबर याद रखो — डिक्री के निष्पादन के लिए 12 साल (अनुच्छेद 136), और कुछ मामलों में पहले आवेदन के लिए 3 साल। समय निकल गया तो निष्पादन का हक़ भी हाथ से जा सकता है।"
+     "en": "For limitation, remember the numbers properly: 12 years for execution of a decree (Article 136, Limitation Act), only 3 years for a mandatory-injunction decree (Article 135), and no limitation at all for enforcing a perpetual-injunction decree. Missing the clock here means losing the right to execute.",
+     "hi": "परिसीमा के नंबर सही से याद रखो — डिक्री के निष्पादन के लिए 12 साल (परिसीमा अधिनियम, अनुच्छेद 136), आज्ञापक निषेधाज्ञा की डिक्री के लिए सिर्फ़ 3 साल (अनुच्छेद 135), और स्थायी निषेधाज्ञा की डिक्री लागू कराने के लिए कोई परिसीमा ही नहीं। समय निकल गया तो निष्पादन का हक़ भी हाथ से जा सकता है।"
     },
     {
      "en": "Third-party objections under Order XXI Rule 58 are not brushed aside — they are adjudicated like a suit. And auction purchasers get protection as bona fide buyers, which is why auctions carry some safety for buyers.",
@@ -4971,28 +4971,28 @@
     "en": "Temporary Injunctions (Order XXXIX)",
     "hi": "अस्थायी निषेधाज्ञाएं (आदेश XXXIX)"
    },
-   "sections": "Order XXXIX R.1-5; Sec 94 (supplemental proceedings)",
-   "cases": "Wander Ltd. v. Antox India (injunction principles)",
+   "sections": "Order XXXIX R.1-5, 2A, 3A, 6-7; Sec 94 (supplemental proceedings)",
+   "cases": "Wander Ltd. v. Antox India P. Ltd., 1990 Supp SCC 727 (injunction principles / appellate restraint)",
    "points": [
     {
      "en": "For a temporary injunction, remember the three golden tests from Wander Ltd. — prima facie case, balance of convenience, and irreparable injury. All three must be satisfied together; two out of three will not do.",
      "hi": "अस्थायी निषेधाज्ञा के लिए वांडर लिमिटेड वाले तीन सुनहरे परीक्षण याद रखो — प्रथम दृष्टया मामला, सुविधा का संतुलन, और अपूरणीय क्षति। तीनों एक साथ पूरे होने चाहिए, दो से काम नहीं चलेगा।"
     },
     {
-     "en": "In real urgency, the court can grant an ex parte ad-interim injunction under Rule 3 without even issuing notice. But it must record reasons, and the order is returnable within 30 days — so the other side gets heard soon.",
-     "hi": "बहुत ज़रूरी हालत में कोर्ट बिना नोटिस के भी एकपक्षीय अंतरिम निषेधाज्ञा (नियम 3) दे सकता है। पर कारण लिखने होंगे, और आदेश 30 दिन में वापसी योग्य होता है, ताकि दूसरा पक्ष भी जल्द सुन लिया जाए।"
+     "en": "In real urgency, where delay would defeat the object, the court can grant an ex parte ad-interim injunction under Rule 3 without first issuing notice — but it must record reasons, and the applicant must at once serve the application, affidavit, plaint and documents on the other side. Under Rule 3A the court must then endeavour to finally dispose of the application within 30 days of the grant, recording reasons if it cannot — the order does not simply expire in 30 days.",
+     "hi": "बहुत ज़रूरी हालत में, जहाँ देर से उद्देश्य ही ख़त्म हो जाए, कोर्ट नियम 3 में बिना पहले नोटिस दिए एकपक्षीय अंतरिम निषेधाज्ञा दे सकती है — पर कारण लिखने होंगे, और आवेदक को आवेदन, शपथपत्र, वादपत्र और दस्तावेज़ तुरंत दूसरे पक्ष को देने होंगे। फिर नियम 3A में कोर्ट को आदेश के 30 दिन के अंदर आवेदन का अंतिम निपटारा करने का प्रयास करना है, न हो सके तो कारण लिखने हैं — आदेश 30 दिन में अपने आप ख़त्म नहीं हो जाता।"
     },
     {
      "en": "An injunction is basically a stop order for the disputed property. It can restrain waste, damage, alienation, or dispossession — for example, stopping someone from selling off or damaging property while the case is pending.",
      "hi": "निषेधाज्ञा असल में विवादित संपत्ति पर रुको का आदेश है। इससे अपव्यय, नुक़सान, अंतरण या बेदख़ली रोकी जा सकती है — जैसे केस चलते हुए कोई संपत्ति बेच न दे या बिगाड़ न दे।"
     },
     {
-     "en": "Breaching an injunction is serious: detention in civil prison up to 3 months plus attachment of property under Order XXXIX Rule 2A. So an injunction is not just advice — disobeying it has teeth.",
-     "hi": "निषेधाज्ञा तोड़ना हल्की बात नहीं है — आदेश XXXIX नियम 2A में 3 महीने तक सिविल कारावास और संपत्ति की कुर्की हो सकती है। यानी निषेधाज्ञा सिर्फ़ सलाह नहीं, उसे न मानने की क़ीमत है।"
+     "en": "Breaching an injunction is serious: under Order XXXIX Rule 2A the court may attach the defaulter's property and detain him in civil prison for up to 3 months. The attachment cannot remain in force for more than 1 year; if the breach still continues, the property may be sold and compensation awarded to the injured party. So an injunction is not just advice — disobeying it has teeth.",
+     "hi": "निषेधाज्ञा तोड़ना हल्की बात नहीं है — आदेश XXXIX नियम 2A में कोर्ट उल्लंघन करने वाले की संपत्ति कुर्क कर सकती है और उसे 3 महीने तक सिविल कारागार में रख सकती है। कुर्की 1 साल से ज़्यादा नहीं रह सकती; उल्लंघन फिर भी जारी रहे तो संपत्ति बेचकर पीड़ित पक्ष को मुआवज़ा दिया जा सकता है। यानी निषेधाज्ञा सिर्फ़ सलाह नहीं, उसे न मानने की क़ीमत है।"
     },
     {
-     "en": "Interim relief is not limited to injunctions. In suits, you can also get appointment of a receiver (Order XL) or interim sale of perishables — things that would rot or lose value if you waited for the final decree.",
-     "hi": "अंतरिम राहत सिर्फ़ निषेधाज्ञा तक सीमित नहीं है। वाद में रिसीवर की नियुक्ति (आदेश XL) भी हो सकती है, और जो चीज़ें सड़ सकती हैं या जिनकी क़ीमत घट सकती है, उनकी अंतरिम बिक्री भी — फ़ाइनल फ़ैसले का इंतज़ार करने से नुक़सान होता।"
+     "en": "Interim relief is not limited to injunctions. In suits, you can also get appointment of a receiver (Order XL) or interim sale of perishables under Order XXXIX Rule 6 — things that would rot or lose value if you waited for the final decree.",
+     "hi": "अंतरिम राहत सिर्फ़ निषेधाज्ञा तक सीमित नहीं है। वाद में रिसीवर की नियुक्ति (आदेश XL) भी हो सकती है, और जो चीज़ें सड़ सकती हैं या जिनकी क़ीमत घट सकती है, उनकी आदेश XXXIX नियम 6 में अंतरिम बिक्री भी — फ़ाइनल फ़ैसले का इंतज़ार करने से नुक़सान होता।"
     }
    ]
   },
@@ -5001,20 +5001,20 @@
     "en": "Summary Suits (Order XXXVII)",
     "hi": "संक्षिप्त वाद (आदेश XXXVII)"
    },
-   "sections": "Order XXXVII",
-   "cases": "Mechelec Engineers v. Basic Equipment Corp. (leave to defend test)",
+   "sections": "Order XXXVII R.1-3 (summary procedure, leave to defend)",
+   "cases": "Mechelec Engineers & Manufacturers v. Basic Equipment Corp., (1976) 4 SCC 687 (leave to defend test)",
    "points": [
     {
-     "en": "Summary suits are the fast lane for recovery, but only for certain claims: bills of exchange, promissory notes, and written contracts with liquidated sums. The catch for the defendant: they need leave to defend before they can even contest.",
-     "hi": "संक्षिप्त वाद वसूली का तेज़ रास्ता है, पर सिर्फ़ कुछ दावों के लिए — विनिमय पत्र, वचन पत्र, और तय रकम वाले लिखित अनुबंध। प्रतिवादी के लिए पेंच ये है कि लड़ने से पहले उसे प्रतिरक्षा की अनुमति लेनी होगी।"
+     "en": "Summary suits are the fast lane for recovery, but only for certain claims: bills of exchange, hundis and promissory notes, and suits only to recover a debt or liquidated demand arising on a written contract, an enactment, or a guarantee. The catch for the defendant: they need leave to defend before they can even contest.",
+     "hi": "संक्षिप्त वाद वसूली का तेज़ रास्ता है, पर सिर्फ़ कुछ दावों के लिए — विनिमय पत्र, हुंडी और वचन पत्र, और लिखित अनुबंध, किसी अधिनियम या प्रत्याभूति से उठा ऋण या तय रकम (liquidated demand) वसूलने के वाद। प्रतिवादी के लिए पेंच ये है कि लड़ने से पहले उसे प्रतिरक्षा की अनुमति लेनी होगी।"
     },
     {
-     "en": "The timeline is tight: on service, the defendant has just 10 days to enter appearance. Then the plaintiff seeks a decree, and the defendant has to apply for leave to defend — there is no leisurely written statement stage here.",
-     "hi": "समय यहाँ बहुत कसा हुआ है — तामील के बाद प्रतिवादी को सिर्फ़ 10 दिन में हाज़िरी दर्ज करानी होती है। फिर वादी डिक्री मांगता है, और प्रतिवादी को प्रतिरक्षा की अनुमति के लिए आवेदन करना होता है, आराम से लिखित कथन का मौक़ा यहाँ नहीं मिलता।"
+     "en": "The timeline is tight, and there are two clocks of 10 days each: on service, the defendant has just 10 days to enter appearance; then the plaintiff serves a summons for judgment, and the defendant has another 10 days from its service to apply for leave to defend — there is no leisurely written statement stage here.",
+     "hi": "समय यहाँ बहुत कसा हुआ है, और दो घड़ियाँ, हर एक 10 दिन की चलती हैं — तामील के बाद प्रतिवादी को सिर्फ़ 10 दिन में हाज़िरी दर्ज करानी होती है; फिर वादी निर्णय के लिए समन भेजता है, और उसकी तामील से प्रतिवादी को प्रतिरक्षा की अनुमति के लिए आवेदन करने के लिए और 10 दिन मिलते हैं। आराम से लिखित कथन का मौक़ा यहाँ नहीं मिलता।"
     },
     {
-     "en": "The Mechelec test decides leave, and it is worth memorising in three parts: a triable issue gets unconditional leave; a plausible defence gets conditional leave; and a moonshine, hopeless defence gets refused.",
-     "hi": "मेकेलेक परीक्षण से अनुमति तय होती है, इसे तीन हिस्सों में याद रखो — विचारणीय मुद्दा हो तो बिना शर्त अनुमति, ठीक-ठाक लगने वाली प्रतिरक्षा हो तो शर्त के साथ, और बिल्कुल निराधार बात हो तो इनकार।"
+     "en": "The Mechelec test decides leave, and it is worth memorising: a good defence or a triable issue gets unconditional leave; facts that may establish a defence at trial get leave on conditions; and a moonshine, hopeless defence gets refused.",
+     "hi": "मेकेलेक परीक्षण से अनुमति तय होती है, इसे याद रखो — अच्छी प्रतिरक्षा या विचारणीय मुद्दा हो तो बिना शर्त अनुमति; ऐसे तथ्य हों जिनसे विचारण में प्रतिरक्षा बन सकती हो तो शर्त के साथ अनुमति; और बिल्कुल निराधार (moonshine) बात हो तो इनकार।"
     },
     {
      "en": "If leave is refused, or the defendant defaults, a decree follows immediately. That is exactly why summary suits are so powerful for creditors — there is no long trial to hide behind.",
