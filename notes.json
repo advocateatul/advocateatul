@@ -5041,12 +5041,12 @@
      "hi": "अचल संपत्ति के कब्ज़े के लिए समय काफ़ी लंबा है — 12 साल (अनुच्छेद 64-65)। ज़मीन-जायदाद के झगड़े धीरे चलते हैं, इसलिए क़ानून ने यहाँ पैसे के दावे से ज़्यादा समय दिया है।"
     },
     {
-     "en": "An appeal to the High Court from a decree must be filed within 90 days (Article 116). Ninety days sounds generous until you are chasing certified copies, so do not sit on it.",
-     "hi": "डिक्री के ख़िलाफ़ हाई कोर्ट में अपील के लिए 90 दिन हैं (अनुच्छेद 116)। सुनने में ज़्यादा लगते हैं, पर प्रमाणित प्रतियाँ वगैरह जुटाते-जुटाते समय निकल जाता है, इसलिए टालना ठीक नहीं।"
+     "en": "An appeal under the CPC from a decree or order to the High Court must be filed within 90 days, and to any other court within 30 days (Article 116). 90 days sounds generous until you are chasing certified copies, so do not sit on it.",
+     "hi": "डिक्री या आदेश के ख़िलाफ़ CPC में हाई कोर्ट में अपील के लिए 90 दिन हैं, और किसी अन्य कोर्ट में अपील के लिए 30 दिन (अनुच्छेद 116)। 90 दिन सुनने में ज़्यादा लगते हैं, पर प्रमाणित प्रतियाँ वगैरह जुटाते-जुटाते समय निकल जाता है, इसलिए टालना ठीक नहीं।"
     },
     {
-     "en": "For the Supreme Court, an SLP also gets 90 days from the High Court judgment. Same number as the High Court appeal, different court — do not mix up the starting point, which is the High Court judgment here.",
-     "hi": "सुप्रीम कोर्ट में एसएलपी के लिए भी 90 दिन हैं, हाई कोर्ट के फ़ैसले से गिने जाते हैं। नंबर वही है जो हाई कोर्ट अपील का है, पर शुरुआत का बिंदु अलग है — यहाँ हाई कोर्ट का फ़ैसला।"
+     "en": "For the Supreme Court, an SLP ordinarily gets 90 days from the judgment or order challenged. But remember the two 60-day exceptions: where the High Court refused a certificate of fitness to appeal, 60 days from that refusal; and in a criminal case involving a death sentence, 60 days from the judgment.",
+     "hi": "सुप्रीम कोर्ट में एसएलपी के लिए आम तौर पर 90 दिन हैं, चुनौती दिए गए फ़ैसले या आदेश से गिने जाते हैं। पर 60 दिन वाले दो अपवाद याद रखो — जहाँ हाई कोर्ट ने अपील की उपयुक्तता का प्रमाणपत्र देने से इनकार किया हो, वहाँ उस इनकार से 60 दिन; और मृत्यु दंड वाले आपराधिक मामले में फ़ैसले से 60 दिन।"
     },
     {
      "en": "If an ex parte decree went against you, you have just 30 days to apply to set it aside (Article 123). Thirty days is short, so this is one deadline you really cannot afford to miss.",
@@ -5057,29 +5057,31 @@
      "hi": "डिक्री के निष्पादन के लिए 12 साल हैं (अनुच्छेद 136) — और ये धन डिक्री पर भी लागू होता है। (अनुच्छेद 137 का 3 साल का समय सिर्फ उन आवेदनों के लिए है जिनका अपना कोई अनुच्छेद नहीं है।)"
     },
     {
-     "en": "Condonation of delay under Section 5 is a lifeline, but only for appeals and applications — not for suits, as tied to Article 137 in the source point. Remember the boundary: suits do not get this benefit.",
-     "hi": "धारा 5 से विलंब माफी एक सहारा है, पर सिर्फ़ अपीलों और आवेदनों के लिए — वादों के लिए नहीं, जैसा अनुच्छेद 137 से जुड़ा है। सीमा साफ़ है कि वादों को ये फ़ायदा नहीं मिलता।"
+     "en": "Condonation of delay under Section 5 is a lifeline, but only for appeals and applications — never for suits, and not even for applications under Order XXI CPC (execution), which Section 5 expressly excludes. You must show sufficient cause; the approach is liberal and justice-oriented (Katiji), but the boundary is fixed.",
+     "hi": "धारा 5 से विलंब माफी एक सहारा है, पर सिर्फ़ अपीलों और आवेदनों के लिए — वादों के लिए कभी नहीं, और आदेश XXI CPC (निष्पादन) के आवेदनों के लिए भी नहीं, जिन्हें धारा 5 ने साफ़ तौर पर बाहर रखा है। पर्याप्त कारण दिखाना होगा; नज़रिया उदार और न्याय की ओर झुका है (कटीजी), पर सीमा तय है।"
     }
-   ]
+   ],
+   "sections": "Limitation Act, 1963 — Sec 5; Articles 19, 64-65, 116, 123, 136-137; Supreme Court Rules, 2013, Order XXI R.1 (civil SLP), Order XXII R.1 (criminal SLP)",
+   "cases": "Collector, Land Acquisition, Anantnag v. Mst. Katiji, (1987) 2 SCC 107 (Sec 5 — liberal, justice-oriented approach to sufficient cause)"
   },
   {
-   "cases": "Siddalingamma v. Mamtha Shenoy (2001, notice to caveator mandatory); Nirmal Chandra Dutta v. Girindra Narayan Roy (1978, caveat lies wherever interim order expected)",
+   "cases": "Nirmal Chandra Dutta v. Girindra Narayan Roy, AIR 1978 Cal 492 (caveat must specify the expected application and the right to appear; it is to oppose, not to support the other side)",
    "points": [
     {
-     "en": "A caveat is basically an advance warning you file in court. Where a suit, appeal, or revision is expected, you ask the court: before you pass any interim or ex parte order, hear me first.",
-     "hi": "कैवियट एक तरह की पहले से दी गई चेतावनी है जो कोर्ट में दाख़िल की जाती है। जहाँ वाद, अपील या पुनरीक्षण की उम्मीद हो, वहाँ तुम कोर्ट से कहते हो — कोई अंतरिम या एकपक्षीय आदेश देने से पहले मुझे भी सुन लो।"
+     "en": "A caveat is basically an advance warning you file in court. Where an application is expected in a suit or proceeding, a person claiming a right to appear on its hearing asks the court: before you pass any interim or ex parte order, hear me first (Section 148A(1)).",
+     "hi": "कैवियट एक तरह की पहले से दी गई चेतावनी है जो कोर्ट में दाख़िल की जाती है। जहाँ किसी वाद या कार्यवाही में आवेदन आने की उम्मीद हो, वहाँ उसकी सुनवाई में उपस्थित होने का हक़ जताने वाला व्यक्ति कोर्ट से कहता है — कोई अंतरिम या एकपक्षीय आदेश देने से पहले मुझे भी सुन लो (धारा 148A(1))।"
     },
     {
-     "en": "It stays alive for 90 days from lodging, so it is not forever — it needs renewing if the threat lasts longer. The petition must give the caveator's name, address, and the nature of the claim, and the court keeps a caveat register.",
-     "hi": "ये दाख़िल होने से 90 दिन तक ही चलती है, हमेशा के लिए नहीं — ख़तरा लंबा चले तो दोबारा दाख़िल करनी होगी। याचिका में कैवियटकर्ता का नाम, पता और दावे का स्वरूप होना चाहिए, और कोर्ट इसका एक रजिस्टर रखता है।"
+     "en": "It stays alive for 90 days from lodging, unless the expected application is made before that period expires — so it is not forever, and needs renewing if the threat lasts longer. The caveator must also serve notice of the caveat on the person expected to apply, and must specify the expected application and his right to appear; a vague caveat is not maintainable.",
+     "hi": "ये दाख़िल होने से 90 दिन तक ही चलती है, जब तक कि अपेक्षित आवेदन उस अवधि के ख़त्म होने से पहले न आ जाए — हमेशा के लिए नहीं, ख़तरा लंबा चले तो दोबारा दाख़िल करनी होगी। कैवियटकर्ता को कैवियट की सूचना उस व्यक्ति को भी देनी होती है जिसके आवेदन की उम्मीद है, और अपेक्षित आवेदन व उपस्थित होने का अपना हक़ साफ़ बताना होता है; धुंधली कैवियट नहीं चलती।"
     },
     {
-     "en": "Once a caveat is in force, the court must serve notice of every interim-relief application on the caveator. If the court passes an ex parte order without that notice, that is a strong ground to get it set aside.",
-     "hi": "कैवियट लागू हो तो अंतरिम राहत के हर आवेदन की सूचना कैवियटकर्ता को देनी ही होगी। बिना सूचना एकपक्षीय आदेश दे दिया जाए, तो उसे रद्द कराने का ये एक मज़बूत आधार बन जाता है।"
+     "en": "Once a caveat is in force, the court must serve notice of the application on the caveator, and the applicant must forthwith serve a copy of the application and its documents on the caveator at the caveator's expense. If an ex parte order is passed ignoring a live caveat, that is a strong ground to get it set aside.",
+     "hi": "कैवियट लागू हो तो कोर्ट को आवेदन की सूचना कैवियटकर्ता को देनी ही होगी, और आवेदक को आवेदन व उसके दस्तावेज़ों की प्रति कैवियटकर्ता के ख़र्च पर तुरंत उसे देनी होगी। ज़िंदा कैवियट को नज़रअंदाज़ करके एकपक्षीय आदेश दे दिया जाए, तो उसे रद्द कराने का ये एक मज़बूत आधार बन जाता है।"
     },
     {
-     "en": "A common confusion: filing a caveat does not make you a party to the suit. It only secures your right to be heard, and you can lodge it in any civil court, including the High Court and Supreme Court.",
-     "hi": "एक ग़लतफ़हमी दूर कर लो — कैवियट दाख़िल करने से तुम वाद के पक्षकार नहीं बन जाते। इससे सिर्फ़ सुने जाने का हक़ सुरक्षित होता है, और इसे किसी भी सिविल कोर्ट में, हाई कोर्ट और सुप्रीम कोर्ट तक में, दाख़िल किया जा सकता है।"
+     "en": "A common confusion: filing a caveat does not make you a party to the suit. It only secures your right to be heard. It can be lodged in the civil court where the application is expected, including the High Court; in the Supreme Court a caveat is governed by that Court's own Rules.",
+     "hi": "एक ग़लतफ़हमी दूर कर लो — कैवियट दाख़िल करने से तुम वाद के पक्षकार नहीं बन जाते। इससे सिर्फ़ सुने जाने का हक़ सुरक्षित होता है। इसे उस सिविल कोर्ट में दाख़िल किया जा सकता है जहाँ आवेदन की उम्मीद हो, हाई कोर्ट समेत; सुप्रीम कोर्ट में कैवियट उस कोर्ट के अपने नियमों से चलती है।"
     },
     {
      "en": "Practical tip for urgent injunction work: always check the caveat register first. A live caveat turns what you hoped would be an ex parte order into a contested hearing — better to know that before you file.",
@@ -5097,28 +5099,28 @@
     "en": "Modes of Execution — Attachment, Arrest & Sale",
     "hi": "निष्पादन के तरीके — कुर्की, गिरफ्तारी व विक्रय"
    },
-   "sections": "Order XXI, Rules 11-106 CPC; Sec 55-59 CPC",
-   "cases": "Jai Narain Ram Lundia v. Kedar Nath Khetan (execution jurisdiction)",
+   "sections": "Order XXI, Rules 11-106 CPC; Sec 47, 55-60 CPC",
+   "cases": "Jai Narain Ram Lundia v. Kedar Nath Khetan, AIR 1956 SC 359 (executing court cannot go behind the decree)",
    "points": [
     {
      "en": "Execution starts with an application under Order XXI Rule 11 — that is the formal kick-off. And keep the clock in mind: the limitation period for executing a decree is 12 years (Article 136, Limitation Act).",
      "hi": "निष्पादन की शुरुआत आदेश XXI नियम 11 के आवेदन से होती है, यही औपचारिक पहला क़दम है। और समय भी याद रखो — डिक्री निष्पादित करने की सीमा 12 साल है (अनुच्छेद 136)।"
     },
     {
-     "en": "Attachment works differently for different property: movables can be seized, while immovables are attached by a prohibitory order. But not everything can be touched — exempt items like tools of trade and wearing apparel are protected.",
-     "hi": "कुर्की हर संपत्ति पर एक जैसी नहीं होती — चल संपत्ति ज़ब्त की जा सकती है, अचल संपत्ति निषेधात्मक आदेश से कुर्क होती है। पर सब कुछ नहीं छुआ जा सकता — व्यवसाय के औज़ार और पहनने के कपड़े जैसी छूट वाली चीज़ें सुरक्षित हैं।"
+     "en": "Attachment works differently for different property: movables can be seized, while immovables are attached by a prohibitory order. But not everything can be touched — Section 60 exempts items like tools of trade and wearing apparel, so check the exempt list before attaching.",
+     "hi": "कुर्की हर संपत्ति पर एक जैसी नहीं होती — चल संपत्ति ज़ब्त की जा सकती है, अचल संपत्ति निषेधात्मक आदेश से कुर्क होती है। पर सब कुछ नहीं छुआ जा सकता — धारा 60 में व्यवसाय के औज़ार और पहनने के कपड़े जैसी चीज़ें छूट में हैं, इसलिए कुर्की से पहले छूट वाली सूची देख लो।"
     },
     {
-     "en": "A judgment-debtor can be arrested and detained in execution, up to a maximum of 3 months. But women and certain protected persons are exempt under Sections 55-59, so arrest is not a blanket power.",
-     "hi": "निष्पादन में निर्णय-ऋणी को गिरफ़्तार करके निरुद्ध किया जा सकता है, ज़्यादा से ज़्यादा 3 महीने तक। पर धारा 55-59 में महिलाएँ और कुछ संरक्षित व्यक्ति छूट में हैं, इसलिए गिरफ़्तारी हर किसी पर नहीं चलती।"
+     "en": "A judgment-debtor can be arrested and detained in civil prison in execution of a money decree, but Section 58 caps it by amount: up to 3 months where the decree exceeds Rs. 5,000, up to 6 weeks where it exceeds Rs. 2,000 but not Rs. 5,000, and no detention at all where it does not exceed Rs. 2,000. A woman cannot be arrested in execution of a money decree (Section 56).",
+     "hi": "धन डिक्री के निष्पादन में निर्णीत-ऋणी को गिरफ़्तार करके सिविल कारागार में रखा जा सकता है, पर धारा 58 में रकम के हिसाब से सीमा है — डिक्री 5,000 रुपये से ज़्यादा हो तो ज़्यादा से ज़्यादा 3 महीने, 2,000 रुपये से ज़्यादा पर 5,000 रुपये तक हो तो ज़्यादा से ज़्यादा 6 सप्ताह, और 2,000 रुपये तक हो तो निरोध ही नहीं। धन डिक्री के निष्पादन में महिला को गिरफ़्तार नहीं किया जा सकता (धारा 56)।"
     },
     {
-     "en": "Sale comes after proclamation: the attached property is sold by public auction. And here is a useful detail — the decree-holder may seek set-off of the purchase price against the decretal amount, instead of paying fresh and recovering separately.",
-     "hi": "बिक्री उद्घोषणा के बाद सार्वजनिक नीलामी से होती है। एक काम की बात — डिक्रीदार ख़रीद की रक़म का डिक्री की रक़म से समायोजन मांग सकता है, यानी अलग से पैसा देकर फिर वसूलने का झंझट नहीं।"
+     "en": "Sale comes after proclamation under Rule 66: the attached property is sold by public auction. And here is a useful detail — the decree-holder cannot bid or buy without the court's express permission (Rule 72); where he buys with permission, the purchase price may be set off against the decretal amount instead of paying fresh and recovering separately.",
+     "hi": "बिक्री नियम 66 की उद्घोषणा के बाद सार्वजनिक नीलामी से होती है। एक काम की बात — डिक्रीदार कोर्ट की साफ़ अनुमति के बिना बोली नहीं लगा सकता और ख़रीद नहीं सकता (नियम 72); अनुमति से ख़रीदे तो ख़रीद की रकम का डिक्री की रकम से समायोजन हो सकता है, यानी अलग से पैसा देकर फिर वसूलने का झंझट नहीं।"
     },
     {
-     "en": "Third-party objections under Order XXI Rule 58 get a full adjudication, not a summary dismissal. If a stranger claims title to the attached property, they get a proper hearing — that is the protection built into the rule.",
-     "hi": "तीसरे पक्ष की आपत्तियाँ आदेश XXI नियम 58 में हल्के में ख़ारिज नहीं होतीं, उनका पूरा न्यायनिर्णय होता है। कुर्क संपत्ति पर अपना हक़ जताने वाले बाहरी व्यक्ति को ठीक से सुना जाता है, यही इस नियम की सुरक्षा है।"
+     "en": "Third-party claims and objections under Order XXI Rule 58 get a full adjudication, including questions of title — not a summary dismissal. But the court will not entertain a claim made after the attached property is already sold, or one designedly or unnecessarily delayed.",
+     "hi": "तीसरे पक्ष के दावे और आपत्तियाँ आदेश XXI नियम 58 में हल्के में ख़ारिज नहीं होतीं, हक़ (title) के सवाल समेत उनका पूरा न्यायनिर्णय होता है। पर कुर्क संपत्ति बिक जाने के बाद किया गया दावा, या जानबूझकर या बेवजह देर से किया गया दावा, कोर्ट नहीं सुनेगी।"
     }
    ]
   },
