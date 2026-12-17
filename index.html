@@ -1618,6 +1618,20 @@ html[data-theme="dark"] .la-doc-row{background:rgba(255,255,255,.06)}
     .exam-q { margin: 16px 0; }
     .exam-q-text { font-weight: 700; }
     .exam-expl { font-size: .9rem; margin-top: 8px; }
+    .juris-papers { margin-top: 34px; }
+    .juris-papers h3 { font-size: clamp(1.25rem, 2.6vw, 1.7rem); font-weight: 800; margin: 8px 0; }
+    .juris-papers h4 { font-size: 1.15rem; font-weight: 800; margin: 26px 0 8px; }
+    .juris-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 16px 0; }
+    .juris-card { display: block; background: var(--paper-2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; color: var(--ink); text-decoration: none; }
+    .juris-card strong, .juris-card span, .juris-card small { display: block; }
+    .juris-card span { margin-top: 4px; }
+    .juris-card small { margin-top: 8px; opacity: .75; }
+    .juris-qlist { margin: 12px 0 12px 22px; }
+    .juris-q { margin: 14px 0; }
+    .juris-q strong, .juris-q span, .juris-q small { display: block; }
+    .juris-q small { margin-top: 4px; opacity: .8; }
+    .juris-note { font-size: .9rem; opacity: .8; }
+
     .analysis-para p { margin: 8px 0; }
     html[data-theme="dark"] .notes-print-btn { border-color: rgba(255,255,255,.3); }
     html[data-theme="dark"] .notes-print-btn:hover { border-color: #f9fcff; }
@@ -2760,6 +2774,44 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
         </div>
         <p id="examScore"></p>
         <div id="examPrepContent"></div>
+        <div class="juris-papers" id="jurisprudence-papers">
+          <h3>⚖️ विधिशास्त्र के पुराने पेपर · Jurisprudence Previous Papers</h3>
+          <p>B.A. LL.B. 5वें सेमेस्टर, विधिशास्त्र-I (विधि सिद्धांत) के पुराने साल के पेपर — CCSU। हर पेपर में 100 अंक: खण्ड-अ 5×4, खण्ड-ब 2×10, खण्ड-स 3×20।<br>
+          Previous year papers of B.A. LL.B. 5th Semester, Jurisprudence-I (Legal Theory) — CCSU. Each paper is of 100 marks: Section-A 5×4, Section-B 2×10, Section-C 3×20.</p>
+          <div class="section-search" role="search">
+            <input type="search" id="jurisPaperSearch" placeholder="पेपर या सवाल खोजें… / Search papers or questions…" aria-label="Search jurisprudence papers" autocomplete="off" />
+          </div>
+          <div class="juris-grid">
+<a class="juris-card" target="_blank" rel="noopener" href="https://www.ccsustudy.com/papers/ballb-5-sem-jurisprudence-1-legal-theory-ns-3445-dec-2025.pdf"><strong>विधिशास्त्र-I (विधि सिद्धांत) — दिसंबर 2025</strong><span>Jurisprudence-I (Legal Theory) — December 2025</span><small>B.A. LL.B. 5वाँ सेमेस्टर · B.A. LL.B. 5th Semester · 100 अंक / 100 marks · पेपर खोलें / Open paper ↗</small></a>
+<a class="juris-card" target="_blank" rel="noopener" href="https://www.ccsustudy.com/papers/ballb-5-sem-legal-theory-ns-3445-dec-2024.pdf"><strong>विधिशास्त्र-I (विधि सिद्धांत) — दिसंबर 2024</strong><span>Jurisprudence-I (Legal Theory) — December 2024</span><small>B.A. LL.B. 5वाँ सेमेस्टर · B.A. LL.B. 5th Semester · 100 अंक / 100 marks · पेपर खोलें / Open paper ↗</small></a>
+<a class="juris-card" target="_blank" rel="noopener" href="https://www.ccsustudy.com/papers/ballb-5-sem-jurisprudence-1-legal-theory-ns-3445-dec-2022.pdf"><strong>विधिशास्त्र-I (विधि सिद्धांत) — दिसंबर 2022</strong><span>Jurisprudence-I (Legal Theory) — December 2022</span><small>B.A. LL.B. 5वाँ सेमेस्टर · B.A. LL.B. 5th Semester · 100 अंक / 100 marks · पेपर खोलें / Open paper ↗</small></a>
+<a class="juris-card" target="_blank" rel="noopener" href="https://www.ccsustudy.com/papers/ballb-5-sem-jurisprudence-1-legal-theory-ns-3445-cv3-dec-2021.pdf"><strong>विधिशास्त्र-I (विधि सिद्धांत) — दिसंबर 2021</strong><span>Jurisprudence-I (Legal Theory) — December 2021</span><small>B.A. LL.B. 5वाँ सेमेस्टर · B.A. LL.B. 5th Semester · 100 अंक / 100 marks · पेपर खोलें / Open paper ↗</small></a>
+<a class="juris-card" target="_blank" rel="noopener" href="https://www.ccsustudy.com/papers/ballb-5-sem-jurisprudence-1-legal-theory-ns-3445-dec-2020.pdf"><strong>विधिशास्त्र-I (विधि सिद्धांत) — दिसंबर 2020</strong><span>Jurisprudence-I (Legal Theory) — December 2020</span><small>B.A. LL.B. 5वाँ सेमेस्टर · B.A. LL.B. 5th Semester · 100 अंक / 100 marks · पेपर खोलें / Open paper ↗</small></a>
+<a class="juris-card" target="_blank" rel="noopener" href="https://www.ccsustudy.com/papers/ballb-5-sem-jurisprudence-1-legal-thory-ns-3445-nov-2019.pdf"><strong>विधिशास्त्र-I (विधि सिद्धांत) — नवंबर 2019</strong><span>Jurisprudence-I (Legal Theory) — November 2019</span><small>B.A. LL.B. 5वाँ सेमेस्टर · B.A. LL.B. 5th Semester · 100 अंक / 100 marks · पेपर खोलें / Open paper ↗</small></a>
+          </div>
+          <h4>⭐ सबसे महत्वपूर्ण सवाल · Most Important Questions</h4>
+          <p>ऊपर के 6 पेपरों (2019–2025) का विश्लेषण करके चुने गए सवाल — जो बार-बार आए हैं, वही यहाँ हैं।<br>
+          Chosen after analysing the 6 papers above (2019–2025) — only questions that actually repeated are listed here.</p>
+          <ol class="juris-qlist">
+<li class="juris-q"><strong>केल्सन का शुद्ध विधि सिद्धांत और मूल मानक (Grundnorm) समझाइए।</strong><span>Explain Kelsen's Pure Theory of Law and the Grundnorm.</span><small>2019 छोड़कर हर पेपर में — 2025 (4+10 अंक), 2024 (4+20 अंक), 2022 (20), 2021, 2020 (20) · 20 अंक<br>In every paper except 2019 — 2025 (4+10 marks), 2024 (4+20), 2022 (20), 2021, 2020 (20) · 20 marks</small></li>
+<li class="juris-q"><strong>“विधि संप्रभु का आदेश है” — ऑस्टिन के इस कथन की आलोचनात्मक विवेचना कीजिए।</strong><span>“Law is the command of the Sovereign” — critically discuss Austin's view.</span><small>सभी 6 पेपरों में — 2025 (10), 2024 (20), 2022 (10), 2021, 2020 (4), 2019 (10) · 20 अंक<br>In all 6 papers — 2025 (10), 2024 (20), 2022 (10), 2021, 2020 (4), 2019 (10) · 20 marks</small></li>
+<li class="juris-q"><strong>यथार्थवादी विचारधारा (Realist School) / अमेरिकी यथार्थवाद पर निबंध लिखिए।</strong><span>Write an essay on the Realist School / American Legal Realism.</span><small>सभी 6 पेपरों में, ज़्यादातर 20 अंक — 2025, 2024, 2022, 2021, 2020, 2019 · 20 अंक<br>In all 6 papers, mostly 20 marks — 2025, 2024, 2022, 2021, 2020, 2019 · 20 marks</small></li>
+<li class="juris-q"><strong>समाजशास्त्रीय विचारधारा और रॉस्को पाउंड का सामाजिक अभियांत्रिकी सिद्धांत समझाइए।</strong><span>Explain the Sociological School and Roscoe Pound's theory of Social Engineering.</span><small>6 में से 5 पेपरों में, 20 अंक — 2025, 2022, 2021, 2020, 2019 · 20 अंक<br>In 5 of 6 papers, 20 marks — 2025, 2022, 2021, 2020, 2019 · 20 marks</small></li>
+<li class="juris-q"><strong>“प्रगतिशील समाजों की गति हैसियत से संविदा की ओर रही है” — हेनरी मेन के कथन की विवेचना कीजिए।</strong><span>“The movement of progressive societies has been from status to contract” — discuss Henry Maine's statement.</span><small>सभी 6 पेपरों में — 2025 (4), 2024 (20), 2022 (20), 2021, 2020 (20), 2019 (20) · 20 अंक<br>In all 6 papers — 2025 (4), 2024 (20), 2022 (20), 2021, 2020 (20), 2019 (20) · 20 marks</small></li>
+<li class="juris-q"><strong>विधिशास्त्र की परिभाषा, प्रकृति, क्षेत्र और उपयोगिता बताइए।</strong><span>Discuss the definition, nature, scope and utility of Jurisprudence.</span><small>सभी 6 पेपरों में — 2025 (4+20), 2024 (20+10), 2022 (10), 2021, 2020, 2019 · 20 अंक<br>In all 6 papers — 2025 (4+20), 2024 (20+10), 2022 (10), 2021, 2020, 2019 · 20 marks</small></li>
+<li class="juris-q"><strong>ड्यूगिट का सामाजिक समेकता (Social Solidarity) का सिद्धांत समझाइए।</strong><span>Explain Duguit's doctrine of Social Solidarity.</span><small>सभी 6 पेपरों में — 2025 (4), 2024 (4+10), 2022 (10), 2021, 2020 (20), 2019 (20) · 20 अंक<br>In all 6 papers — 2025 (4), 2024 (4+10), 2022 (10), 2021, 2020 (20), 2019 (20) · 20 marks</small></li>
+<li class="juris-q"><strong>प्राकृतिक विधि (Natural Law) का विकास, पुनरुत्थान और आधुनिक विधि पर प्रभाव बताइए।</strong><span>Discuss Natural Law — its development, revival and influence on modern law.</span><small>6 में से 4 पेपरों में — 2025 (4), 2022 (20), 2020 (10), 2019 (10) · 20 अंक<br>In 4 of 6 papers — 2025 (4), 2022 (20), 2020 (10), 2019 (10) · 20 marks</small></li>
+<li class="juris-q"><strong>सालमंड और हॉलैंड की विधि की परिभाषाएँ — कौन-सी अधिक उपयुक्त है?</strong><span>Definitions of law by Salmond and Holland — which is more appropriate?</span><small>6 में से 4 पेपरों में — 2025 (20), 2022 (4), 2020 (4), 2019 (4) · 20 अंक<br>In 4 of 6 papers — 2025 (20), 2022 (4), 2020 (4), 2019 (4) · 20 marks</small></li>
+<li class="juris-q"><strong>विधि का आर्थिक दृष्टिकोण ऐतिहासिक दृष्टिकोण का ही एक रूप है — क्या आप सहमत हैं?</strong><span>The economic approach to law is a variant of the historical approach — do you agree?</span><small>6 में से 3 पेपरों में — 2025 (20), 2022 (4), 2019 (20) · 20 अंक<br>In 3 of 6 papers — 2025 (20), 2022 (4), 2019 (20) · 20 marks</small></li>
+<li class="juris-q"><strong>वोल्क्सगाइस्ट (Volksgeist) से आप क्या समझते हैं?</strong><span>What do you understand by Volksgeist?</span><small>6 में से 4 पेपरों में, 4 अंक — 2024, 2022, 2021, 2020 · 4 अंक<br>In 4 of 6 papers, 4 marks — 2024, 2022, 2021, 2020 · 4 marks</small></li>
+<li class="juris-q"><strong>“अंतरराष्ट्रीय विधि विधिशास्त्र का ह्रास बिंदु है” — टिप्पणी कीजिए।</strong><span>“International law is the vanishing point of jurisprudence” — comment.</span><small>6 में से 2 पेपरों में, 4 अंक — 2024, 2021 · 4 अंक<br>In 2 of 6 papers, 4 marks — 2024, 2021 · 4 marks</small></li>
+          </ol>
+          <p class="juris-note">दिसंबर 2023 का पेपर अभी नहीं मिला है; मिलते ही यहाँ जुड़ जाएगा। / The December 2023 paper has not been found yet; it will be added here when found.</p>
+        </div>
+        <script>
+        (function(){var inp=document.getElementById('jurisPaperSearch');if(!inp)return;inp.addEventListener('input',function(){var q=inp.value.trim().toLowerCase();document.querySelectorAll('#jurisprudence-papers .juris-card, #jurisprudence-papers .juris-q').forEach(function(el){el.style.display=(!q||el.textContent.toLowerCase().indexOf(q)>-1)?'':'none';});});})();
+        </script>
+
       </div>
     </section>
     <section class="notes" id="notes" aria-labelledby="notes-title">
@@ -12586,7 +12638,7 @@ function renderDocChecklist() {
            fetches the live index.html and compares this number — a higher live
            version means an update is waiting, so the refresh reloads to load it.
            Bump this (and the vNNN-rebuild comment) on every deploy. */
-        window.AK_BUILD = 224;
+        window.AK_BUILD = 225;
         initCustomPullToRefresh();
         /* Deep-link: #draft-<id> opens that draft directly */
         (function () {
