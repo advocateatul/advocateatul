@@ -5125,37 +5125,37 @@
    ]
   },
   {
-   "cases": "Wander Ltd. v. Antox India Pvt. Ltd. (injunction principles); Dalpat Kumar v. Prahlad Singh",
+   "cases": "Wander Ltd. v. Antox India Pvt. Ltd., 1990 Supp SCC 727 (injunction discretion — prima facie case, balance of convenience, irreparable injury); Dalpat Kumar v. Prahlad Singh, (1992) 1 SCC 719 (all three tests cumulative)",
    "points": [
     {
-     "en": "Interim orders are temporary directions passed while a suit is still pending, just to preserve the subject matter. The main kinds are temporary injunctions (Order XXXIX), stay of proceedings, and status quo orders.",
-     "hi": "अंतरिम आदेश मुकदमा चलते हुए दिए जाने वाले अस्थायी निर्देश हैं, ताकि बीच में विषय-वस्तु सुरक्षित रहे। मुख्य तरह हैं — अस्थायी निषेधाज्ञा (आदेश XXXIX), कार्यवाही पर रोक, और यथास्थिति का आदेश।"
+     "en": "Interim orders are temporary directions passed while a suit is still pending, just to preserve the subject matter. The main kinds are temporary injunctions (Order XXXIX), stay of proceedings or execution, and status quo orders — status quo simply freezes things as they are on that date, so first pin down exactly what that position is.",
+     "hi": "अंतरिम आदेश मुकदमा चलते हुए दिए जाने वाले अस्थायी निर्देश हैं, ताकि बीच में विषय-वस्तु सुरक्षित रहे। मुख्य तरह हैं — अस्थायी निषेधाज्ञा (आदेश XXXIX), कार्यवाही या निष्पादन पर रोक, और यथास्थिति का आदेश। यथास्थिति का मतलब है चीज़ें जैसी उस दिन हैं वैसी ही जमी रहें, इसलिए पहले ये साफ़ तय करो कि वो स्थिति है क्या।"
     },
     {
      "en": "A temporary injunction needs all three tests together, not just one: prima facie case, balance of convenience in the applicant's favour, and irreparable injury if it is refused. Miss one, and the injunction usually fails.",
      "hi": "अस्थायी निषेधाज्ञा के लिए तीनों परीक्षण एक साथ चाहिए, सिर्फ़ एक नहीं — प्रथम दृष्टया मामला, आवेदक के पक्ष में सुविधा का संतुलन, और मना करने पर अपूरणीय क्षति। एक भी छूटा तो निषेधाज्ञा आमतौर पर नहीं मिलेगी।"
     },
     {
-     "en": "An ad interim (ex parte) injunction under Order XXXIX Rule 3 can come without notice in urgent cases, but the applicant must explain why urgent relief is needed. And the other side is not shut out — they get a hearing soon after.",
-     "hi": "बेहद ज़रूरी मामले में आदेश XXXIX नियम 3 में बिना सूचना के अंतरिम निषेधाज्ञा मिल सकती है, पर आवेदक को बताना होगा कि तत्काल राहत क्यों ज़रूरी है। और दूसरा पक्ष बाहर नहीं रहता — उसे भी जल्द सुनवाई मिलती है।"
+     "en": "An ex parte ad interim injunction without notice (Order XXXIX Rule 3) is the exception, not the rule: notice is the norm, and only where delay would defeat the object may the court act without it — recording its reasons. The applicant must then deliver a copy of the application, affidavit and documents to the opposite party and file an affidavit of that delivery the same day or the next day.",
+     "hi": "बिना सूचना के एकपक्षीय अंतरिम निषेधाज्ञा (आदेश XXXIX नियम 3) अपवाद है, नियम नहीं — सूचना देना ही सामान्य बात है, और सिर्फ़ जहाँ देरी से उद्देश्य ही ख़त्म हो जाए वहाँ कोर्ट बिना सूचना के आगे बढ़ सकती है, वो भी कारण दर्ज करके। फिर आवेदक को आवेदन, शपथपत्र और दस्तावेज़ों की प्रति दूसरे पक्ष को देनी होगी और उसी दिन या अगले दिन उसकी तामील का शपथपत्र दाख़िल करना होगा।"
     },
     {
-     "en": "Stay is different from an injunction, and mixing them up is a classic mistake. A stay of execution or of a lower court's order (Order XLI Rule 5) pauses enforcement of a decree or order while an appeal is pending, often on terms like a security deposit.",
-     "hi": "रोक और निषेधाज्ञा को एक समझना आम ग़लती है, दोनों अलग हैं। निष्पादन या निचली कोर्ट के आदेश पर रोक (आदेश XLI नियम 5) अपील चलते हुए डिक्री या आदेश के अमल को थाम देती है, अक्सर जमानत जमा जैसी शर्त के साथ।"
+     "en": "Stay is different from an injunction, and mixing them up is a classic mistake. Filing an appeal does not by itself stay execution (Order XLI Rule 5(1)); the appellate court may stay it for sufficient cause, and only if the applicant shows substantial loss if refused, applied without unreasonable delay, and gives security for due performance of the decree or order.",
+     "hi": "रोक और निषेधाज्ञा को एक समझना आम ग़लती है, दोनों अलग हैं। अपील दाख़िल करने भर से निष्पादन अपने आप नहीं रुकता (आदेश XLI नियम 5(1)) — अपीलीय कोर्ट पर्याप्त कारण पर रोक दे सकती है, और तभी जब आवेदक दिखाए कि मना करने पर उसे भारी नुक़सान होगा, आवेदन बिना बेवजह देरी के किया गया हो, और डिक्री या आदेश के पालन के लिए प्रतिभूति दी जाए।"
     },
     {
-     "en": "Interim orders can be appealed (Order XLIII), and they are not set in stone. If circumstances change, or if the applicant suppressed material facts, they can be vacated or modified — and suppression alone can invite vacation with costs.",
-     "hi": "अंतरिम आदेशों के ख़िलाफ़ अपील (आदेश XLIII) हो सकती है, और ये पत्थर की लकीर नहीं हैं। हालात बदल जाएँ या आवेदक ने ज़रूरी तथ्य छिपाए हों, तो इन्हें रद्द या बदला जा सकता है — तथ्य छिपाना अकेले ही खर्च सहित रद्दीकरण की वजह बन सकता है।"
+     "en": "Not every interim order is appealable: an appeal lies under Order XLIII Rule 1(r) against orders under Order XXXIX Rules 1, 2, 2A, 4 and 10. The order can also be discharged, varied or set aside under Rule 4 if circumstances change or material facts were suppressed — and disobeying an injunction can bring detention up to 3 months and attachment of property (Rule 2A).",
+     "hi": "हर अंतरिम आदेश पर अपील नहीं होती — आदेश XLIII नियम 1(r) में अपील आदेश XXXIX नियम 1, 2, 2A, 4 और 10 के आदेशों के ख़िलाफ़ होती है। हालात बदल जाएँ या ज़रूरी तथ्य छिपाए गए हों तो नियम 4 में आदेश समाप्त, बदला या रद्द भी हो सकता है — और निषेधाज्ञा तोड़ने पर 3 महीने तक का निरोध और संपत्ति की कुर्की तक हो सकती है (नियम 2A)।"
     }
    ],
-   "sections": "Order XXXIX, XLI Rule 5, XLIII CPC",
+   "sections": "Order XXXIX Rules 1-5, Order XLI Rule 5, Order XLIII Rule 1(r) CPC",
    "title": {
     "en": "Interim Orders — Injunctions, Stay & Status Quo (Order XXXIX, XLI)",
     "hi": "अंतरिम आदेश — निषेधाज्ञा, रोक और यथास्थिति (आदेश XXXIX, XLI)"
    }
   },
   {
-   "cases": "—",
+   "cases": "Mumbai International Airport Pvt. Ltd. v. Regency Convention Centre & Hotels Pvt. Ltd., (2010) 7 SCC 417 (necessary vs proper party; Order I Rule 10(2) discretion)",
    "points": [
     {
      "en": "Order I Rule 1 lets several people join as plaintiffs, but only when the conditions fit. The right to relief must arise from the same act or transaction, and common questions of law or fact must arise — otherwise, separate suits are the way.",
@@ -5166,26 +5166,26 @@
      "hi": "आदेश I नियम 3 प्रतिवादियों के लिए वैसा ही नियम है। जिनके ख़िलाफ़ एक ही कृत्य या संव्यवहार से संयुक्त रूप से, अलग-अलग, या वैकल्पिक रूप से राहत मांगी जा रही हो, उन्हें एक साथ प्रतिवादी बनाया जा सकता है।"
     },
     {
-     "en": "Here is the reassuring part: misjoinder or non-joinder of parties does not defeat a suit by itself (Order I Rule 9). The exception is a necessary party — if they are missing, the court may order them to be added.",
-     "hi": "एक राहत वाली बात — ग़लत संयोजन या किसी पक्ष का न जुड़ना (आदेश I नियम 9) अपने आप वाद को ख़त्म नहीं करता। अपवाद सिर्फ़ आवश्यक पक्षकार का है — वो न हो तो कोर्ट उसे जोड़ने का आदेश दे सकता है।"
+     "en": "Here is the reassuring part: misjoinder or non-joinder of parties does not defeat a suit by itself (Order I Rule 9) — the court decides the rights of the parties actually before it. The exception is a necessary party: without one, no effective decree can pass and the suit itself may fail. And object in time: an objection to misjoinder or non-joinder must be taken at the earliest opportunity, or it is deemed waived (Rule 13).",
+     "hi": "एक राहत वाली बात — ग़लत संयोजन या किसी पक्ष का न जुड़ना (आदेश I नियम 9) अपने आप वाद को ख़त्म नहीं करता, कोर्ट सामने मौजूद पक्षों के हक़ तय कर देती है। अपवाद सिर्फ़ आवश्यक पक्षकार का है — उसके बिना कोई असरदार डिक्री बन ही नहीं सकती और वाद ही गिर सकता है। और आपत्ति समय पर उठाओ — ग़लत संयोजन या पक्ष न जुड़ने की आपत्ति सबसे पहले मौक़े पर ही उठानी होती है, वरना छोड़ी हुई मानी जाएगी (नियम 13)।"
     },
     {
      "en": "Necessary party versus proper party is a favourite distinction, so get it straight. A necessary party is one without whom no effective decree can be passed; a proper party is one whose presence helps decide the dispute completely, though the decree could still pass without them.",
      "hi": "आवश्यक और उचित पक्षकार का फ़र्क़ परीक्षा में बहुत पूछा जाता है, इसे साफ़ समझ लो। आवश्यक वो जिसके बिना कोई असरदार डिक्री बन ही न सके, उचित वो जिसकी मौजूदगी से झगड़े का पूरा फ़ैसला आसान हो जाए, भले उसके बिना भी डिक्री बन सकती हो।"
     },
     {
-     "en": "Order I Rule 10 gives the court real flexibility: at any stage, it can strike out or add parties. It can even transpose a defendant as plaintiff where appropriate — the court is not stuck with the original lineup.",
-     "hi": "आदेश I नियम 10 कोर्ट को काफ़ी छूट देता है — किसी भी चरण में पक्षकार हटाए या जोड़े जा सकते हैं। ज़रूरत पड़े तो प्रतिवादी को वादी के रूप में भी बदला जा सकता है, कोर्ट पहली सूची से बंधा नहीं रहता।"
+     "en": "Order I Rule 10 gives the court real flexibility: at any stage it can strike out a party improperly joined or add one who ought to have been joined, or whose presence is needed to decide the dispute effectually and completely. But the plaintiff is normally master of his suit — a stranger who is neither necessary nor proper cannot force his way in. Watch limitation too: a party added later is ordinarily treated as sued only from the date of addition (Section 21, Limitation Act), unless the omission was a bona fide mistake.",
+     "hi": "आदेश I नियम 10 कोर्ट को काफ़ी छूट देता है — किसी भी चरण में ग़लत जुड़ा पक्षकार हटाया जा सकता है, और जो जुड़ना चाहिए था या जिसकी मौजूदगी झगड़े के असरदार और पूरे फ़ैसले के लिए ज़रूरी हो, उसे जोड़ा जा सकता है। पर वादी आम तौर पर अपने वाद का मालिक होता है — जो न आवश्यक है न उचित, वो ज़बरदस्ती अंदर नहीं आ सकता। परिसीमा का भी ध्यान रखो — बाद में जुड़ा पक्षकार आम तौर पर जुड़ने की तिथि से ही वाद का पक्ष माना जाता है (धारा 21, परिसीमा अधिनियम), जब तक कि छूटना सद्भावना की ग़लती न हो।"
     }
    ],
-   "sections": "Order I, Rules 1-13 CPC",
+   "sections": "Order I Rules 1, 3, 8, 9, 10, 13 CPC; Sec 21 Limitation Act, 1963",
    "title": {
     "en": "Parties to Suit — Joinder & Misjoinder (Order I CPC)",
     "hi": "वाद के पक्षकार — संयोजन व गलत संयोजन (आदेश I CPC)"
    }
   },
   {
-   "cases": "State of U.P. v. Nawab Hussain (1977)",
+   "cases": "State of U.P. v. Nawab Hussain, (1977) 2 SCC 806 (ground that might and ought to have been taken in the earlier writ is barred in the later suit)",
    "points": [
     {
      "en": "Constructive res judicata (Explanation IV to Section 11) goes beyond what was actually decided. It also bars issues that might and ought to have been raised in the earlier suit — the law treats silence on those points as a decision.",
@@ -5196,19 +5196,19 @@
      "hi": "परीक्षा बड़ी सीधी है — क्या पक्षकार को वो आधार उठाने का मौक़ा था और उसने नहीं उठाया? अगर हाँ, तो दूसरे वाद में वो आधार नहीं उठाया जा सकता, मौक़ा एक बार ही मिला था।"
     },
     {
-     "en": "This applies to writ petitions too, which surprises many students. A ground not taken in an earlier writ cannot be taken in a later writ on the same cause — you cannot keep writs in reserve.",
-     "hi": "ये रिट याचिकाओं पर भी लागू होता है, जो कई छात्रों को चौंकाता है। पहली रिट में न उठाया गया आधार उसी कारण पर बाद की रिट में नहीं उठाया जा सकता — रिटों को रिज़र्व में नहीं रखा जा सकता।"
+     "en": "This applies to writ petitions too, which surprises many students. A ground not taken in an earlier writ cannot be taken in a later writ — or even in a later civil suit — on the same cause (Nawab Hussain). You cannot keep grounds in reserve and fire them one at a time.",
+     "hi": "ये रिट याचिकाओं पर भी लागू होता है, जो कई छात्रों को चौंकाता है। पहली रिट में न उठाया गया आधार उसी कारण पर बाद की रिट में — बल्कि बाद के सिविल वाद में भी — नहीं उठाया जा सकता (नवाब हुसैन)। आधारों को रिज़र्व में रखकर एक-एक करके चलाना नहीं चलेगा।"
     },
     {
-     "en": "There are exceptions, and they matter: it does not apply where the earlier court lacked jurisdiction, where fraud is alleged, or where the earlier decision came from a court without competence. A decision from a court with no power cannot shut the door like this.",
-     "hi": "अपवाद भी हैं, और वो अहम हैं — जहाँ पहली कोर्ट को क्षेत्राधिकार ही न था, जहाँ कपट का आरोप हो, या जहाँ फ़ैसला अक्षम कोर्ट से मिला हो, वहाँ ये नहीं लगता। जिस कोर्ट के पास शक्ति ही नहीं थी, उसका फ़ैसला दरवाज़ा इस तरह बंद नहीं कर सकता।"
+     "en": "There are limits, and they matter. It does not bar a plea where the earlier court was not competent to try the later suit, and a decree obtained by proved fraud on the court can be challenged — a mere allegation of fraud is not enough. Remember the companion Explanations too: relief claimed but not expressly granted is deemed refused (Explanation V), and the bar also works between stages of execution proceedings (Explanation VII).",
+     "hi": "इसकी सीमाएँ भी हैं, और वो अहम हैं। जहाँ पहली कोर्ट बाद के वाद की सुनवाई के लिए सक्षम ही नहीं थी, वहाँ ये रोक नहीं लगती, और कोर्ट के साथ सिद्ध कपट से मिली डिक्री को चुनौती दी जा सकती है — सिर्फ़ कपट का आरोप लगा देना काफ़ी नहीं। साथ वाले स्पष्टीकरण भी याद रखो — मांगी गई पर साफ़ तौर पर न दी गई राहत अस्वीकृत मानी जाती है (स्पष्टीकरण V), और ये रोक निष्पादन कार्यवाही के चरणों के बीच भी काम करती है (स्पष्टीकरण VII)।"
     },
     {
      "en": "The difference from direct res judicata is the whole point: direct res judicata needs the same issue actually heard and decided, while constructive res judicata needs only that the issue could and should have been raised.",
      "hi": "प्रत्यक्ष पूर्वन्याय से फ़र्क़ ही असली बात है — प्रत्यक्ष में वही मुद्दा सच में सुना और तय होना चाहिए, आन्वयिक में सिर्फ़ इतना काफ़ी है कि मुद्दा उठाया जा सकता था और उठाया जाना चाहिए था।"
     }
    ],
-   "sections": "Sec 11, Explanation IV CPC",
+   "sections": "Sec 11, Explanations IV-VIII CPC",
    "title": {
     "en": "Constructive Res Judicata & Its Exceptions (Sec 11 CPC)",
     "hi": "आन्वयिक पूर्वन्याय व इसके अपवाद (धारा 11 CPC)"

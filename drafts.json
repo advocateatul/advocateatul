@@ -5541,17 +5541,17 @@
     "hi": "स्थायी निर्वाह भत्ता हेतु आवेदन (धारा 25, हिंदू विवाह अधिनियम)"
    },
    "use": {
-    "en": "Use at the time of or after divorce decree to claim permanent alimony/maintenance.",
-    "hi": "तलाक डिक्री के समय या बाद में स्थायी निर्वाह भत्ता मांगने हेतु उपयोग करें।"
+    "en": "Use at the time of any matrimonial decree or afterwards, by either spouse, to claim permanent alimony/maintenance as a gross sum or monthly/periodical sum.",
+    "hi": "किसी भी वैवाहिक डिक्री के समय या उसके बाद, पति या पत्नी किसी के द्वारा, एकमुश्त या मासिक/आवधिक स्थायी निर्वाह भत्ता मांगने हेतु उपयोग करें।"
    },
-   "template": "IN THE COURT OF [DESIGNATION], [PLACE]\n\nMatrimonial Case No. [____] of [YEAR]\n\n[APPLICANT] ... Applicant\n\nVersus\n\n[RESPONDENT] ... Respondent\n\nAPPLICATION UNDER SECTION 25, HINDU MARRIAGE ACT, 1955\n\nThe applicant submits:\n\n1. That a decree of [divorce / judicial separation / nullity] was passed on [DATE].\n\n2. That the applicant has no independent income and the respondent earns Rs. [____] per month.\n\n3. That the applicant seeks permanent alimony of Rs. [____] per month / lump sum of Rs. [____].\n\nPRAYER: Grant permanent alimony as prayed.\n\n[PLACE] [DATE]\n[APPLICANT] Through Counsel",
+   "template": "IN THE COURT OF [DESIGNATION], [PLACE]\n\nMatrimonial Case No. [____] of [YEAR]\n\n[APPLICANT] ... Applicant\n\nVersus\n\n[RESPONDENT] ... Respondent\n\nAPPLICATION UNDER SECTION 25, HINDU MARRIAGE ACT, 1955\n\nThe applicant submits:\n\n1. That a decree of [divorce / judicial separation / nullity / restitution of conjugal rights] was passed on [DATE] in the above case [or: is being passed herewith]. This application is made at the time of the decree [or: subsequently, on (DATE), after the decree].\n\n2. That the applicant's income and other property are [____] and monthly needs are Rs. [____]; the respondent's income is Rs. [____] per month and other property is [____]. The conduct of the parties and other circumstances are: [____].\n\n3. That the applicant seeks permanent alimony of Rs. [____] per month / a gross sum of Rs. [____], for a term not exceeding the applicant's life, [and, if necessary, secured by a charge on the respondent's immovable property at (____)].\n\nPRAYER: Grant permanent alimony as prayed.\n\n[PLACE] [DATE]\n[APPLICANT] Through Counsel",
    "filedIn": {
     "en": "The court that passed the matrimonial decree",
     "hi": "वैवाहिक डिक्री देने वाला न्यायालय"
    },
    "sections": {
-    "en": "Sec. 25 HMA — permanent alimony; can be varied/rescinded on change of circumstances",
-    "hi": "धारा 25 हिंदू विवाह अधिनियम — स्थायी निर्वाह भत्ता; परिस्थिति बदलने पर घटाया/समाप्त किया जा सकता है"
+    "en": "Sec. 25(1) HMA — gross sum or monthly/periodical sum, not beyond the applicant's life, on either spouse's application at the time of any decree or later; charge on respondent's immovable property possible; Sec. 25(2) vary/rescind on change of circumstances; Sec. 25(3) remarriage/conduct",
+    "hi": "धारा 25(1) हिंदू विवाह अधिनियम — एकमुश्त या मासिक/आवधिक राशि, आवेदक के जीवनकाल से आगे नहीं, किसी भी डिक्री के समय या बाद में किसी भी पति-पत्नी के आवेदन पर; प्रतिवादी की अचल संपत्ति पर भार संभव; धारा 25(2) परिस्थिति बदलने पर परिवर्तन/समाप्ति; धारा 25(3) पुनर्विवाह/आचरण"
    },
    "jurisdiction": {
     "en": "Court passing the decree.",
@@ -5560,19 +5560,21 @@
    "requirements": {
     "en": [
      "Decree copy",
-     "Income proofs of both",
-     "Expense details"
+     "Income and property proofs of both parties",
+     "Expense details",
+     "Details of respondent's immovable property if a charge is sought"
     ],
     "hi": [
      "डिक्री की प्रति",
-     "दोनों की आय प्रमाण",
-     "व्यय विवरण"
+     "दोनों पक्षों की आय और संपत्ति के प्रमाण",
+     "व्यय विवरण",
+     "भार मांगा जाए तो प्रतिवादी की अचल संपत्ति का विवरण"
     ]
    },
-   "templateHi": "न्यायालय [DESIGNATION], [PLACE] में\n\nवैवाहिक वाद संख्या [____] सन् [YEAR]\n\n[APPLICANT] ... आवेदक\n\nबनाम\n\n[RESPONDENT] ... प्रतिवादी\n\nहिंदू विवाह अधिनियम, 1955 की धारा 25 के अंतर्गत आवेदन\n\nआवेदक निवेदन करता है:\n\n1. कि [तलाक / न्यायिक पृथक्करण / शून्यता] की डिक्री [DATE] को पारित की गई थी।\n\n2. कि आवेदक की कोई स्वतंत्र आय नहीं है और प्रतिवादी प्रति माह रु. [____] अर्जित करता है।\n\n3. कि आवेदक प्रति माह रु. [____] / एकमुश्त रु. [____] स्थायी भरण-पोषण चाहता है।\n\nप्रार्थना: प्रार्थना अनुसार स्थायी भरण-पोषण प्रदान किया जाए।\n\n[PLACE] [DATE]\n[APPLICANT] अधिवक्ता द्वारा",
+   "templateHi": "न्यायालय [पदनाम], [स्थान] में\n\nवैवाहिक वाद संख्या [____] सन् [वर्ष]\n\n[आवेदक का नाम] ... आवेदक\n\nबनाम\n\n[प्रतिवादी का नाम] ... प्रतिवादी\n\nहिंदू विवाह अधिनियम, 1955 की धारा 25 के अंतर्गत आवेदन\n\nआवेदक निवेदन करता है:\n\n1. कि [तलाक / न्यायिक पृथक्करण / शून्यता / दाम्पत्य अधिकारों की पुनर्स्थापना] की डिक्री उपरोक्त वाद में [दिनांक] को पारित की गई थी [अथवा: इसके साथ पारित की जा रही है]। यह आवेदन डिक्री के समय [अथवा: डिक्री के बाद (दिनांक) को] किया गया है।\n\n2. कि आवेदक की आय और अन्य संपत्ति [____] है और मासिक आवश्यकताएँ रु. [____] हैं; प्रतिवादी की आय प्रति माह रु. [____] है और अन्य संपत्ति [____] है। पक्षों का आचरण और अन्य परिस्थितियाँ इस प्रकार हैं: [____]।\n\n3. कि आवेदक प्रति माह रु. [____] / एकमुश्त रु. [____] स्थायी भरण-पोषण चाहता/चाहती है, आवेदक के जीवनकाल से आगे नहीं, [और आवश्यकता हो तो प्रतिवादी की (____) स्थित अचल संपत्ति पर भार द्वारा सुरक्षित]।\n\nप्रार्थना: प्रार्थना अनुसार स्थायी भरण-पोषण प्रदान किया जाए।\n\n[स्थान] [दिनांक]\n[आवेदक का नाम] अधिवक्ता द्वारा",
    "when": {
-    "en": "At the time of or after a divorce decree, when permanent alimony/maintenance is claimed.",
-    "hi": "जब तलाक डिक्री के समय या बाद में स्थायी निर्वाह भत्ता माँगना हो।"
+    "en": "At the time of any decree under the Act or at any time afterwards, when permanent alimony/maintenance is claimed by either spouse.",
+    "hi": "अधिनियम के अंतर्गत किसी भी डिक्री के समय या उसके बाद कभी भी, जब पति या पत्नी स्थायी निर्वाह भत्ता मांगे।"
    },
    "where": {
     "en": "The court that passed the matrimonial decree",
@@ -5593,14 +5595,14 @@
     "en": "Use to challenge a Magistrate's conviction under Section 138 NI Act before the Sessions Court.",
     "hi": "धारा 138 एनआई एक्ट के तहत मजिस्ट्रेट की दोषसिद्धि को सत्र न्यायालय में चुनौती देने हेतु उपयोग करें।"
    },
-   "template": "IN THE COURT OF SESSIONS JUDGE, [PLACE]\n\nCriminal Appeal No. [____] of [YEAR]\n\n[APPELLANT] ... Appellant\n\nVersus\n\n[RESPONDENT] ... Respondent\n\nAPPEAL UNDER SECTION 415 BNSS (374 CrPC)\n\nAgainst judgment dated [DATE] in Complaint Case No. [____] convicting the appellant under Sec. 138 NI Act.\n\nGROUNDS:\n1. The legal notice was not duly served.\n2. The complaint is time-barred.\n3. The cheque was given as security, not towards discharge of liability.\n4. [Other grounds]\n\nPRAYER: Set aside the conviction and acquit the appellant; suspend sentence pending appeal.\n\n[PLACE] [DATE]\n[APPELLANT] Through Counsel",
+   "template": "IN THE COURT OF SESSIONS JUDGE, [PLACE]\n\nCriminal Appeal No. [____] of [YEAR]\n\n[APPELLANT] ... Appellant\n\nVersus\n\n[RESPONDENT] ... Respondent\n\nAPPEAL UNDER SECTION 415 BNSS (374 CrPC)\n\nAgainst judgment dated [DATE] in Complaint Case No. [____] convicting the appellant under Sec. 138 NI Act and sentencing him/her to [____] and fine/compensation of Rs. [____]. The appeal is within the 30-day limitation (Article 115, Limitation Act) [or: delay of (____) days is explained in the accompanying application]. Interim compensation under Sec. 143A NI Act: Rs. [____] paid / not ordered.\n\nGROUNDS:\n1. The legal notice was not duly served.\n2. The complaint is time-barred.\n3. The cheque was given as security, not towards discharge of liability.\n4. [Other grounds]\n\n5. Deposit under Sec. 148 NI Act: the appellant is ready to deposit 20% of the fine/compensation (Rs. [____]) within the time this Court directs [or: this is an exceptional case for waiver/reduction because (____), and reasons may be recorded].\n\nPRAYER: Set aside the conviction and acquit the appellant; suspend the sentence and release the appellant on bail pending appeal (Sec. 430 BNSS).\n\n[PLACE] [DATE]\n[APPELLANT] Through Counsel",
    "filedIn": {
     "en": "Sessions Court",
     "hi": "सत्र न्यायालय"
    },
    "sections": {
-    "en": "Sec. 415 BNSS (374 CrPC) — appeal; Sec. 138 NI Act — ingredients; Sec. 430 BNSS — suspension of sentence",
-    "hi": "धारा 415 BNSS (374 CrPC) — अपील; धारा 138 एनआई एक्ट — तत्व; धारा 430 BNSS — दंड निलंबन"
+    "en": "Sec. 415 BNSS (374 CrPC) — appeal to Sessions; Sec. 430 BNSS (389 CrPC) — suspension of sentence; Sec. 148 NI Act — appellate court may order deposit of minimum 20% of fine/compensation (in addition to Sec. 143A interim compensation), within 60 days, extendable by 30; waiver only in exceptional case for recorded reasons (Jamboo Bhandari (2023) 10 SCC 446); Limitation Act Art. 115 — 30 days to Sessions",
+    "hi": "धारा 415 BNSS (374 CrPC) — सत्र न्यायालय में अपील; धारा 430 BNSS (389 CrPC) — दंड निलंबन; धारा 148 NI अधिनियम — अपीलीय न्यायालय जुर्माने/मुआवज़े का न्यूनतम 20% जमा करने का आदेश दे सकता है (धारा 143A अंतरिम मुआवज़े के अतिरिक्त), 60 दिन में, 30 दिन और बढ़ सकता है; छूट केवल असाधारण मामले में कारण दर्ज करके (जंबू भंडारी (2023) 10 SCC 446); परिसीमा अधिनियम अनुच्छेद 115 — सत्र न्यायालय हेतु 30 दिन"
    },
    "jurisdiction": {
     "en": "Sessions Court having jurisdiction over the Magistrate's court.",
@@ -5609,16 +5611,20 @@
    "requirements": {
     "en": [
      "Certified judgment copy",
-     "Bail/suspension application",
+     "Bail/suspension application (Sec. 430 BNSS)",
+     "Proof of Sec. 143A interim compensation paid, if any",
+     "Readiness for Sec. 148 deposit (minimum 20% of fine/compensation) or exceptional-case grounds for waiver",
      "Court fee"
     ],
     "hi": [
      "निर्णय की प्रमाणित प्रति",
-     "जमानत/निलंबन आवेदन",
+     "जमानत/निलंबन आवेदन (धारा 430 BNSS)",
+     "धारा 143A अंतरिम मुआवज़ा दिया हो तो उसका प्रमाण",
+     "धारा 148 जमा की तैयारी (जुर्माने/मुआवज़े का न्यूनतम 20%) या छूट हेतु असाधारण आधार",
      "न्यायालय शुल्क"
     ]
    },
-   "templateHi": "सत्र न्यायाधीश के न्यायालय में, [PLACE]\n\nआपराधिक अपील संख्या [____] सन् [YEAR]\n\n[APPELLANT] ... अपीलकर्ता\n\nबनाम\n\n[RESPONDENT] ... प्रत्यर्थी\n\nधारा 415 BNSS (374 CrPC) के अंतर्गत अपील\n\nशिकायत वाद संख्या [____] में दिनांक [DATE] के निर्णय के विरुद्ध जिसके द्वारा अपीलकर्ता को धारा 138 NI अधिनियम के अंतर्गत दोषसिद्ध किया गया।\n\nआधार:\n1. विधिक सूचना सम्यक रूप से तामील नहीं की गई।\n2. शिकायत कालबाधित है।\n3. चेक दायित्व के निर्वहन हेतु नहीं, बल्कि प्रतिभूति के रूप में दिया गया था।\n4. [Other grounds]\n\nप्रार्थना: दोषसिद्धि निरस्त कर अपीलकर्ता को दोषमुक्त किया जाए; अपील लंबित रहने तक दंड स्थगित रखा जाए।\n\n[PLACE] [DATE]\n[APPELLANT] अधिवक्ता द्वारा",
+   "templateHi": "सत्र न्यायाधीश के न्यायालय में, [स्थान]\n\nआपराधिक अपील संख्या [____] सन् [वर्ष]\n\n[अपीलकर्ता का नाम] ... अपीलकर्ता\n\nबनाम\n\n[प्रत्यर्थी का नाम] ... प्रत्यर्थी\n\nधारा 415 BNSS (374 CrPC) के अंतर्गत अपील\n\nशिकायत वाद संख्या [____] में दिनांक [दिनांक] के निर्णय के विरुद्ध जिसके द्वारा अपीलकर्ता को धारा 138 NI अधिनियम के अंतर्गत दोषसिद्ध कर [____] का दंड और रु. [____] जुर्माना/मुआवज़ा दिया गया। अपील 30 दिन की परिसीमा (अनुच्छेद 115, परिसीमा अधिनियम) के भीतर है [अथवा: (____) दिन का विलंब साथ के आवेदन में समझाया गया है]। धारा 143A NI अधिनियम के अंतर्गत अंतरिम मुआवज़ा: रु. [____] दिया गया / आदेश नहीं हुआ।\n\nआधार:\n1. विधिक सूचना सम्यक रूप से तामील नहीं की गई।\n2. शिकायत कालबाधित है।\n3. चेक दायित्व के निर्वहन हेतु नहीं, बल्कि प्रतिभूति के रूप में दिया गया था।\n4. [अन्य आधार]\n5. धारा 148 NI अधिनियम के अंतर्गत जमा: अपीलकर्ता जुर्माने/मुआवज़े का 20% (रु. [____]) इस न्यायालय द्वारा निर्देशित समय में जमा करने को तैयार है [अथवा: यह छूट/कमी का असाधारण मामला है क्योंकि (____), कारण दर्ज किए जाएँ]।\n\nप्रार्थना: दोषसिद्धि निरस्त कर अपीलकर्ता को दोषमुक्त किया जाए; अपील लंबित रहने तक दंड स्थगित कर अपीलकर्ता को जमानत पर छोड़ा जाए (धारा 430 BNSS)।\n\n[स्थान] [दिनांक]\n[अपीलकर्ता का नाम] अधिवक्ता द्वारा",
    "when": {
     "en": "When you need to challenge a Magistrate's conviction under Section 138 NI Act before the Sessions Court.",
     "hi": "जब धारा 138 एनआई एक्ट के तहत मजिस्ट्रेट की दोषसिद्धि को सत्र न्यायालय में चुनौती देनी हो।"
