@@ -5218,8 +5218,8 @@
    "cases": "Santosh Hazari v Purushottam Tiwari (2001) on substantial question of law; Madhukar v Sangram (2001) on first appellate court's duty to re-appreciate evidence",
    "points": [
     {
-     "en": "A first appeal under Section 96 lies from every decree of a court exercising original jurisdiction, to the court authorised to hear appeals. The first appellate court has wide powers — it can re-examine facts and law, re-appreciate evidence, and even frame additional issues.",
-     "hi": "धारा 96 के तहत प्रथम अपील मूल अधिकारिता वाली कोर्ट की हर डिक्री के ख़िलाफ़ उस कोर्ट में होती है जिसे अपील सुनने का अधिकार है। पहली अपीलीय कोर्ट के पास बड़ा दायरा है — तथ्य और क़ानून दोनों दोबारा देख सकती है, सबूतों का पुनर्मूल्यांकन कर सकती है, और अतिरिक्त वादपद भी बना सकती है।"
+     "en": "A first appeal under Section 96 lies from a decree of a court exercising original jurisdiction to the court authorised to hear appeals — but no appeal lies from a consent decree (Sec 96(3)), and in a suit of a Small Causes nature where the subject-matter does not exceed ₹10,000, appeal lies only on a question of law (Sec 96(4)). The first appellate court has wide powers — it can re-examine facts and law, re-appreciate evidence, and even frame additional issues.",
+     "hi": "धारा 96 के तहत प्रथम अपील मूल अधिकारिता वाली कोर्ट की डिक्री के ख़िलाफ़ उस कोर्ट में होती है जिसे अपील सुनने का अधिकार है — पर सहमति डिक्री के ख़िलाफ़ कोई अपील नहीं होती (धारा 96(3)), और लघु वाद प्रकृति के वाद में जहाँ विषय-वस्तु ₹10,000 से अधिक न हो, अपील सिर्फ़ विधि के प्रश्न पर होती है (धारा 96(4))। पहली अपीलीय कोर्ट के पास बड़ा दायरा है — तथ्य और क़ानून दोनों दोबारा देख सकती है, सबूतों का पुनर्मूल्यांकन कर सकती है, और अतिरिक्त वादपद भी बना सकती है।"
     },
     {
      "en": "A second appeal under Section 100 goes to the High Court from an appellate decree, but only if it involves a substantial question of law. The High Court must formulate that question at admission, and the appeal is heard only on that question, except for reasons recorded.",
@@ -5234,8 +5234,8 @@
      "hi": "धारा 107 में अपीलीय कोर्ट मामले का अंतिम फ़ैसला कर सकती है, वापस भेज सकती है, वादपद बनाकर सुनवाई के लिए भेज सकती है, या अतिरिक्त सबूत ले सकती है। पर दूसरी अपीलीय कोर्ट आमतौर पर नीचे की दोनों कोर्टों के तथ्यों पर एक जैसे निष्कर्षों में दख़ल नहीं दे सकती — यही सीमा है।"
     },
     {
-     "en": "Filing an appeal does not automatically stay the decree — this is worth repeating because it is so often assumed. Under Order XLI Rule 5, the appellant must separately apply for stay, and the court may impose conditions such as security for costs or deposit of the decretal amount.",
-     "hi": "अपील डालने से डिक्री अपने आप नहीं रुकती, ये बात दोहराने लायक है क्योंकि लोग अक्सर यही मान लेते हैं। आदेश XLI नियम 5 में अपीलकर्ता को रोक के लिए अलग आवेदन करना होता है, और कोर्ट लागत की प्रतिभूति या डिक्री की रक़म जमा करने जैसी शर्तें लगा सकती है।"
+     "en": "Filing an appeal does not automatically stay the decree — this is worth repeating because it is so often assumed. Under Order XLI Rule 5, the appellant must separately apply for stay; stay needs security for the due performance of the decree as may ultimately be binding (Rule 5(3)(c)), and in a money-decree appeal the appellant must deposit the disputed amount or furnish security for it (Rule 1(3)) — without that, no stay can be granted (Rule 5(5)).",
+     "hi": "अपील डालने से डिक्री अपने आप नहीं रुकती, ये बात दोहराने लायक है क्योंकि लोग अक्सर यही मान लेते हैं। आदेश XLI नियम 5 में अपीलकर्ता को रोक के लिए अलग आवेदन करना होता है; रोक के लिए अंततः बाध्यकारी होने वाली डिक्री के समुचित पालन की प्रतिभूति चाहिए (नियम 5(3)(ग)), और धन-डिक्री की अपील में विवादित रक़म जमा करनी होती है या उसकी प्रतिभूति देनी होती है (नियम 1(3)) — इसके बिना रोक नहीं मिल सकती (नियम 5(5))।"
     },
     {
      "en": "For limitation, keep the three numbers straight: first appeal to the District Court is 30 days and to the High Court 90 days from the decree; second appeal to the High Court is 90 days (Article 116, Limitation Act). Delay can be condoned under Section 5 only on sufficient cause, and Order XLI Rule 3A requires the delay application to accompany the appeal memo.",
@@ -5252,8 +5252,8 @@
    "cases": "Jai Narain Ram Lundia v. Kedar Nath Khetan (execution principles); Brahmdeo Chaudhary v. Rishikesh Prasad Jaiswal (obstruction, Order XXI Rule 97-101)",
    "points": [
     {
-     "en": "Execution is how a decree-holder actually compels compliance with the decree — a decree on paper means little until it is enforced. The court that passed the decree executes it, or the court to which it is transferred under Section 39, and the application under Order XXI Rule 11 must be in writing with the prescribed particulars.",
-     "hi": "निष्पादन वो तरीका है जिससे डिक्रीदार डिक्री का पालन सच में करवाता है — काग़ज़ पर डिक्री का मतलब तब तक कम है जब तक वो लागू न हो। डिक्री देने वाली कोर्ट ही निष्पादन करती है, या वो कोर्ट जिसे धारा 39 में अंतरित की गई हो, और आदेश XXI नियम 11 का आवेदन लिखित में तय विवरणों के साथ होना चाहिए।"
+     "en": "Execution is how a decree-holder actually compels compliance with the decree — a decree on paper means little until it is enforced. The court that passed the decree executes it, or the court to which it is transferred under Section 39, and the application under Order XXI Rule 11 is normally in writing with the prescribed particulars — only for immediate execution of a money decree by arrest, while the judgment-debtor is within the court precincts, may it be oral (Rule 11(1)).",
+     "hi": "निष्पादन वो तरीका है जिससे डिक्रीदार डिक्री का पालन सच में करवाता है — काग़ज़ पर डिक्री का मतलब तब तक कम है जब तक वो लागू न हो। डिक्री देने वाली कोर्ट ही निष्पादन करती है, या वो कोर्ट जिसे धारा 39 में अंतरित की गई हो, और आदेश XXI नियम 11 का आवेदन आम तौर पर लिखित में तय विवरणों के साथ होता है — सिर्फ़ धन-डिक्री के तुरंत निष्पादन के लिए गिरफ़्तारी द्वारा, जब निर्णय-ऋणी कोर्ट परिसर में ही हो, आवेदन मौखिक हो सकता है (नियम 11(1))।"
     },
     {
      "en": "Section 51 gives the modes: delivery of property (Rule 35 — possession, including breaking open doors with court permission); attachment and sale of property (Rules 43, 64); arrest and detention of the judgment-debtor; appointment of a receiver; or any other manner the nature of the relief requires.",
@@ -5264,12 +5264,12 @@
      "hi": "आपत्तियों के अपने रास्ते हैं — आदेश XXI नियम 58 में कुर्क संपत्ति में हित जताने वाला तीसरा पक्ष आपत्ति कर सकता है। नियम 97-103 में कब्ज़ा देने में रुकावट का फ़ैसला निष्पादन कोर्ट खुद करती है, और उसका आदेश डिक्री माना जाता है, यानी अपील हो सकती है, और नियम 101 से अलग वाद वर्जित है।"
     },
     {
-     "en": "Limitation here is 12 years for execution of a decree (Article 136, Limitation Act, 1963), except a decree for mandatory injunction, which gets 3 years. And notice under Rule 22 is mandatory when execution is sought more than 2 years after the decree, or against legal representatives.",
-     "hi": "यहाँ परिसीमा डिक्री के निष्पादन के लिए 12 साल है (अनुच्छेद 136, परिसीमा अधिनियम, 1963), सिवाय अनिवार्य व्यादेश की डिक्री के, जिसके लिए 3 साल हैं। और डिक्री के 2 साल से ज़्यादा बाद या विधिक प्रतिनिधियों के ख़िलाफ़ निष्पादन चाहो तो नियम 22 का नोटिस ज़रूरी है।"
+     "en": "Limitation here is 12 years for execution of a decree (Article 136, Limitation Act, 1963); a decree for mandatory injunction gets 3 years (Article 135), and a decree for perpetual injunction is not subject to any period of limitation (Article 136 proviso). And notice under Rule 22 is mandatory when execution is sought more than 2 years after the decree, or against legal representatives.",
+     "hi": "यहाँ परिसीमा डिक्री के निष्पादन के लिए 12 साल है (अनुच्छेद 136, परिसीमा अधिनियम, 1963); अनिवार्य व्यादेश की डिक्री के लिए 3 साल हैं (अनुच्छेद 135), और शाश्वत व्यादेश की डिक्री पर कोई परिसीमा लागू नहीं होती (अनुच्छेद 136 का परंतुक)। और डिक्री के 2 साल से ज़्यादा बाद या विधिक प्रतिनिधियों के ख़िलाफ़ निष्पादन चाहो तो नियम 22 का नोटिस ज़रूरी है।"
     },
     {
-     "en": "For stay of execution, Rule 26 lets the executing court stay execution for a reasonable time so the judgment-debtor can appeal or apply for review. The appellate court can also stay under Order XLI Rule 5, usually on security terms — so there are two doors, not one.",
-     "hi": "निष्पादन के स्थगन में नियम 26 से निष्पादन कोर्ट उचित समय के लिए रोक लगा सकती है, ताकि निर्णय-ऋणी अपील या पुनर्विलोकन कर सके। अपीलीय कोर्ट भी आदेश XLI नियम 5 में रोक दे सकती है, आमतौर पर प्रतिभूति की शर्त पर — यानी एक नहीं, दो दरवाज़े हैं।"
+     "en": "For stay of execution, Rule 26 lets the court to which a decree has been sent for execution (the transferee court), on sufficient cause and security terms, stay execution for a reasonable time so the judgment-debtor can apply to the decree-passing court or the appellate court for stay. The appellate court can also stay under Order XLI Rule 5, usually on security terms — so there are two doors, not one.",
+     "hi": "निष्पादन के स्थगन में नियम 26 से वो कोर्ट जिसे डिक्री निष्पादन के लिए भेजी गई है (अंतरिती कोर्ट), पर्याप्त कारण और प्रतिभूति की शर्तों पर, उचित समय के लिए रोक लगा सकती है ताकि निर्णय-ऋणी डिक्री देने वाली कोर्ट या अपीलीय कोर्ट से रोक के लिए आवेदन कर सके। अपीलीय कोर्ट भी आदेश XLI नियम 5 में रोक दे सकती है, आमतौर पर प्रतिभूति की शर्त पर — यानी एक नहीं, दो दरवाज़े हैं।"
     }
    ],
    "sections": "Sec 38-46, 51 CPC; Order XXI (Rules 11, 22, 26, 35, 43, 58, 97-103)",
@@ -5282,12 +5282,12 @@
    "cases": "Mechelec Engineers & Manufacturers v. Basic Equipment Corporation (leave to defend principles); Sunil Enterprises v. SBI (triable issue test)",
    "points": [
     {
-     "en": "Order XXXVII has a limited scope, so do not stretch it. It applies only to suits on bills of exchange, hundies and promissory notes, or suits to recover a debt or liquidated demand in money, with or without interest, arising on a written contract, an enactment, or a guarantee — and it does not apply to ordinary unliquidated damages claims.",
-     "hi": "आदेश XXXVII का दायरा सीमित है, इसे हर जगह मत खींचो। ये सिर्फ़ विनिमय पत्र, हुंडी और वचन पत्र वाले वादों पर, या लिखित संविदा, अधिनियम या गारंटी से उठे ऋण या तय धनराशि की वसूली पर लागू होता है — सामान्य बिना तय क्षतिपूर्ति के दावों पर नहीं।"
+     "en": "Order XXXVII has a limited scope, so do not stretch it. It applies only to suits on bills of exchange, hundies and promissory notes; suits to recover a debt or liquidated demand in money, with or without interest, arising on a written contract, on an enactment (fixed sum or debt-like amount, not a penalty), or on a guarantee where the claim against the principal is a debt or liquidated demand only; and suits by an assignee of a receivable to recover it — and it does not apply to ordinary unliquidated damages claims.",
+     "hi": "आदेश XXXVII का दायरा सीमित है, इसे हर जगह मत खींचो। ये सिर्फ़ विनिमय पत्र, हुंडी और वचन पत्र वाले वादों पर; लिखित संविदा, अधिनियम (तय रक़म या ऋण जैसी राशि, शास्ति नहीं) या गारंटी (जहाँ मूल ऋणी के ख़िलाफ़ दावा सिर्फ़ ऋण या तय धनराशि हो) से उठे, ब्याज सहित या बिना ब्याज, ऋण या तय धनराशि की वसूली पर; और प्राप्य राशि के समनुदेशिती द्वारा उसकी वसूली के वादों पर लागू होता है — सामान्य बिना तय क्षतिपूर्ति के दावों पर नहीं।"
     },
     {
-     "en": "The procedure is distinctive: the plaintiff files with a specific averment that the suit is under Order XXXVII, and serves summons for judgment, not ordinary summons. The defendant has 10 days from service to enter appearance; if they do not, the plaintiff is entitled to a decree forthwith.",
-     "hi": "प्रक्रिया अलग है — वादी ये ख़ास कथन देकर वाद दायर करता है कि ये आदेश XXXVII के तहत है, और निर्णय के लिए समन तामील करता है, सामान्य समन नहीं। प्रतिवादी को तामील से 10 दिन में हाज़िरी दर्ज करनी होती है, न करे तो वादी को तुरंत डिक्री का हक़ बन जाता है।"
+     "en": "The procedure is distinctive and has two summons stages: the plaintiff files with a specific averment that the suit is under Order XXXVII, and first serves the Rule 2 summons (Form No. 4) with the plaint and annexures. The defendant has 10 days from that service to enter appearance; if they do not, the plaintiff is entitled to a decree forthwith. Only after appearance does the plaintiff serve summons for judgment (Form No. 4A, Rule 3(4)).",
+     "hi": "प्रक्रिया अलग है और इसमें समन के दो चरण हैं — वादी ये ख़ास कथन देकर वाद दायर करता है कि ये आदेश XXXVII के तहत है, और पहले नियम 2 का समन (प्ररूप संख्या 4) वादपत्र व अनुलग्नकों सहित तामील करता है। प्रतिवादी को उस तामील से 10 दिन में हाज़िरी दर्ज करनी होती है; न करे तो वादी को तुरंत डिक्री का हक़ बन जाता है। हाज़िरी के बाद ही वादी निर्णय के लिए समन तामील करता है (प्ररूप संख्या 4A, नियम 3(4))।"
     },
     {
      "en": "For leave to defend under Rule 3, the defendant must apply within 10 days of the summons for judgment, disclosing facts that show a substantial defence or a triable issue. Leave is unconditional if a triable issue is shown; if the defence is illusory or sham, leave is refused or granted only on terms, like deposit of the claimed amount.",
@@ -5298,8 +5298,8 @@
      "hi": "सामान्य वादों से सबसे बड़ा फ़र्क़ शुरुआत में ही है — संक्षिप्त वाद में प्रतिवादी को लड़ने का अधिकार अपने आप नहीं मिलता, पहले अनुमति कमानी होती है। अनुमति मिलने तक लिखित कथन का चरण नहीं आता, और कोर्ट अनुमति का आवेदन शपथपत्रों पर तय करता है, इसलिए ये वाद सामान्य वादों से काफ़ी तेज़ होते हैं।"
     },
     {
-     "en": "On appeal, remember the split: no appeal lies against a decree in a summary suit where the defendant did not obtain leave to defend, except on a question of law. But where leave was granted and the suit was then tried, the decree is appealable like an ordinary decree.",
-     "hi": "अपील में दो हिस्से याद रखो — जहाँ प्रतिवादी ने प्रतिवाद की अनुमति नहीं ली थी, वहाँ संक्षिप्त वाद की डिक्री के ख़िलाफ़ अपील नहीं होती, सिवाय विधि के प्रश्न के। और जहाँ अनुमति मिली और वाद का विचारण हुआ, वहाँ डिक्री सामान्य डिक्री की तरह अपील योग्य होती है।"
+     "en": "On appeal, remember this: an appeal does lie against the final decree in a summary suit, and the refusal of leave to defend (or conditional leave) can be challenged in that appeal, if it was not already challenged unsuccessfully during the suit. Where leave was granted and the suit was then tried, the decree is appealable like an ordinary decree.",
+     "hi": "अपील में ये याद रखो — संक्षिप्त वाद की अंतिम डिक्री के ख़िलाफ़ अपील होती है, और प्रतिवाद की अनुमति से इनकार (या सशर्त अनुमति) को उस अपील में चुनौती दी जा सकती है, अगर वाद के दौरान पहले असफल चुनौती न दी गई हो। और जहाँ अनुमति मिली और वाद का विचारण हुआ, वहाँ डिक्री सामान्य डिक्री की तरह अपील योग्य होती है।"
     }
    ],
    "sections": "Order XXXVII CPC (Rules 1-7); Sec 96 CPC (appeal)",
