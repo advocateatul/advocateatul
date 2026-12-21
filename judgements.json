@@ -2071,14 +2071,15 @@
    },
    "year": 1996,
    "summary": {
-    "en": "Held the State's failure to provide timely emergency medical treatment violates Article 21, and awarded compensation to the injured labourer.",
-    "hi": "न्यायालय ने कहा कि घायल व्यक्ति को समय पर आपातकालीन चिकित्सा सुविधा न देना राज्य की ओर से अनुच्छेद 21 का उल्लंघन है। कोर्ट ने घायल मज़दूर को मुआवज़ा दिलाया। इस फैसले ने स्वास्थ्य सेवा को जीवन के मौलिक अधिकार का अभिन्न अंग बनाया।"
+    "en": "Failure of government hospitals to provide timely emergency treatment to a seriously injured person (Hakim Seikh) violates Article 21; financial constraints do not excuse the State. The Court awarded Rs 25,000 compensation (Rs 15,000 already paid as interim) and directed measures for emergency medical care.",
+    "hi": "गंभीर रूप से घायल व्यक्ति (हाकिम शेख) को सरकारी अस्पतालों द्वारा समय पर आपातकालीन चिकित्सा न देना अनुच्छेद 21 का उल्लंघन है; आर्थिक कमी राज्य का बहाना नहीं बन सकती। कोर्ट ने 25,000 रुपये मुआवज़ा दिलाया (15,000 रुपये अंतरिम रूप से पहले दिए जा चुके थे) और आपातकालीन चिकित्सा हेतु उपायों के निर्देश दिए।"
    },
-   "pdfUrl": "https://indiankanoon.org/search/?formInput=Paschim%20Banga%20Khet%20Mazdoor%20Samity%20v.%20State%20of%20West%20Bengal",
+   "pdfUrl": "https://indiankanoon.org/doc/1743022/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "पश्चिम बंग खेत मज़दूर समिति बनाम पश्चिम बंगाल राज्य",
    "sections": [
-    "ART 21"
+    "ART 21",
+    "ART 32"
    ]
   },
   {
@@ -2090,8 +2091,8 @@
    },
    "year": 1996,
    "summary": {
-    "en": "Violation of a procedural rule in a departmental enquiry vitiates punishment only if it causes prejudice — substantial compliance suffices, laying down the \"prejudice test\".",
-    "hi": "न्यायालय ने कहा कि विभागीय जाँच में किसी प्रक्रियात्मक नियम का उल्लंघन तभी दंड को दूषित करता है जब उससे कर्मचारी को वास्तविक हानि पहुँची हो। सारभूत अनुपालन पर्याप्त है — इसी से 'हानि परीक्षण' (प्रीजुडिस टेस्ट) का सिद्धांत स्थापित हुआ।"
+    "en": "In a departmental enquiry, substantive and fundamental procedural provisions must be strictly complied with; violation of other procedural rules vitiates punishment only if it causes prejudice, judged by whether the employee had a fair hearing overall — substantial compliance suffices. 'No notice', 'no opportunity' and 'no hearing' cases are exceptions, where prejudice need not be proved.",
+    "hi": "विभागीय जाँच में सारवान और मूलभूत प्रक्रियात्मक प्रावधानों का सख़्त पालन आवश्यक है; अन्य प्रक्रियात्मक नियमों का उल्लंघन दंड को तभी दूषित करता है जब उससे वास्तविक हानि (प्रीजुडिस) हुई हो, जिसका परीक्षण यह है कि कर्मचारी को कुल मिलाकर निष्पक्ष सुनवाई मिली या नहीं — सारभूत अनुपालन पर्याप्त है। 'कोई सूचना नहीं', 'कोई अवसर नहीं' और 'कोई सुनवाई नहीं' वाले मामले अपवाद हैं, जहाँ हानि सिद्ध करना आवश्यक नहीं।"
    },
    "pdfUrl": "https://indiankanoon.org/doc/1865791/",
    "sourceName": "Indian Kanoon",

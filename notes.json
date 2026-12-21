@@ -5407,32 +5407,32 @@
     "en": "Restitution (Sec 144 CPC)",
     "hi": "प्रत्यास्थापन (धारा 144 CPC)"
    },
-   "sections": "Sec 144 CPC",
-   "cases": "",
+   "sections": "Sec 144 CPC (restitution; Sec 144(2) bars a separate suit)",
+   "cases": "South Eastern Coalfields Ltd. v. State of M.P. (2003) 8 SCC 648 — restitution / actus curiae neminem gravabit; Janak Raj v. Gurdial Singh, AIR 1967 SC 608 — stranger auction-purchaser protected",
    "points": [
     {
-     "en": "Restitution means putting the parties back where they were before a decree or order that later got varied or reversed in appeal — undoing what the wrong order did.",
-     "hi": "प्रत्यास्थापन (restitution) का मतलब है पक्षों को उस स्थिति में वापस लाना जहाँ वे उस डिक्री या आदेश से पहले थे जिसे बाद में अपील में बदला या पलटा गया — गलत आदेश के असर को खत्म करना।"
+     "en": "Restitution means putting the parties back, so far as may be, where they would have been but for a decree or order that is varied or reversed in an appeal, revision or other proceeding, or set aside or modified in a suit instituted for that purpose (Sec 144(1)) — undoing what that decree or order did.",
+     "hi": "प्रत्यास्थापन (restitution) का मतलब है पक्षों को, जहाँ तक हो सके, उस स्थिति में वापस लाना जहाँ वे उस डिक्री या आदेश के बिना होते जिसे अपील, पुनरीक्षण या अन्य कार्यवाही में बदला या पलटा गया, या उस प्रयोजन हेतु दाखिल मुक़दमे में रद्द या संशोधित किया गया (धारा 144(1)) — उस डिक्री या आदेश के असर को खत्म करना।"
     },
     {
-     "en": "The principle is simple: the act of the court shall prejudice no man. If you lost money or property only because a court order said so, and that order turns out to be wrong, the court must repair the harm.",
-     "hi": "सिद्धांत सीधा है: न्यायालय के काम से किसी का अहित नहीं होना चाहिए। अगर आपने पैसा या संपत्ति सिर्फ इसलिए खोई क्योंकि न्यायालय के आदेश ने कहा था, और वह आदेश गलत निकला, तो न्यायालय को नुकसान की भरपाई करनी होगी।"
+     "en": "The principle is actus curiae neminem gravabit: the act of the court shall prejudice no man. South Eastern Coalfields (2003) 8 SCC 648: restitution is not confined to a wrongful court order — if a party gained an advantage, or the other suffered loss, only because of an order that finally does not survive, the advantage must be given back; Sec 144 is a statutory recognition of a wider equitable power.",
+     "hi": "सिद्धांत है actus curiae neminem gravabit: न्यायालय के काम से किसी का अहित नहीं होना चाहिए। South Eastern Coalfields (2003) 8 SCC 648: प्रत्यास्थापन केवल ग़लत न्यायालय-आदेश तक सीमित नहीं है — अगर किसी पक्ष को केवल उस आदेश के कारण लाभ मिला, या दूसरे को हानि हुई, जो अंत में टिकता नहीं, तो लाभ लौटाना होगा; धारा 144 व्यापक साम्यिक शक्ति की वैधानिक मान्यता है।"
     },
     {
-     "en": "Classic example: the decree-holder executes the decree and takes the money; the appeal reverses the decree — the court orders the money back, with interest where needed.",
-     "hi": "क्लासिक उदाहरण: डिक्री-धारक डिक्री का निष्पादन करके पैसा ले लेता है; अपील में डिक्री पलट जाती है — न्यायालय पैसा वापस करने का आदेश देता है, ज़रूरत पड़ने पर ब्याज सहित।"
+     "en": "Classic example: the decree-holder executes the decree and takes the money; the appeal reverses the decree — the court orders the money back. For this it may order refund of costs and payment of interest, damages, compensation and mesne profits, so far as they are properly consequential on the variation, reversal, setting aside or modification.",
+     "hi": "क्लासिक उदाहरण: डिक्री-धारक डिक्री का निष्पादन करके पैसा ले लेता है; अपील में डिक्री पलट जाती है — न्यायालय पैसा वापस करने का आदेश देता है। इसके लिए वह खर्च की वापसी तथा ब्याज, हर्जाना, मुआवज़ा और अंतःकालीन लाभ (mesne profits) का भुगतान आदेशित कर सकता है, जहाँ तक वे परिवर्तन, पलटाव, रद्दीकरण या संशोधन के समुचित परिणाम हों।"
     },
     {
-     "en": "You apply under Section 144 to the same court that passed the original decree — no separate suit is needed for restitution.",
-     "hi": "आप धारा 144 के तहत उसी न्यायालय में आवेदन करते हैं जिसने मूल डिक्री पारित की थी — प्रत्यास्थापन के लिए अलग मुकदमा ज़रूरी नहीं है।"
+     "en": "You apply under Sec 144 to the court which passed the decree or order — the Explanation deems this to include the court of first instance where the decree was varied or reversed in appellate or revisional jurisdiction, and the court of first instance which passed it where it was set aside or modified in a suit. And Sec 144(2) bars a separate suit for restitution or other relief obtainable by this application — it is not merely that a suit is unnecessary.",
+     "hi": "आप धारा 144 के तहत उस न्यायालय में आवेदन करते हैं जिसने डिक्री या आदेश पारित किया — स्पष्टीकरण के अनुसार इसमें वह प्रथम न्यायालय भी शामिल है जहाँ डिक्री अपीलीय या पुनरीक्षण क्षेत्राधिकार में बदली या पलटी गई, और वह प्रथम न्यायालय भी जिसने उसे पारित किया था जहाँ वह मुक़दमे में रद्द या संशोधित हुई। और धारा 144(2) इस आवेदन से मिलने वाले प्रत्यास्थापन या अन्य राहत के लिए अलग मुक़दमा वर्जित करती है — केवल इतना नहीं कि मुक़दमा ज़रूरी नहीं है।"
     },
     {
-     "en": "Restitution runs between the parties to the case: a genuine outsider who bought property in good faith during execution is usually protected, and cannot simply be stripped of it.",
-     "hi": "प्रत्यास्थापन मामले के पक्षों के बीच चलता है: निष्पादन के दौरान सद्भाव से संपत्ति खरीदने वाला असली बाहरी व्यक्ति आमतौर पर सुरक्षित रहता है, उससे संपत्ति यूँ ही नहीं छीनी जा सकती।"
+     "en": "Restitution runs between the parties to the case: a stranger who bona fide bought property at an execution sale is protected and his sale is ordinarily confirmed even if the decree is later set aside (Janak Raj, AIR 1967 SC 608) — the judgment-debtor's remedy then lies against the decree-holder. A decree-holder purchaser stands on a different footing.",
+     "hi": "प्रत्यास्थापन मामले के पक्षों के बीच चलता है: निष्पादन-नीलामी में सद्भाव से संपत्ति खरीदने वाला बाहरी व्यक्ति सुरक्षित रहता है और डिक्री बाद में रद्द हो जाए तब भी उसकी बिक्री सामान्यतः पुष्ट होती है (Janak Raj, AIR 1967 SC 608) — तब निर्णीत-ऋणी का उपाय डिक्री-धारक के खिलाफ़ होता है। डिक्री-धारक क्रेता की स्थिति अलग होती है।"
     },
     {
-     "en": "Practical point: file the Section 144 application promptly after the reversal — delay weakens the claim, and the court can also award compensation for loss caused by the wrong execution.",
-     "hi": "व्यावहारिक बात: पलटने के तुरंत बाद धारा 144 का आवेदन दाखिल करो — देरी दावे को कमज़ोर करती है, और न्यायालय गलत निष्पादन से हुए नुकसान के लिए मुआवज़ा भी दे सकता है।"
+     "en": "Practical point: file the Sec 144 application promptly after the reversal, with a clear account of what was taken under the old decree — money, possession, costs, interest and mesne profits — so the court can restore the exact position, no more and no less.",
+     "hi": "व्यावहारिक बात: पलटाव के तुरंत बाद धारा 144 का आवेदन दाखिल करो, पुरानी डिक्री के तहत जो लिया गया उसका स्पष्ट हिसाब साथ रखो — पैसा, कब्ज़ा, खर्च, ब्याज और अंतःकालीन लाभ — ताकि न्यायालय ठीक वही स्थिति बहाल कर सके, न अधिक न कम।"
     }
    ]
   },
@@ -5441,32 +5441,32 @@
     "en": "Death, Marriage & Insolvency of Parties (Order XXII CPC)",
     "hi": "पक्षों की मृत्यु, विवाह व दिवालिया (आदेश XXII CPC)"
    },
-   "sections": "Order XXII CPC (death, marriage & insolvency of parties)",
-   "cases": "",
+   "sections": "Order XXII CPC (Rules 1-12); Limitation Act Articles 120 (90 days) and 121 (60 days)",
+   "cases": "Mithailal Dalsangar Singh v. Annabai Devram Kini (2003) 10 SCC 691 — abatement construed strictly, setting it aside liberally",
    "points": [
     {
-     "en": "When a party dies, marries, or becomes insolvent DURING a suit, the suit does not automatically die — Order XXII decides who continues and how.",
-     "hi": "जब मुकदमे के दौरान कोई पक्ष मर जाता है, शादी कर लेता है, या दिवालिया हो जाता है, तो मुकदमा अपने आप खत्म नहीं होता — आदेश XXII तय करता है कि कौन आगे बढ़ेगा और कैसे।"
+     "en": "When a party dies, marries, or becomes insolvent during a suit, the suit does not automatically die. Rule 1: death does not cause abatement if the right to sue survives. Rule 2: if one of several plaintiffs or defendants dies and the right survives to or against the survivors alone, the court records the death and the suit proceeds.",
+     "hi": "जब मुक़दमे के दौरान कोई पक्ष मर जाता है, शादी कर लेता है, या दिवालिया हो जाता है, तो मुक़दमा अपने आप खत्म नहीं होता। नियम 1: अगर मुक़दमा करने का अधिकार बचा रहता है तो मृत्यु से उपशमन (abatement) नहीं होता। नियम 2: अगर कई वादियों या प्रतिवादियों में से एक मर जाए और अधिकार केवल बचे हुए पक्षों को या उनके खिलाफ़ बचा रहे, तो न्यायालय मृत्यु दर्ज करके मुक़दमा आगे बढ़ाता है।"
     },
     {
-     "en": "On death: if the right to sue survives, the legal representatives (heirs) of the deceased are brought on record — the application must come within 90 days (Limitation Act, Article 120), or the suit abates against that party.",
-     "hi": "मृत्यु पर: अगर मुकदमा करने का अधिकार बचा रहता है, तो मृतक के विधिक प्रतिनिधियों (वारिसों) को रिकॉर्ड पर लाया जाता है — आवेदन 90 दिनों के अंदर आना चाहिए (परिसीमा अधिनियम, अनुच्छेद 120), वरना उस पक्ष के खिलाफ मुकदमा समाप्त (abatement) हो जाता है।"
+     "en": "On death of a sole plaintiff/defendant (or one of several where the right does not survive alone), Rules 3 and 4 require the legal representatives to be brought on record — within 90 days from the date of death (Limitation Act, Article 120), or the suit abates so far as the deceased party is concerned (and may abate as a whole if the cause is indivisible). Rule 4(4) lets the court exempt substitution of a defendant who filed no written statement or did not contest; Rule 4A covers a deceased party with no legal representative; Rule 5 lets the court decide who the legal representative is; Rule 6: death after hearing concludes but before judgment causes no abatement.",
+     "hi": "एकमात्र वादी/प्रतिवादी की मृत्यु पर (या कई में से एक की, जहाँ अधिकार अकेले बचे पक्षों को न बचे), नियम 3 और 4 के तहत विधिक प्रतिनिधियों को रिकॉर्ड पर लाना होता है — मृत्यु की तारीख़ से 90 दिनों के अंदर (परिसीमा अधिनियम, अनुच्छेद 120), वरना मृत पक्ष के संबंध में मुक़दमा उपशमित हो जाता है (और वाद-कारण अविभाज्य हो तो पूरा भी)। नियम 4(4) में न्यायालय उस प्रतिवादी के प्रतिस्थापन से छूट दे सकता है जिसने लिखित बयान न दिया हो या विरोध न किया हो; नियम 4A मृत पक्ष का कोई विधिक प्रतिनिधि न होने की स्थिति है; नियम 5 में न्यायालय तय करता है कि विधिक प्रतिनिधि कौन है; नियम 6: सुनवाई समाप्त होने के बाद पर निर्णय से पहले मृत्यु से उपशमन नहीं होता।"
     },
     {
-     "en": "Abatement is not always final: if there was sufficient cause for the delay, the court can set aside the abatement and let the heirs come on record.",
-     "hi": "समाप्ति हमेशा अंतिम नहीं होती: अगर देरी का पर्याप्त कारण था, तो न्यायालय समाप्ति को रद्द करके वारिसों को रिकॉर्ड पर आने दे सकता है।"
+     "en": "Abatement is not always final, but the remedy is not a fresh suit: Rule 9(1) bars a fresh suit on the same cause of action. Apply under Rule 9(2) to set aside the abatement or dismissal on sufficient cause — within 60 days from the date of abatement (Article 121), with Sec 5 Limitation Act available for further delay. Mithailal Dalsangar Singh (2003) 10 SCC 691: abatement provisions are construed strictly, setting aside abatement liberally.",
+     "hi": "उपशमन हमेशा अंतिम नहीं होता, पर उपाय नया मुक़दमा नहीं है: नियम 9(1) उसी वाद-कारण पर नया मुक़दमा वर्जित करता है। पर्याप्त कारण पर नियम 9(2) के तहत उपशमन या खारिजी रद्द करने का आवेदन दो — उपशमन की तारीख़ से 60 दिनों के अंदर (अनुच्छेद 121), आगे की देरी के लिए परिसीमा अधिनियम की धारा 5 उपलब्ध है। Mithailal Dalsangar Singh (2003) 10 SCC 691: उपशमन के प्रावधान सख़्ती से, उपशमन रद्द करना उदारता से पढ़ा जाता है।"
     },
     {
-     "en": "The pleader has a duty: under Order XXII Rule 10A, the advocate must inform the court when a party dies — hiding it helps nobody.",
-     "hi": "वकील का कर्तव्य है: आदेश XXII नियम 10A के तहत वकील को न्यायालय को बताना होगा जब कोई पक्ष मर जाए — इसे छिपाने से किसी का भला नहीं होता।"
+     "en": "The pleader has a duty: under Rule 10A, the pleader appearing for a party who dies must inform the court when he comes to know of the death; the court then gives notice of the death to the other party, and for this purpose the pleader's contract with the deceased is deemed to subsist — hiding it helps nobody.",
+     "hi": "वकील का कर्तव्य है: नियम 10A के तहत, मरने वाले पक्ष की ओर से पेश वकील को मृत्यु का पता चलते ही न्यायालय को बताना होगा; फिर न्यायालय दूसरे पक्ष को मृत्यु की सूचना देता है, और इस प्रयोजन हेतु मृतक से वकील का अनुबंध बना हुआ माना जाता है — इसे छिपाने से किसी का भला नहीं होता।"
     },
     {
-     "en": "On marriage or insolvency, the suit continues: in insolvency, the Official Receiver or assignee steps in wherever the right to sue passes to them.",
-     "hi": "शादी या दिवालिया होने पर मुकदमा जारी रहता है: दिवालिया होने पर आधिकारिक प्राप्तकर्ता (Official Receiver) या समनुदेशिती वहाँ कदम रखता है जहाँ मुकदमा करने का अधिकार उसे मिल जाता है।"
+     "en": "Marriage and insolvency are different: Rule 7 — marriage of a female plaintiff or defendant does not abate the suit; it proceeds to judgment, and the decree is executed as the rule provides. Rule 8 — insolvency of the plaintiff does not abate a suit which the assignee or receiver might maintain for creditors, unless he declines to continue it or to give security for costs as directed, in which case it is dismissed with costs. Rule 10 covers assignment, creation or devolution of interest during the suit, with the court's leave.",
+     "hi": "विवाह और दिवालियापन अलग हैं: नियम 7 — महिला वादी या प्रतिवादी के विवाह से मुक़दमा उपशमित नहीं होता; वह निर्णय तक चलता है, और डिक्री नियम के अनुसार निष्पादित होती है। नियम 8 — वादी के दिवालियापन से वह मुक़दमा उपशमित नहीं होता जिसे समनुदेशिती या प्राप्तकर्ता लेनदारों के लाभ हेतु चला सके, जब तक वह उसे जारी रखने या निर्देशानुसार खर्च की प्रतिभूति देने से इनकार न करे, जिस स्थिति में वह खर्च सहित खारिज होता है। नियम 10 मुक़दमे के दौरान हित के समनुदेशन, सृजन या संक्रमण को न्यायालय की अनुमति से कवर करता है।"
     },
     {
-     "en": "Practical warning: the moment you learn a party has died, start the 90-day clock — missing it can kill an otherwise winning claim.",
-     "hi": "व्यावहारिक चेतावनी: जैसे ही पता चले कि कोई पक्ष मर गया है, 90 दिन की घड़ी शुरू कर दो — इसे चूकना एक जीतने वाले दावे को भी मार सकता है।"
+     "en": "Practical warning: the 90-day clock runs from the date of death, not from when you learn of it (ignorance may support condonation, it does not stop the clock). Order XXII also applies to appeals (Rule 11: plaintiff includes appellant, defendant includes respondent), but Rules 3, 4 and 8 do not apply to execution proceedings (Rule 12).",
+     "hi": "व्यावहारिक चेतावनी: 90 दिन की घड़ी मृत्यु की तारीख़ से चलती है, पता चलने से नहीं (अज्ञानता विलंब-क्षमा का आधार बन सकती है, घड़ी नहीं रोकती)। आदेश XXII अपीलों पर भी लागू होता है (नियम 11: वादी में अपीलकर्ता, प्रतिवादी में प्रत्यर्थी शामिल है), पर नियम 3, 4 और 8 निष्पादन कार्यवाही पर लागू नहीं होते (नियम 12)।"
     }
    ]
   },
@@ -5475,32 +5475,32 @@
     "en": "Suits by Indigent Persons (Order XXXIII CPC)",
     "hi": "निर्धन व्यक्तियों के मुकदमे (आदेश XXXIII CPC)"
    },
-   "sections": "Order XXXIII CPC (suits by indigent persons)",
-   "cases": "",
+   "sections": "Order XXXIII CPC (Rules 1-18; indigent persons)",
+   "cases": "State of Haryana v. Darshana Devi (1979) 2 SCC 236 — the poor shall not be priced out of justice; Order XXXIII and legal aid",
    "points": [
     {
-     "en": "A person too poor to pay court fee can still sue — as an \"indigent person\". Order XXXIII is the door to court for the poor.",
-     "hi": "न्यायालय शुल्क देने में असमर्थ गरीब व्यक्ति भी मुकदमा कर सकता है — \"निर्धन व्यक्ति\" (indigent person) के रूप में। आदेश XXXIII गरीबों के लिए अदालत का दरवाज़ा है।"
+     "en": "A person too poor to pay court fee can still sue — as an \"indigent person\". Rule 1, Explanation I: he is indigent if he has not sufficient means (other than property exempt from attachment and the subject-matter of the suit) to pay the prescribed plaint fee; where no fee is prescribed, if he is not entitled to property worth Rs 1,000 other than exempt property and the subject-matter. Order XXXIII is the door to court for the poor.",
+     "hi": "न्यायालय शुल्क देने में असमर्थ गरीब व्यक्ति भी मुक़दमा कर सकता है — \"निर्धन व्यक्ति\" (indigent person) के रूप में। नियम 1, स्पष्टीकरण I: वह निर्धन है यदि उसके पास विहित वादपत्र-शुल्क देने के पर्याप्त साधन न हों (कुर्की से छूट वाली संपत्ति और मुक़दमे की विषय-वस्तु के अलावा); जहाँ कोई शुल्क विहित न हो, यदि वह छूट वाली संपत्ति और विषय-वस्तु के अलावा 1,000 रुपये मूल्य की संपत्ति का हक़दार न हो। आदेश XXXIII गरीबों के लिए अदालत का दरवाज़ा है।"
     },
     {
-     "en": "The test: the applicant must not possess sufficient means (beyond property exempt from attachment) to pay the fee. The court holds an inquiry, can examine the applicant, and can reject the application if it is not in order, shows no cause of action, or the person actually has means.",
-     "hi": "कसौटी: आवेदक के पास शुल्क देने के लिए पर्याप्त साधन (कुर्की से छूट वाली संपत्ति के अलावा) नहीं होने चाहिए। न्यायालय जाँच करता है, आवेदक से पूछताछ कर सकता है, और अगर आवेदन सही ढंग से न बना हो, उसमें वाद-कारण न दिखे, या व्यक्ति के पास वास्तव में साधन हों, तो उसे खारिज कर सकता है।"
+     "en": "The application (Rule 2) carries the plaint particulars, a schedule of movable and immovable property with estimated values, and is signed and verified; it is presented personally unless the applicant is exempt (Rule 3). Means are inquired into (Rule 1A, first by the chief ministerial officer), the applicant may be examined (Rule 4), and Rule 5 requires rejection if, for example, it is not framed as prescribed, the applicant is not indigent, he has fraudulently disposed of property to qualify, the plaint shows no cause of action, he has entered an agreement to share the subject-matter, or the suit appears time-barred. Otherwise notice goes to the opposite party and the Government pleader (Rules 6-7), and permission may later be withdrawn (Rule 9).",
+     "hi": "आवेदन (नियम 2) में वादपत्र का विवरण, चल और अचल संपत्ति की अनुसूची अनुमानित मूल्यों सहित होती है, और वह हस्ताक्षरित व सत्यापित होता है; छूट न हो तो वह स्वयं प्रस्तुत किया जाता है (नियम 3)। साधनों की जाँच होती है (नियम 1A, पहले मुख्य लिपिकीय अधिकारी द्वारा), आवेदक से पूछताछ हो सकती है (नियम 4), और नियम 5 के तहत खारिजी आवश्यक है यदि, उदाहरणतः, वह विहित ढंग से न बना हो, आवेदक निर्धन न हो, उसने योग्य बनने हेतु कपट से संपत्ति निपटाई हो, वादपत्र में वाद-कारण न दिखे, उसने विषय-वस्तु बाँटने का करार किया हो, या मुक़दमा मियाद-बीता लगे। अन्यथा विपक्षी और सरकारी वकील को सूचना जाती है (नियम 6-7), और अनुमति बाद में वापस भी ली जा सकती है (नियम 9)।"
     },
     {
-     "en": "If allowed, no court fee is charged upfront — the suit proceeds like any other suit.",
-     "hi": "अगर अनुमति मिल जाए, तो पहले कोई न्यायालय शुल्क नहीं लिया जाता — मुकदमा आम मुकदमों की तरह चलता है।"
+     "en": "If allowed (Rule 8), the application is numbered and registered and deemed the plaint; the suit proceeds as an ordinary suit, except the plaintiff pays no court fee, nor process fee for any petition, appointment of a pleader or other proceeding connected with the suit.",
+     "hi": "अगर अनुमति मिल जाए (नियम 8), तो आवेदन क्रमांकित व पंजीकृत होकर वादपत्र माना जाता है; मुक़दमा आम मुक़दमे की तरह चलता है, सिवाय इसके कि वादी कोई न्यायालय शुल्क नहीं देता, न किसी याचिका, वकील की नियुक्ति या मुक़दमे से जुड़ी अन्य कार्यवाही हेतु आदेशिका-शुल्क।"
     },
     {
-     "en": "If the plaintiff wins, the court fee is recovered as the court directs (usually from the decree or the defendant).",
-     "hi": "अगर वादी जीत जाए, तो न्यायालय शुल्क न्यायालय के निर्देशानुसार वसूला जाता है (आमतौर पर डिक्री या प्रतिवादी से)।"
+     "en": "If the plaintiff succeeds (Rule 10), the court calculates the fee that would have been paid; that amount is recoverable by the State Government from any party ordered by the decree to pay it, and is a first charge on the subject-matter of the suit — not simply 'recovered from the decree or the defendant'.",
+     "hi": "अगर वादी जीत जाए (नियम 10), तो न्यायालय वह शुल्क गिनता है जो देना होता; वह राशि राज्य सरकार द्वारा उस पक्ष से वसूलीय है जिसे डिक्री द्वारा उसे देने का आदेश हो, और वह मुक़दमे की विषय-वस्तु पर प्रथम भार (first charge) होती है — केवल 'डिक्री या प्रतिवादी से वसूली' नहीं।"
     },
     {
-     "en": "If the plaintiff loses or the suit is dismissed, the court can still order the plaintiff to pay the fee — indigence is a deferral, not always a waiver.",
-     "hi": "अगर वादी हार जाए या मुकदमा खारिज हो जाए, तो भी न्यायालय वादी को शुल्क देने का आदेश दे सकता है — निर्धनता स्थगन है, हमेशा छूट नहीं।"
+     "en": "If the plaintiff fails, permission is withdrawn, or the suit is withdrawn or dismissed in the circumstances Rule 11 specifies, the court shall order the plaintiff (or a person added as co-plaintiff) to pay the fee that would have been paid; if the suit abates on the plaintiff's death, Rule 11A makes it recoverable from his estate. The State Government may apply for payment (Rule 12). If permission is refused, a fresh application on the same right is barred (Rule 15), but the court may grant time to pay the fee and, if paid in time, the suit is deemed instituted on the application date (Rule 15A) — indigence defers the fee, it is not always a waiver.",
+     "hi": "अगर वादी हार जाए, अनुमति वापस हो जाए, या मुक़दमा नियम 11 में बताई परिस्थितियों में वापस या खारिज हो जाए, तो न्यायालय वादी (या सह-वादी बनाए गए व्यक्ति) को वह शुल्क देने का आदेश देगा जो देना होता; वादी की मृत्यु से मुक़दमा उपशमित हो तो नियम 11A से वह उसकी संपदा से वसूलीय है। राज्य सरकार भुगतान हेतु आवेदन कर सकती है (नियम 12)। अनुमति अस्वीकार हो तो उसी अधिकार पर नया आवेदन वर्जित है (नियम 15), पर न्यायालय शुल्क देने का समय दे सकता है और समय पर भुगतान हो तो मुक़दमा आवेदन की तारीख़ को दाखिल माना जाता है (नियम 15A) — निर्धनता शुल्क स्थगित करती है, हमेशा छूट नहीं।"
     },
     {
-     "en": "Note the difference from legal aid: NALSA legal aid gives a free lawyer; Order XXXIII only deals with court fee. A poor client may need both.",
-     "hi": "विधिक सहायता से फर्क समझो: नालसा विधिक सहायता मुफ्त वकील देती है; आदेश XXXIII सिर्फ न्यायालय शुल्क से जुड़ा है। गरीब मुवक्किल को दोनों की ज़रूरत पड़ सकती है।"
+     "en": "Note the difference from legal aid: NALSA legal aid gives a free lawyer; Order XXXIII mainly deals with court fee, though Rule 9A lets the court assign a pleader to an unrepresented indigent person and Rule 18 empowers Government to provide free legal services. Darshana Devi (1979) 2 SCC 236: the poor shall not be priced out of the justice market. A poor client may need both fee relief and legal aid.",
+     "hi": "विधिक सहायता से फर्क समझो: नालसा विधिक सहायता मुफ्त वकील देती है; आदेश XXXIII मुख्यतः न्यायालय शुल्क से जुड़ा है, यद्यपि नियम 9A में न्यायालय बिना वकील वाले निर्धन व्यक्ति को वकील नियुक्त कर सकता है और नियम 18 सरकार को मुफ्त विधिक सेवा देने की शक्ति देता है। Darshana Devi (1979) 2 SCC 236: गरीबों को न्याय के बाज़ार से कीमत के कारण बाहर नहीं रखा जा सकता। गरीब मुवक्किल को शुल्क-राहत और विधिक सहायता दोनों चाहिए हो सकते हैं।"
     }
    ]
   },
