@@ -2110,15 +2110,19 @@
    },
    "year": 1996,
    "summary": {
-    "en": "Held a rape victim's testimony requires no corroboration if it inspires confidence, and made in-camera trial of rape cases mandatory to protect the victim.",
-    "hi": "न्यायालय ने कहा कि यदि दुष्कर्म पीड़िता का बयान विश्वास जगाता है तो उसे किसी पुष्टि (कोरोबोरेशन) की आवश्यकता नहीं होती। पीड़िता की सुरक्षा हेतु दुष्कर्म मामलों का विचारण बंद कमरे में (इन-कैमरा) करना अनिवार्य किया गया।"
+    "en": "Reversed the acquittal in the abduction and gang-rape of a schoolgirl below 16: a prosecutrix is not an accomplice, her testimony stands almost on a par with an injured witness, and if it inspires confidence conviction can rest on her sole testimony — corroboration is a guidance of prudence, not a requirement of law, and minor discrepancies or delay explained by trauma must not throw out a reliable case. Directed that rape trials be held in camera under Sec 327(2)-(3) CrPC (now Sec 366 BNSS), the victim's identity not be disclosed in orders, and cross-examination be controlled so the victim is not humiliated.",
+    "hi": "16 वर्ष से कम उम्र की स्कूली छात्रा के अपहरण और सामूहिक दुष्कर्म में दोषमुक्ति उलट दी: पीड़िता सह-अपराधी नहीं है, उसका बयान लगभग घायल गवाह के बयान के बराबर है, और यदि वह विश्वास जगाए तो दोषसिद्धि केवल उसी के बयान पर टिक सकती है — पुष्टि (कोरोबोरेशन) सावधानी का मार्गदर्शन है, कानून की शर्त नहीं, और छोटी विसंगतियाँ या आघात से समझाई गई देरी विश्वसनीय मामले को नहीं गिरा सकतीं। निर्देश दिया कि दुष्कर्म विचारण धारा 327(2)-(3) CrPC (अब धारा 366 BNSS) के तहत बंद कमरे में (इन-कैमरा) हों, आदेशों में पीड़िता की पहचान न खोली जाए, और प्रतिपरीक्षा इस तरह नियंत्रित हो कि पीड़िता अपमानित न हो।"
    },
    "pdfUrl": "https://indiankanoon.org/doc/1046545/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "पंजाब राज्य बनाम गुरमीत सिंह",
    "sections": [
     "IPC 376",
-    "BNS 64"
+    "BNS 64",
+    "IPC 363",
+    "IPC 366",
+    "IPC 368",
+    "BNSS 366"
    ]
   },
   {
@@ -2130,10 +2134,10 @@
    },
    "year": 1996,
    "summary": {
-    "en": "Defined \"forest\" by its dictionary meaning regardless of ownership/classification, required prior Central approval for all non-forest activity, and began the famous continuing mandamus over India's forests.",
-    "hi": "न्यायालय ने स्वामित्व या वर्गीकरण से निरपेक्ष \"वन\" को उसके शब्दकोशीय अर्थ में परिभाषित किया। सभी गैर-वन गतिविधियों हेतु केंद्र सरकार की पूर्व स्वीकृति अनिवार्य की गई। इस मामले से भारत के वनों पर प्रसिद्ध सतत परमादेश (कंटिन्यूइंग मैंडमस) की प्रक्रिया प्रारंभ हुई।"
+    "en": "Interim order dated 12 December 1996 in W.P.(C) 202/1995: 'forest' in Sec 2 of the Forest (Conservation) Act, 1980 bears its dictionary meaning, irrespective of ownership or classification, and 'forest land' also includes any area recorded as forest in Government records — so prior Central Government approval is required for any non-forest activity (including saw mills, plywood/veneer mills and mining) in any such forest, ongoing unapproved activity must cease, tree felling stays suspended except under approved Working Plans, and every State must constitute an Expert Committee to identify forests. The case became the famous continuing mandamus over India's forests.",
+    "hi": "W.P.(C) 202/1995 में 12 दिसंबर 1996 का अंतरिम आदेश: वन (संरक्षण) अधिनियम, 1980 की धारा 2 में 'वन' का अर्थ उसका शब्दकोशीय अर्थ है, स्वामित्व या वर्गीकरण से निरपेक्ष, और 'वन भूमि' में सरकारी अभिलेखों में वन दर्ज कोई भी क्षेत्र भी आता है — इसलिए ऐसे किसी भी वन में किसी भी गैर-वन गतिविधि (आरा मिल, प्लाईवुड/विनियर मिल और खनन सहित) के लिए केंद्र सरकार की पूर्व स्वीकृति ज़रूरी है, बिना स्वीकृति चल रही गतिविधि बंद होनी चाहिए, स्वीकृत कार्य-योजनाओं के अलावा पेड़ कटाई रुकी रहेगी, और हर राज्य को वनों की पहचान के लिए विशेषज्ञ समिति बनानी होगी। यही मामला भारत के वनों पर प्रसिद्ध सतत परमादेश (कंटिन्यूइंग मैंडमस) बना।"
    },
-   "pdfUrl": "https://indiankanoon.org/search/?formInput=T.N.+Godavarman+Thirumulpad+v.+Union+of+India",
+   "pdfUrl": "https://indiankanoon.org/doc/298957/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "टी.एन. गोदावर्मन तिरुमुलपाद बनाम भारत संघ",
    "sections": [
