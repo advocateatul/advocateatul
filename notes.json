@@ -5743,60 +5743,76 @@
    }
   },
   {
-   "cases": "—",
+   "cases": "Ram Chandra Arya v. Man Singh, AIR 1968 SC 954 (decree against minor without guardian a nullity); Bishundeo Narain v. Seogeni Rai, AIR 1951 SC 280 (compromise without leave voidable)",
    "points": [
     {
-     "en": "A minor cannot sue alone — under Rule 1, a minor sues through a 'next friend', a person who files the suit on the minor's behalf. The next friend must not have any interest adverse to the minor, and the court can remove a next friend who acts against the minor's interest.",
-     "hi": "अवयस्क अकेला मुकदमा नहीं कर सकता — नियम 1 के तहत अवयस्क 'वाद-मित्र' के ज़रिए मुकदमा करता है, यानी एक ऐसा व्यक्ति जो अवयस्क की ओर से मुकदमा दायर करे। वाद-मित्र का हित अवयस्क के खिलाफ नहीं होना चाहिए, और जो वाद-मित्र अवयस्क के हित के विरुद्ध काम करे उसे अदालत हटा सकती है।"
+     "en": "A minor cannot sue alone — Rule 1: every suit by a minor is instituted in the minor's own name by a 'next friend'. No prior court appointment is needed for a next friend, but Rule 4 requires him to be a major of sound mind, with no interest adverse to the minor, and not a defendant in the suit. A plaint filed without a next friend can be taken off the file on the defendant's application under Rule 2.",
+     "hi": "अवयस्क अकेला मुकदमा नहीं कर सकता — नियम 1: अवयस्क का हर मुकदमा अवयस्क के अपने नाम से 'वाद-मित्र' के ज़रिए दायर होता है। वाद-मित्र के लिए पहले से अदालत की नियुक्ति ज़रूरी नहीं, पर नियम 4 कहता है कि वह बालिग और स्वस्थ मन का हो, उसका हित अवयस्क के खिलाफ न हो, और वह मुकदमे में प्रतिवादी न हो। बिना वाद-मित्र दायर वादपत्र नियम 2 के तहत प्रतिवादी के आवेदन पर फाइल से हटाया जा सकता है।"
     },
     {
-     "en": "When a minor is sued, the mirror rule applies — under Rule 3, the court appoints a 'guardian ad litem' to defend the minor. No decree can be passed against a minor without a proper guardian on record, and a decree passed without one is a nullity against the minor.",
-     "hi": "जब अवयस्क पर मुकदमा हो, तो उल्टा नियम लगता है — नियम 3 के तहत अदालत अवयस्क का बचाव करने के लिए 'वादार्थ संरक्षक' नियुक्त करती है। बिना सही संरक्षक के अवयस्क के खिलाफ कोई डिक्री नहीं हो सकती, और बिना संरक्षक के दी गई डिक्री अवयस्क के खिलाफ शून्य मानी जाती है।"
+     "en": "When a minor is sued, Rule 3 applies — the court appoints a 'guardian for the suit' (guardian ad litem) to defend him, after satisfying itself of the minority. The appointment continues through appeal, revision and execution until it ends by retirement, removal or death. A decree passed against a minor who was never properly represented by a guardian is a nullity — Ram Chandra Arya v. Man Singh, AIR 1968 SC 954. But Rule 3A says a decree is not set aside merely because the next friend or guardian had an adverse interest; prejudice to the minor must also be shown.",
+     "hi": "जब अवयस्क पर मुकदमा हो तो नियम 3 लगता है — अदालत अवयस्कता से संतुष्ट होकर उसके बचाव के लिए 'वादार्थ संरक्षक' नियुक्त करती है। यह नियुक्ति अपील, पुनरीक्षण और निष्पादन तक चलती है, जब तक सेवानिवृत्ति, हटाए जाने या मृत्यु से खत्म न हो। जिस अवयस्क का सही संरक्षक ही न रहा हो, उसके खिलाफ दी गई डिक्री शून्य है — Ram Chandra Arya v. Man Singh, AIR 1968 SC 954। पर नियम 3A कहता है कि सिर्फ इसलिए डिक्री नहीं हटेगी कि वाद-मित्र या संरक्षक का हित विरुद्ध था; अवयस्क को नुकसान भी दिखाना होगा।"
     },
     {
-     "en": "Rule 7 is the safety lock students must never forget: no compromise, withdrawal or agreement on behalf of a minor is valid without the leave of the court, and the court gives leave only after satisfying itself that the compromise is for the minor's benefit.",
-     "hi": "नियम 7 वो सुरक्षा-ताला है जो कभी नहीं भूलना — अवयस्क की ओर से कोई समझौता, वापसी या करार अदालत की अनुमति के बिना वैध नहीं है, और अदालत अनुमति तभी देती है जब वो खुद संतुष्ट हो जाए कि समझौता अवयस्क के फायदे में है।"
+     "en": "Rule 7 is the safety lock: no next friend or guardian can enter into any agreement or compromise for the minor without the leave of the court expressly recorded in the proceedings. The application needs the next friend's or guardian's affidavit and, where the minor has a pleader, the pleader's certificate that the compromise is for the minor's benefit (Rule 7(1A)). A compromise made without such leave is voidable against all parties other than the minor (Rule 7(2)) — Bishundeo Narain v. Seogeni Rai, AIR 1951 SC 280. Rule 6 similarly bars receiving money or movable property for the minor under a compromise or decree without the court's leave.",
+     "hi": "नियम 7 सुरक्षा-ताला है: कोई वाद-मित्र या संरक्षक अदालत की कार्यवाही में स्पष्ट दर्ज अनुमति के बिना अवयस्क के लिए कोई करार या समझौता नहीं कर सकता। आवेदन के साथ वाद-मित्र या संरक्षक का शपथपत्र और, जहाँ अवयस्क का वकील हो, वकील का प्रमाणपत्र चाहिए कि समझौता अवयस्क के फायदे में है (नियम 7(1A))। बिना ऐसी अनुमति किया समझौता अवयस्क के अलावा सभी पक्षों के खिलाफ शून्यकरणीय है (नियम 7(2)) — Bishundeo Narain v. Seogeni Rai, AIR 1951 SC 280। इसी तरह नियम 6 समझौते या डिक्री के तहत अवयस्क के लिए धन या चल संपत्ति अदालत की अनुमति बिना लेने से रोकता है।"
     },
     {
-     "en": "The next friend and the guardian ad litem act at their own cost in one sense — they cannot recover their personal costs from the minor's property without the court's order, which is why courts check their bona fides before appointing them.",
-     "hi": "वाद-मित्र और वादार्थ संरक्षक एक तरह से अपने खर्च पर काम करते हैं — वो अदालत के आदेश के बिना अपना निजी खर्च अवयस्क की संपत्ति से नहीं वसूल सकते, इसीलिए अदालत नियुक्ति से पहले उनकी नेकनीयती जांचती है।"
+     "en": "Every application to the court on the minor's behalf must be made by the next friend or guardian (Rule 5), and an order obtained in a suit where the minor was not represented at all can be discharged. This is why the first check in any minor's case is always: who is on record for the minor, and is his interest clean?",
+     "hi": "अवयस्क की ओर से अदालत में हर आवेदन वाद-मित्र या संरक्षक ही करेगा (नियम 5), और जिस मुकदमे में अवयस्क का कोई प्रतिनिधि ही न था, उसमें लिया गया आदेश निरस्त हो सकता है। इसीलिए अवयस्क के हर मामले में पहली जांच यही है: अवयस्क के लिए रिकॉर्ड पर कौन है, और उसका हित साफ है या नहीं?"
     },
     {
-     "en": "When the minor attains majority during the suit, the suit does not die — the erstwhile minor can choose to continue it himself, and the court records that choice. The whole design is simple: the minor's rights must never be lost because he was too young to fight for them.",
-     "hi": "अगर मुकदमे के दौरान अवयस्क बालिग हो जाए तो मुकदमा खत्म नहीं होता — वो खुद इसे आगे चलाने का चुनाव कर सकता है, और अदालत उस चुनाव को दर्ज करती है। पूरी व्यवस्था का मकसद सीधा है — अवयस्क के अधिकार सिर्फ इसलिए खत्म नहीं होने चाहिए कि वो उनके लिए लड़ने के लिए बहुत छोटा था।"
+     "en": "The court keeps control throughout: under Rule 2A it can order security for the defendant's costs in a minor's suit; it can remove a next friend under Rule 9 (adverse interest, failure of duty, or other sufficient cause) and remove a guardian for the suit under Rule 11, staying the suit under Rule 10 until a replacement is in place. The minor is never left unrepresented mid-suit.",
+     "hi": "अदालत का नियंत्रण पूरे समय रहता है: नियम 2A के तहत वह अवयस्क के मुकदमे में प्रतिवादी के खर्च की सुरक्षा का आदेश दे सकती है; नियम 9 के तहत वाद-मित्र को हटा सकती है (विरुद्ध हित, कर्तव्य में चूक, या अन्य पर्याप्त कारण) और नियम 11 के तहत वादार्थ संरक्षक को हटा सकती है, नियम 10 के तहत नया प्रतिनिधि आने तक मुकदमा रोककर। अवयस्क बीच मुकदमे में कभी बिना प्रतिनिधि नहीं रहता।"
+    },
+    {
+     "en": "When a minor plaintiff attains majority during the suit, Rule 12 gives him the choice: proceed with the suit in his own name (the title is amended and the next friend discharged) or abandon it, in which case the suit is dismissed and he bears the costs. A minor co-plaintiff who wants to repudiate the suit on attaining majority follows Rule 13, and Rule 14 lets the court dismiss an unreasonable or improper suit filed for a minor, with costs on the next friend.",
+     "hi": "जब अवयस्क वादी मुकदमे के दौरान बालिग हो जाए तो नियम 12 उसे चुनाव देता है: अपने नाम से मुकदमा आगे चलाए (शीर्षक बदलता है और वाद-मित्र मुक्त होता है) या उसे छोड़ दे, जिस स्थिति में मुकदमा खारिज होगा और खर्च उसी पर पड़ेगा। बालिग होने पर मुकदमा अस्वीकार करने वाला अवयस्क सह-वादी नियम 13 अपनाता है, और नियम 14 अदालत को अवयस्क के लिए दायर अनुचित या अयोग्य मुकदमा वाद-मित्र पर खर्च डालकर खारिज करने देता है।"
+    },
+    {
+     "en": "Rule 15 extends Rules 1 to 14 to persons of unsound mind and to persons who, by reason of mental infirmity, cannot protect their interests. 'Minor' itself is read with the Indian Majority Act, 1875: majority at 18 years, but 21 years where a guardian has been appointed by a court or the property is under a Court of Wards. The whole design is one line: a minor's rights must never be lost because he was too young to fight for them.",
+     "hi": "नियम 15 नियम 1 से 14 को अस्वस्थ मन के व्यक्तियों और उन पर भी लागू करता है जो मानसिक दुर्बलता के कारण अपने हितों की रक्षा नहीं कर सकते। 'अवयस्क' खुद भारतीय वयस्कता अधिनियम, 1875 के साथ पढ़ा जाता है: वयस्कता 18 वर्ष पर, पर 21 वर्ष जहाँ अदालत ने संरक्षक नियुक्त किया हो या संपत्ति कोर्ट ऑफ वाड्र्स के अधीन हो। पूरी व्यवस्था एक पंक्ति में है: अवयस्क के अधिकार सिर्फ इसलिए खत्म नहीं होने चाहिए कि वह उनके लिए लड़ने के लिए बहुत छोटा था।"
     }
    ],
-   "sections": "Order XXXII CPC; Rule 1 (next friend), Rule 3 (guardian ad litem), Rule 7 (compromise) CPC",
+   "sections": "Order XXXII CPC; Rule 1 (next friend), Rule 3 (guardian for the suit), Rule 4 (who may act), Rule 6-7 (receipt/compromise), Rule 9/11 (removal), Rule 12-14 (attaining majority), Rule 15 (unsound mind) CPC",
    "title": {
     "en": "Suits by Minors (Order XXXII CPC)",
     "hi": "अवयस्कों द्वारा मुकदमे (आदेश 32 सीपीसी)"
    }
   },
   {
-   "cases": "—",
+   "cases": "T. Krishnaswamy Chetty v. C. Thangavelu Chetty, AIR 1955 Mad 430 (principles for appointing a receiver)",
    "points": [
     {
-     "en": "A receiver is appointed when property in dispute needs a neutral caretaker — under Order XL Rule 1, where it appears to the court to be just and convenient, the court can appoint a receiver to take charge of property, collect its income, and preserve it till the suit ends.",
-     "hi": "रिसीवर तब नियुक्त होता है जब विवादित संपत्ति को किसी निष्पक्ष रखवाले की ज़रूरत हो — आदेश 40 नियम 1 के तहत, जहां अदालत को न्यायसंगत और सुविधाजनक लगे, वहां वो रिसीवर नियुक्त कर सकती है जो संपत्ति संभाले, उसकी आय वसूले और मुकदमा खत्म होने तक उसे सुरक्षित रखे।"
+     "en": "A receiver is appointed when property in dispute needs a neutral caretaker — under Order XL Rule 1, where it appears to the court to be just and convenient, the court may appoint a receiver of any property before or after decree, remove any person from its possession or custody, commit it to the receiver's possession, custody or management, and confer on him powers such as bringing and defending suits, collecting rents and profits, and managing or even selling the property as the order directs.",
+     "hi": "रिसीवर तब नियुक्त होता है जब विवादित संपत्ति को निष्पक्ष रखवाले की ज़रूरत हो — आदेश 40 नियम 1 के तहत, जहाँ अदालत को न्यायसंगत और सुविधाजनक लगे, वहाँ वह डिक्री से पहले या बाद में किसी संपत्ति का रिसीवर नियुक्त कर सकती है, किसी व्यक्ति को उसके कब्ज़े या अभिरक्षा से हटा सकती है, संपत्ति रिसीवर के कब्ज़े, अभिरक्षा या प्रबंधन में दे सकती है, और उसे मुकदमे चलाने व बचाव करने, किराया व लाभ वसूलने, और आदेश के अनुसार संपत्ति का प्रबंधन या बिक्री तक की शक्तियाँ दे सकती है।"
     },
     {
-     "en": "The first thing to fix in your head: the receiver is an officer of the court, not the agent of either party. He holds the property for the benefit of whoever ultimately wins, and he must act impartially — favouring one side is a ground for removal.",
-     "hi": "सबसे पहले ये पक्का कर लो — रिसीवर अदालत का अधिकारी होता है, किसी पक्ष का एजेंट नहीं। वो संपत्ति उसी के फायदे के लिए रखता है जो आखिर में जीतेगा, और उसे निष्पक्ष रहना होता है — एक पक्ष की तरफदारी हटाने का कारण बन जाती है।"
+     "en": "The first thing to fix in your head: the receiver is an officer of the court, not the agent of either party. Property in his hands is in the custody of the court itself, held for whoever ultimately wins, and interfering with his possession without the court's leave is treated as contempt. He must act impartially — favouring one side is a ground for removal.",
+     "hi": "सबसे पहले यह पक्का कर लो: रिसीवर अदालत का अधिकारी होता है, किसी पक्ष का एजेंट नहीं। उसके हाथ में संपत्ति स्वयं अदालत की अभिरक्षा में होती है, उसी के लिए जो आखिर में जीतेगा, और अदालत की अनुमति बिना उसके कब्ज़े में दखल अवमानना माना जाता है। उसे निष्पक्ष रहना होता है — एक पक्ष की तरफदारी हटाने का कारण बन जाती है।"
     },
     {
-     "en": "Appointment is discretionary and exceptional — the court looks for a real risk: property being wasted, income being pocketed by one side, or a danger that by the time the decree comes there will be nothing left to execute against.",
-     "hi": "नियुक्ति विवेक पर और अपवाद के तौर पर होती है — अदालत असली खतरा देखती है: संपत्ति बर्बाद हो रही हो, आय एक पक्ष हड़प रहा हो, या ये डर हो कि डिक्री आने तक निष्पादन के लिए कुछ बचेगा ही नहीं।"
+     "en": "Appointment is discretionary and exceptional, not a routine interim relief. The classic principles in T. Krishnaswamy Chetty v. C. Thangavelu Chetty, AIR 1955 Mad 430 require, in substance: the plaintiff must show a prima facie case and a real risk of waste or loss; a receiver is not appointed merely because it is convenient, and a person in lawful possession is not dispossessed lightly. The court looks for property being wasted, income being pocketed by one side, or a danger that by decree time nothing will be left to execute against.",
+     "hi": "नियुक्ति विवेक पर और अपवाद के तौर पर होती है, रोज़ की अंतरिम राहत नहीं। T. Krishnaswamy Chetty v. C. Thangavelu Chetty, AIR 1955 Mad 430 के प्रसिद्ध सिद्धांत सार में कहते हैं: वादी को प्रथम दृष्टया मामला और बर्बादी या हानि का असली खतरा दिखाना होगा; रिसीवर सिर्फ सुविधा के लिए नियुक्त नहीं होता, और वैध कब्ज़े वाले को हल्के में बेदखल नहीं किया जाता। अदालत देखती है: संपत्ति बर्बाद हो रही हो, आय एक पक्ष हड़प रहा हो, या यह डर हो कि डिक्री तक निष्पादन के लिए कुछ बचेगा ही नहीं।"
     },
     {
-     "en": "The receiver's powers come from the court's order, not from the parties — he can be authorised to collect rents, manage a business, or even sell perishable goods, but he cannot do anything beyond the order, and he must render accounts to the court.",
-     "hi": "रिसीवर की शक्तियां अदालत के आदेश से आती हैं, पक्षों से नहीं — उसे किराया वसूलने, कारोबार चलाने, या नाशवान माल बेचने तक का अधिकार दिया जा सकता है, पर आदेश से आगे वो कुछ नहीं कर सकता, और उसे अदालत को हिसाब देना ही होता है।"
+     "en": "Rule 1(2) sets a hard limit: nothing in the rule authorises the court to remove from possession or custody any person whom a party to the suit has no present right to remove. A stranger with an independent right of possession cannot be thrown out through a receivership order in someone else's suit.",
+     "hi": "नियम 1(2) कठोर सीमा रखता है: यह नियम अदालत को ऐसे व्यक्ति को कब्ज़े या अभिरक्षा से हटाने का अधिकार नहीं देता जिसे हटाने का मुकदमे के किसी पक्ष को वर्तमान अधिकार ही न हो। स्वतंत्र कब्ज़ा-अधिकार वाला अजनबी किसी और के मुकदमे में रिसीवरशिप आदेश से बाहर नहीं फेंका जा सकता।"
     },
     {
-     "en": "A receiver can be removed, and his remuneration is fixed by the court — usually a commission on collections. And remember: appointing a receiver does not decide who owns the property; it only preserves it while ownership is decided.",
-     "hi": "रिसीवर को हटाया जा सकता है, और उसका पारिश्रमिक अदालत तय करती है — आमतौर पर वसूली पर कमीशन के रूप में। और याद रखो — रिसीवर की नियुक्ति ये तय नहीं करती कि संपत्ति किसकी है; वो सिर्फ उसे सुरक्षित रखती है जब तक स्वामित्व तय न हो जाए।"
+     "en": "The receiver's duties are in Rule 3: he furnishes security if the court directs, submits accounts at the periods and in the form the court fixes, pays over the amount found due from him, and is responsible for any loss caused by his wilful default or gross negligence. If he fails to submit accounts or pay, Rule 4 lets the court attach and sell his property to make good the loss. His remuneration is fixed by the court under Rule 2, usually as a commission on collections.",
+     "hi": "रिसीवर के कर्तव्य नियम 3 में हैं: अदालत कहे तो वह सुरक्षा देता है, अदालत द्वारा तय अवधि और रूप में हिसाब पेश करता है, अपने ऊपर देय पाई गई राशि जमा करता है, और अपनी जानबूझकर की चूक या घोर लापरवाही से हुई हानि का जिम्मेदार होता है। हिसाब न दे या भुगतान न करे तो नियम 4 अदालत को उसकी संपत्ति कुर्क कर बेचकर हानि पूरी करने देता है। उसका पारिश्रमिक नियम 2 के तहत अदालत तय करती है, आमतौर पर वसूली पर कमीशन के रूप में।"
+    },
+    {
+     "en": "Where the property is land paying revenue to the Government, Rule 5 lets the court appoint the Collector of the district as receiver with the Collector's consent, instead of a private person. This is the one place where the Code itself names who the receiver may be.",
+     "hi": "जहाँ संपत्ति सरकार को राजस्व देने वाली भूमि हो, वहाँ नियम 5 अदालत को निजी व्यक्ति के बजाय जिले के कलेक्टर को उसकी सहमति से रिसीवर नियुक्त करने देता है। यही वह एक जगह है जहाँ संहिता स्वयं बताती है कि रिसीवर कौन हो सकता है।"
+    },
+    {
+     "en": "An order appointing a receiver is appealable under Order XLIII Rule 1(s). The receiver can be removed or discharged by the court, but only after final accounts are settled. And remember the boundary: appointing a receiver decides nothing about ownership — it only preserves the property and its income while ownership is decided in the suit.",
+     "hi": "रिसीवर नियुक्त करने का आदेश आदेश 43 नियम 1(s) के तहत अपीलीय है। रिसीवर को अदालत हटा या मुक्त कर सकती है, पर अंतिम हिसाब तय होने के बाद ही। और सीमा याद रखो: रिसीवर की नियुक्ति स्वामित्व के बारे में कुछ तय नहीं करती — वह सिर्फ संपत्ति और उसकी आय को सुरक्षित रखती है जब तक मुकदमे में स्वामित्व तय न हो जाए।"
     }
    ],
-   "sections": "Order XL Rule 1 (appointment of receiver) CPC",
+   "sections": "Order XL CPC; Rule 1 (appointment, just and convenient), Rule 2 (remuneration), Rule 3 (duties/accounts), Rule 4 (enforcement), Rule 5 (Collector as receiver); appeal Order XLIII Rule 1(s) CPC",
    "title": {
     "en": "Receiver (Order XL CPC)",
     "hi": "रिसीवर (आदेश 40 सीपीसी)"
@@ -5806,27 +5822,35 @@
    "cases": "—",
    "points": [
     {
-     "en": "A commission is the court's way of gathering evidence it cannot gather itself — under Order XXVI, the court can issue a commission to a person (usually an advocate) to examine a witness, make a local investigation, or divide property, and then report back.",
-     "hi": "कमीशन अदालत का वो तरीका है जिससे वो सबूत इकट्ठा करती है जो वो खुद नहीं कर सकती — आदेश 26 के तहत अदालत किसी व्यक्ति (आमतौर पर एक वकील) को कमीशन जारी कर सकती है ताकि वो गवाह की परीक्षा करे, स्थानीय जांच करे, या संपत्ति का बंटवारा करे, और फिर रिपोर्ट दे।"
+     "en": "A commission is the court's way of gathering material it cannot conveniently gather itself. Section 75 CPC lists the purposes — examining a person, making a local investigation, adjusting accounts, making a partition, holding a scientific, technical or expert investigation, selling movable property that cannot conveniently remain in custody, and performing a ministerial act — and Order XXVI supplies the procedure for each. The commissioner (usually an advocate) acts only within the mandate the court gives and reports back; he never decides the case.",
+     "hi": "कमीशन अदालत का वह तरीका है जिससे वह वह सामग्री इकट्ठा करती है जो वह खुद सुविधापूर्वक नहीं जुटा सकती। धारा 75 CPC उद्देश्य गिनाती है — किसी व्यक्ति की परीक्षा, स्थानीय जांच, हिसाब का समायोजन, बंटवारा, वैज्ञानिक, तकनीकी या विशेषज्ञ जांच, ऐसी चल संपत्ति की बिक्री जो अभिरक्षा में सुविधापूर्वक न रह सके, और लिपिकीय कार्य — और आदेश 26 हर एक की प्रक्रिया देता है। कमिश्नर (आमतौर पर एक वकील) सिर्फ अदालत के दिए आदेश के भीतर काम करता है और रिपोर्ट देता है; वह मामला कभी तय नहीं करता।"
     },
     {
-     "en": "Rule 1 covers examining a witness who cannot easily come to court — a witness who is sick, about to leave the court's jurisdiction, or living far away can be examined on commission, so that distance or illness does not kill valuable evidence.",
-     "hi": "नियम 1 उस गवाह की परीक्षा की बात है जो आसानी से अदालत नहीं आ सकता — बीमार गवाह, अदालत के क्षेत्र से बाहर जाने वाला गवाह, या दूर रहने वाला गवाह कमीशन पर परीक्षित हो सकता है, ताकि दूरी या बीमारी की वजह से कीमती सबूत खत्म न हो।"
+     "en": "Rules 1 to 8 cover examining witnesses on commission: a witness exempted from attending court, or sick or infirm and unable to attend (Rules 1-2); a person resident beyond the local limits of the court's jurisdiction (Rule 4); recording evidence by a commission for that purpose (Rule 4A); a witness in another court's jurisdiction (Rule 5) or in a foreign court (Rule 6). The evidence so recorded is read in the suit under Rule 8, so distance or illness does not kill valuable evidence.",
+     "hi": "नियम 1 से 8 कमीशन पर गवाहों की परीक्षा की बात करते हैं: अदालत में हाज़िर होने से छूट पाया गवाह, या बीमार या दुर्बल गवाह जो हाज़िर न हो सके (नियम 1-2); अदालत के स्थानीय क्षेत्र से बाहर रहने वाला व्यक्ति (नियम 4); उसी उद्देश्य के कमीशन से साक्ष्य दर्ज करना (नियम 4A); दूसरे न्यायालय के क्षेत्र का गवाह (नियम 5) या विदेशी न्यायालय का गवाह (नियम 6)। इस तरह दर्ज साक्ष्य नियम 8 के तहत मुकदमे में पढ़ा जाता है, ताकि दूरी या बीमारी कीमती सबूत को खत्म न करे।"
     },
     {
-     "en": "Rule 9 — local investigation — is the most used commission in practice, especially in boundary and possession disputes. The commissioner visits the spot, notes the physical facts (who is in possession, where the boundary runs, what construction exists), and files a report with a map if needed.",
-     "hi": "नियम 9 — स्थानीय जांच — असल में सबसे ज़्यादा इस्तेमाल होने वाला कमीशन है, खासकर सीमा और कब्ज़े के झगड़ों में। कमिश्नर मौके पर जाता है, भौतिक तथ्य नोट करता है (किसका कब्ज़ा है, सीमा कहां से गुज़रती है, क्या निर्माण है), और ज़रूरत हो तो नक्शे के साथ रिपोर्ट देता है।"
+     "en": "Rule 9 — local investigation — is the most used commission in practice, especially in boundary and possession disputes. The court issues it where a local investigation is requisite or proper for elucidating any matter in dispute, or for ascertaining the market value of property, or the amount of mesne profits, damages or annual net profits. The commissioner visits the spot, notes the physical facts (who is in possession, where the boundary runs, what construction exists) and files a report with a map if needed. It is for elucidating the dispute, not for collecting evidence a party should prove itself.",
+     "hi": "नियम 9 — स्थानीय जांच — असल में सबसे ज़्यादा इस्तेमाल होने वाला कमीशन है, खासकर सीमा और कब्ज़े के झगड़ों में। अदालत इसे वहाँ जारी करती है जहाँ विवाद के किसी विषय को स्पष्ट करने, या संपत्ति का बाज़ार मूल्य, या अंतर्वर्ती लाभ, हर्जाना या वार्षिक शुद्ध लाभ की राशि जानने के लिए स्थानीय जांच आवश्यक या उचित हो। कमिश्नर मौके पर जाता है, भौतिक तथ्य नोट करता है (किसका कब्ज़ा है, सीमा कहाँ से गुज़रती है, क्या निर्माण है) और ज़रूरत हो तो नक्शे के साथ रिपोर्ट देता है। यह विवाद स्पष्ट करने के लिए है, वह सबूत जुटाने के लिए नहीं जो पक्ष को खुद साबित करना चाहिए।"
     },
     {
-     "en": "The commissioner's report is evidence, but it is not the judgment — parties can file objections to it, and the court can accept it, reject it, or order a fresh commission. A report that goes beyond its mandate, deciding the title itself instead of reporting facts, is vulnerable.",
-     "hi": "कमिश्नर की रिपोर्ट सबूत होती है, पर फैसला नहीं — पक्ष उस पर आपत्तियां दे सकते हैं, और अदालत उसे स्वीकार कर सकती है, खारिज कर सकती है, या नया कमीशन जारी कर सकती है। जो रिपोर्ट अपने आदेश से आगे बढ़कर तथ्य बताने की बजाय स्वामित्व ही तय कर दे, वो कमज़ोर पड़ जाती है।"
+     "en": "The commissioner's report is evidence, but it is not the judgment — Rule 10(2) makes the report and the evidence taken by the commissioner evidence in the suit and part of the record, and the court or a party with the court's permission may examine the commissioner personally. Parties file objections; if the court is dissatisfied with the proceedings it can direct further inquiry under Rule 10(3), accept the report, reject it, or order a fresh commission. A report that goes beyond its mandate and decides title itself instead of reporting facts is vulnerable.",
+     "hi": "कमिश्नर की रिपोर्ट सबूत होती है, पर फैसला नहीं — नियम 10(2) रिपोर्ट और कमिश्नर द्वारा लिए गए साक्ष्य को मुकदमे में सबूत और रिकॉर्ड का भाग बनाता है, और अदालत या अदालत की अनुमति से कोई पक्ष कमिश्नर की व्यक्तिगत परीक्षा कर सकता है। पक्ष आपत्तियाँ देते हैं; कार्यवाही से असंतुष्ट हो तो अदालत नियम 10(3) के तहत आगे जांच का निर्देश दे सकती है, रिपोर्ट स्वीकार या खारिज कर सकती है, या नया कमीशन जारी कर सकती है। जो रिपोर्ट अपने आदेश से आगे बढ़कर तथ्य बताने के बजाय स्वामित्व ही तय कर दे, वह कमज़ोर पड़ जाती है।"
     },
     {
-     "en": "Rules 13-14 deal with partition — in a suit for partition, the court can issue a commission to divide the property by metes and bounds, and the commissioner prepares a plan of division. The court then passes a final decree on that report after hearing objections.",
-     "hi": "नियम 13-14 बंटवारे की बात करते हैं — बंटवारे के मुकदमे में अदालत संपत्ति को सीमा-वार बांटने के लिए कमीशन जारी कर सकती है, और कमिश्नर बंटवारे की योजना बनाता है। अदालत फिर आपत्तियां सुनकर उस रिपोर्ट पर अंतिम डिक्री देती है।"
+     "en": "Three specialised commissions are often missed: Rule 10A for scientific investigation that cannot conveniently be conducted before the court (for example, handwriting or fingerprint comparison through an expert), Rule 10B for a ministerial act that cannot conveniently be performed before the court, and Rules 11-12 for examining or adjusting accounts, where the court gives the commissioner the necessary instructions and the report then comes back for the court's decision.",
+     "hi": "तीन विशेष कमीशन अक्सर छूट जाते हैं: नियम 10A उस वैज्ञानिक जांच के लिए जो अदालत के सामने सुविधापूर्वक न हो सके (जैसे विशेषज्ञ से हस्तलेख या अंगुली-छाप का मिलान), नियम 10B उस लिपिकीय कार्य के लिए जो अदालत के सामने सुविधापूर्वक न हो सके, और नियम 11-12 हिसाब की परीक्षा या समायोजन के लिए, जहाँ अदालत कमिश्नर को ज़रूरी निर्देश देती है और रिपोर्ट फिर अदालत के निर्णय के लिए वापस आती है।"
+    },
+    {
+     "en": "Rules 13-14 deal with partition: where a preliminary decree for partition has been passed, the court can issue a commission to divide the property by metes and bounds, and the commissioner prepares and signs a report allotting the shares with a plan. After hearing objections the court may confirm, vary or set aside the report (Rule 14); if it confirms or varies it, the final decree follows the report, and if it sets it aside, a new commission or another order follows.",
+     "hi": "नियम 13-14 बंटवारे की बात करते हैं: जहाँ बंटवारे की प्रारंभिक डिक्री हो चुकी हो, वहाँ अदालत संपत्ति को सीमा-वार बांटने के लिए कमीशन जारी कर सकती है, और कमिश्नर योजना सहित हिस्सों का आवंटन करती रिपोर्ट तैयार कर हस्ताक्षर करता है। आपत्तियाँ सुनने के बाद अदालत रिपोर्ट की पुष्टि कर सकती है, उसे बदल सकती है या रद्द कर सकती है (नियम 14); पुष्टि या बदलाव पर अंतिम डिक्री रिपोर्ट के अनुसार होती है, और रद्द करने पर नया कमीशन या अन्य आदेश होता है।"
+    },
+    {
+     "en": "Practical points that decide whether a commission helps or hurts: the expenses of the commission are deposited by the party at whose instance it issues, within the time the court fixes (Rule 15); the commissioner may examine the parties and witnesses, call for documents, and enter land or buildings mentioned in the order (Rule 16), noting objections to questions under Rule 16A; and parties must appear before the commissioner when directed (Rule 18). Always get the mandate written precisely — what exactly is to be inspected, measured or reported — because a vague mandate produces a useless report.",
+     "hi": "व्यावहारिक बातें जो तय करती हैं कि कमीशन मदद करेगा या नुकसान: कमीशन का खर्च वह पक्ष जमा करता है जिसके कहने पर वह जारी हुआ, अदालत द्वारा तय समय में (नियम 15); कमिश्नर पक्षों और गवाहों की परीक्षा कर सकता है, दस्तावेज़ मंगा सकता है, और आदेश में उल्लिखित भूमि या भवन में प्रवेश कर सकता है (नियम 16), प्रश्नों पर आपत्तियाँ नियम 16A के तहत नोट करते हुए; और निर्देश मिलने पर पक्षों को कमिश्नर के सामने हाज़िर होना होता है (नियम 18)। आदेश हमेशा ठीक-ठीक लिखवाओ — क्या निरीक्षण, माप या रिपोर्ट करना है — क्योंकि अस्पष्ट आदेश बेकार रिपोर्ट देता है।"
     }
    ],
-   "sections": "Order XXVI CPC; Rule 1 (examination of witness), Rule 9 (local investigation), Rule 13-14 (partition) CPC",
+   "sections": "Section 75 + Order XXVI CPC; Rule 1-8 (examination of witness), Rule 9 (local investigation), Rule 10 (report as evidence), Rule 10A (scientific investigation), Rule 11-12 (accounts), Rule 13-14 (partition), Rule 15-18 (expenses/powers) CPC",
    "title": {
     "en": "Commission (Order XXVI CPC)",
     "hi": "कमीशन (आदेश 26 सीपीसी)"
