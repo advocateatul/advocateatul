@@ -4191,7 +4191,7 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
           badge: t("hubOfficialBadge"),
           title: lang === "hi" ? "भारत का संविधान — क्षेत्रीय भाषाओं में" : "Constitution of India — in Regional Languages",
           desc: lang === "hi" ? "संविधान क्षेत्रीय भाषाओं में पढ़ें — विधायी विभाग का आधिकारिक पाठ, हर भाषा का अलग PDF।" : "Read the Constitution in regional languages — official text from the Legislative Department, a separate PDF for each language.",
-          actions: [{ label: lang === "hi" ? "वेबसाइट देखें" : "View page", href: "https://legislative.gov.in/constitution-of-india", external: true }]
+          actions: [{ label: lang === "hi" ? "वेबसाइट देखें" : "View page", href: "https://www.legislative.gov.in/documents?page=1", external: true }]
         }].concat(constitutionIndexCards()));
         function linkCard(l, descKey) {
           return { title: l["label_" + lang] || l.label_en, badge: t("hubOfficialBadge"), desc: descKey ? t(descKey) : (l["why_" + lang] || l.why_en), actions: [{ label: t("hubVisitSite"), href: l.url, external: true }] };
@@ -12638,7 +12638,7 @@ function renderDocChecklist() {
            fetches the live index.html and compares this number — a higher live
            version means an update is waiting, so the refresh reloads to load it.
            Bump this (and the vNNN-rebuild comment) on every deploy. */
-        window.AK_BUILD = 232;
+        window.AK_BUILD = 233;
         initCustomPullToRefresh();
         /* Deep-link: #draft-<id> opens that draft directly */
         (function () {
