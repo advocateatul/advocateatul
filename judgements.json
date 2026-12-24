@@ -2200,15 +2200,16 @@
    },
    "year": 1997,
    "summary": {
-    "en": "Telephone tapping is a serious invasion of the right to privacy under Article 21 and may be done only under Section 5(2) of the Telegraph Act subject to the procedural safeguards laid down by the Court.",
-    "hi": "न्यायालय ने कहा कि टेलीफोन टैपिंग अनुच्छेद 21 के तहत निजता के अधिकार का गंभीर उल्लंघन है और यह केवल टेलीग्राफ अधिनियम की धारा 5(2) के तहत, अदालत द्वारा तय प्रक्रियात्मक सुरक्षा-उपायों के अधीन ही की जा सकती है। निजता अधिकार का यह आधारभूत फैसला है।"
+    "en": "Telephone tapping is a serious invasion of the right to privacy under Article 21 (and affects freedom of speech under Article 19(1)(a)) and could be done only under Section 5(2) of the Indian Telegraph Act, 1885 — on public emergency or in the interest of public safety — subject to the procedural safeguards laid down by the Court (Home Secretary's order, time limits, Review Committee). The Telegraph Act has since been repealed by the Telecommunications Act, 2023; interception is now governed by Section 20(2) of that Act.",
+    "hi": "न्यायालय ने कहा कि टेलीफोन टैपिंग अनुच्छेद 21 के तहत निजता के अधिकार का गंभीर उल्लंघन है (और अनुच्छेद 19(1)(a) की वाक्-स्वतंत्रता को भी प्रभावित करती है) और यह केवल भारतीय टेलीग्राफ अधिनियम, 1885 की धारा 5(2) के तहत — सार्वजनिक आपातकाल या लोक सुरक्षा के हित में — अदालत द्वारा तय प्रक्रियात्मक सुरक्षा-उपायों (गृह सचिव का आदेश, समय-सीमा, समीक्षा समिति) के अधीन ही की जा सकती थी। टेलीग्राफ अधिनियम अब दूरसंचार अधिनियम, 2023 द्वारा निरसित हो चुका है; अवरोधन अब उस अधिनियम की धारा 20(2) से शासित है। निजता अधिकार का यह आधारभूत फैसला है।"
    },
    "pdfUrl": "https://indiankanoon.org/doc/31276692/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "पीपुल्स यूनियन फॉर सिविल लिबर्टीज बनाम भारत संघ (टेलीफोन टैपिंग मामला)",
    "sections": [
     "ART 21",
-    "SEC 5"
+    "ART 19(1)(a)",
+    "SEC 5(2)"
    ]
   },
   {
@@ -2220,14 +2221,15 @@
    },
    "year": 1997,
    "summary": {
-    "en": "Transfer/lease of tribal, government and forest land in Fifth Schedule areas to non-tribals and private companies for mining/industry is prohibited and void.",
-    "hi": "न्यायालय ने कहा कि पाँचवीं अनुसूची के क्षेत्रों में आदिवासी, सरकारी और वन भूमि का गैर-आदिवासियों तथा निजी कंपनियों को खनन/उद्योग हेतु हस्तांतरण या पट्टा निषिद्ध और शून्य है। यह आदिवासी भूमि अधिकारों की रक्षा का ऐतिहासिक फैसला है।"
+    "en": "Under the A.P. Scheduled Areas Land Transfer Regulation, 1959, 'person' includes the State Government itself, so transfer or lease of tribal, government and forest land in Fifth Schedule (Scheduled) Areas to non-tribals and private companies for mining/industry is prohibited and void; mining there may be undertaken only by a State Mineral Development Corporation or a cooperative society composed exclusively of tribals.",
+    "hi": "न्यायालय ने कहा कि आंध्र प्रदेश अनुसूचित क्षेत्र भूमि हस्तांतरण विनियम, 1959 के तहत 'व्यक्ति' में राज्य सरकार स्वयं भी शामिल है, इसलिए पाँचवीं अनुसूची (अनुसूचित) क्षेत्रों में आदिवासी, सरकारी और वन भूमि का गैर-आदिवासियों तथा निजी कंपनियों को खनन/उद्योग हेतु हस्तांतरण या पट्टा निषिद्ध और शून्य है; वहाँ खनन केवल राज्य खनिज विकास निगम या केवल आदिवासियों की सहकारी समिति द्वारा ही किया जा सकता है। यह आदिवासी भूमि अधिकारों की रक्षा का ऐतिहासिक फैसला है।"
    },
-   "pdfUrl": "https://indiankanoon.org/search/?formInput=Samatha+v.+State+of+Andhra+Pradesh",
+   "pdfUrl": "https://indiankanoon.org/doc/1969682/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "समता बनाम आंध्र प्रदेश राज्य",
    "sections": [
-    "ART 244"
+    "ART 244",
+    "FIFTH SCHEDULE"
    ]
   },
   {
