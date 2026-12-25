@@ -2241,15 +2241,16 @@
    },
    "year": 1998,
    "summary": {
-    "en": "In the Jain hawala PIL, the Court struck down the \"Single Directive\", conferred statutory status and superintendence on the CVC over the CBI, and fixed a minimum two-year tenure for the CBI Director to insulate investigations from executive pressure.",
-    "hi": "जैन हवाला जनहित याचिका में न्यायालय ने 'सिंगल डायरेक्टिव' को रद्द किया, सीवीसी को सीबीआई पर वैधानिक दर्ज़ा और अधीक्षण सौंपा, और कार्यकारी दबाव से जाँच को बचाने के लिए सीबीआई निदेशक का न्यूनतम दो वर्ष का कार्यकाल तय किया। जाँच एजेंसियों की स्वतंत्रता का यह आधारभूत फैसला है।"
+    "en": "In the Jain hawala PIL under Article 32, the Court struck down the 'Single Directive' requiring prior government approval to investigate officers of Joint Secretary rank and above, directed statutory status for the CVC with superintendence over the CBI's corruption investigations, and fixed a minimum two-year tenure for the CBI Director (with similar safeguards for the ED), insulating investigations from executive pressure. Its directions under Articles 32/142 operate till Parliament legislates — the basis of the CVC Act, 2003.",
+    "hi": "जैन हवाला जनहित याचिका (अनुच्छेद 32) में न्यायालय ने 'सिंगल डायरेक्टिव' को रद्द किया, जिसके अंतर्गत संयुक्त सचिव व उससे ऊपर के अधिकारियों की जाँच से पहले सरकार की अनुमति चाहिए थी; सीवीसी को वैधानिक दर्ज़ा व सीबीआई की भ्रष्टाचार जाँचों पर अधीक्षण देने का निर्देश दिया, और सीबीआई निदेशक का न्यूनतम दो वर्ष का कार्यकाल तय किया (ED के लिए भी समान सुरक्षा), ताकि जाँच कार्यकारी दबाव से बची रहे। अनुच्छेद 32/142 के अंतर्गत इसके निर्देश संसद के कानून बनाने तक लागू रहते हैं — यही CVC अधिनियम, 2003 का आधार बना।"
    },
-   "pdfUrl": "https://indiankanoon.org/search/?formInput=Vineet%20Narain%20v.%20Union%20of%20India",
+   "pdfUrl": "https://indiankanoon.org/doc/1203995/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "विनीत नारायण बनाम भारत संघ",
    "sections": [
-    "ART 226",
-    "ART 32"
+    "ART 14",
+    "ART 32",
+    "ART 142"
    ]
   },
   {
@@ -2261,14 +2262,16 @@
    },
    "year": 1999,
    "summary": {
-    "en": "Sexual harassment includes unwelcome sexually determined behaviour even without physical contact; upheld removal of a superior officer and barred the High Court from reappreciating evidence in service matters.",
-    "hi": "न्यायालय ने कहा कि यौन उत्पीड़न में बिना शारीरिक संपर्क के अवांछित यौन-निर्धारित व्यवहार भी शामिल है। कोर्ट ने वरिष्ठ अधिकारी की बर्खास्तगी बरकरार रखी और उच्च न्यायालय को सेवा मामलों में साक्ष्य की पुनः समीक्षा से रोका। कार्यस्थल सुरक्षा का यह महत्वपूर्ण फैसला है।"
+    "en": "A superior officer's conduct towards a female employee that is against moral sanctions and decency and offensive to her modesty amounts to sexual harassment even without physical contact — 'tried to molest' is enough. The Court restored the removal from service, holding departmental proceedings are not criminal trials, a credible victim must be believed with sensitivity, and the High Court in writ jurisdiction cannot reappreciate evidence or reduce a commensurate punishment out of sympathy. (Pre-POSH Act; the Vishaka definition applied.)",
+    "hi": "वरिष्ठ अधिकारी का महिला कर्मचारी के प्रति ऐसा आचरण जो नैतिक मर्यादा व शालीनता के विरुद्ध हो और उसकी लज्जा को ठेस पहुँचाए, शारीरिक संपर्क के बिना भी यौन उत्पीड़न है — 'छेड़छाड़ का प्रयास' ही पर्याप्त है। न्यायालय ने सेवा से हटाने का आदेश बहाल किया: विभागीय कार्यवाही आपराधिक विचारण नहीं होती, विश्वसनीय पीड़िता पर संवेदनशीलता से विश्वास करना चाहिए, और उच्च न्यायालय रिट क्षेत्राधिकार में साक्ष्य की पुनः समीक्षा या सहानुभूति से उचित दंड कम नहीं कर सकता। (POSH अधिनियम से पहले का फैसला; विशाखा की परिभाषा लागू की गई।)"
    },
    "pdfUrl": "https://indiankanoon.org/doc/856194/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "अपैरल एक्सपोर्ट प्रमोशन काउंसिल बनाम ए.के. चोपड़ा",
    "sections": [
-    "BNS 75"
+    "ART 14",
+    "ART 21",
+    "ART 226"
    ]
   },
   {
