@@ -6076,15 +6076,15 @@
      "hi": "पर वही मामला सीमा भी बताता है, और सीमा ही वह है जो परीक्षक परखते हैं: अंतर्निहित शक्ति का प्रयोग संहिता के किसी स्पष्ट और विशिष्ट प्रावधान के विरुद्ध, या उसकी अनदेखी करके, या विधायिका के स्पष्ट इरादे के विरुद्ध नहीं किया जा सकता। जहाँ संहिता पूरी योजना देती है — जैसे वादों के हस्तांतरण के लिए धारा 22 से 25 में — वहाँ धारा 151 को उसके आसपास का शॉर्टकट नहीं बनाया जा सकता।"
     },
     {
-     "en": "Common genuine uses show the power at its proper size: recalling an order passed by mistake, correcting a clerical slip that changes the sense of an order, restoring a case dismissed for a bona fide reason, or passing an order needed to make an existing decree workable. Each of these fills a gap; none of them rewrites a provision.",
-     "hi": "सामान्य वास्तविक प्रयोग इस शक्ति को उसके सही आकार में दिखाते हैं: गलती से पारित आदेश को वापस लेना, आदेश का अर्थ बदल देने वाली लिपिकीय भूल सुधारना, सद्भावपूर्ण कारण से खारिज हुआ मामला बहाल करना, या किसी मौजूदा डिक्री को काम करने लायक बनाने के लिए ज़रूरी आदेश देना। इनमें से हर एक किसी कमी को भरता है; कोई भी किसी प्रावधान को फिर से नहीं लिखता।"
+     "en": "Common genuine uses show the power at its proper size: recalling an order passed by mistake, restoring a case dismissed for a bona fide reason, or passing an order needed to make an existing decree workable (a clerical or arithmetical slip is corrected under section 152, not section 151, because an express provision exists for it). Each of these fills a gap; none of them rewrites a provision.",
+     "hi": "सामान्य वास्तविक प्रयोग इस शक्ति को उसके सही आकार में दिखाते हैं: गलती से पारित आदेश को वापस लेना, सद्भावपूर्ण कारण से खारिज हुआ मामला बहाल करना, या किसी मौजूदा डिक्री को काम करने लायक बनाने के लिए ज़रूरी आदेश देना (लिपिकीय या गणितीय भूल धारा 152 से सुधरती है, धारा 151 से नहीं, क्योंकि उसके लिए स्पष्ट प्रावधान मौजूद है)। इनमें से हर एक किसी कमी को भरता है; कोई भी किसी प्रावधान को फिर से नहीं लिखता।"
     },
     {
      "en": "For exams, state the section as a pair: a saving clause, not a source of unlimited power. The formula to write is short — inherent power to secure the ends of justice and prevent abuse of process, but never against an express provision. A student who writes only the first half invites the follow-up question; a student who writes both halves has answered it.",
      "hi": "परीक्षा के लिए इस धारा को एक जोड़ी की तरह लिखें: बचाव खंड, असीमित शक्ति का स्रोत नहीं। लिखने का सूत्र छोटा है — न्याय के हित सुरक्षित करने और प्रक्रिया के दुरुपयोग को रोकने की अंतर्निहित शक्ति, पर कभी किसी स्पष्ट प्रावधान के विरुद्ध नहीं। जो छात्र सिर्फ़ पहला आधा लिखता है, वह अगले सवाल को न्योता देता है; जो छात्र दोनों आधे लिखता है, उसने उसका जवाब दे दिया है।"
     }
    ],
-   "sections": "Sec 151 CPC (saving of inherent powers of court)",
+   "sections": "Sec 151, 152 CPC (saving of inherent powers of court; clerical slips under Sec 152)",
    "title": {
     "en": "Inherent Powers of Civil Courts (Sec 151 CPC)",
     "hi": "सिविल न्यायालयों की अंतर्निहित शक्तियाँ (धारा 151 CPC)"
@@ -6098,16 +6098,16 @@
      "hi": "समन सीधे शब्दों में न्यायालय का प्रतिवादी को यह बताने का तरीका है कि वाद दाखिल हुआ है और उसे उपस्थित होना है। उचित तामील के बिना न्यायालय उसके विरुद्ध निष्पक्ष रूप से आगे नहीं बढ़ सकता, इसीलिए आदेश V तामील को काग़ज़ी कार्रवाई नहीं, बल्कि निष्पक्ष सुनवाई की नींव मानता है।"
     },
     {
-     "en": "The normal method is personal service: the summons is delivered to the defendant personally, or to an adult member of the family at the defendant's residence, and the person who receives it signs an acknowledgement. That signature is the court's proof that notice actually reached the right household.",
-     "hi": "सामान्य तरीका व्यक्तिगत तामील है: समन प्रतिवादी को व्यक्तिगत रूप से, या प्रतिवादी के निवास पर परिवार के किसी वयस्क सदस्य को दिया जाता है, और प्राप्त करने वाला व्यक्ति पावती पर हस्ताक्षर करता है। वही हस्ताक्षर न्यायालय का प्रमाण है कि सूचना वास्तव में सही घर तक पहुँची।"
+     "en": "The normal method is personal service: the summons is delivered to the defendant personally (Rule 15: an adult member of the family residing with him may receive it only if the defendant is absent from his residence, is unlikely to be found there within a reasonable time, and has no agent empowered to accept service; a servant does not count), and the person who receives it signs an acknowledgement. That signature is the court's proof that notice actually reached the right household.",
+     "hi": "सामान्य तरीका व्यक्तिगत तामील है: समन प्रतिवादी को व्यक्तिगत रूप से दिया जाता है (नियम 15: उसके साथ रहने वाला परिवार का वयस्क सदस्य तभी ले सकता है जब प्रतिवादी अपने निवास से अनुपस्थित हो, उचित समय में वहाँ मिलने की संभावना न हो, और तामील स्वीकार करने का अधिकृत एजेंट न हो; नौकर नहीं चलेगा), और प्राप्त करने वाला व्यक्ति पावती पर हस्ताक्षर करता है। वही हस्ताक्षर न्यायालय का प्रमाण है कि सूचना वास्तव में सही घर तक पहुँची।"
     },
     {
      "en": "If the defendant cannot be found, or refuses to accept the summons, the process server does not simply return it and stop. The summons can be affixed to a conspicuous part of the house, and the server records the steps taken, because the court wants to see effort, not just a report of failure.",
      "hi": "अगर प्रतिवादी मिले नहीं, या समन लेने से इनकार करे, तो प्रक्रिया-सेवक उसे सिर्फ़ वापस करके नहीं रुकता। समन घर के किसी साफ़ दिखने वाले हिस्से पर चिपकाया जा सकता है, और सेवक उठाए गए कदम दर्ज करता है, क्योंकि न्यायालय सिर्फ़ असफलता की रिपोर्ट नहीं, प्रयास देखना चाहता है।"
     },
     {
-     "en": "Substituted service is the court's next step, and students should treat it as exceptional. When the court is satisfied that the defendant is deliberately avoiding service, it may order service by publication in a newspaper or by affixing the summons at the court-house, and that service then counts as proper service.",
-     "hi": "स्थानापन्न तामील न्यायालय का अगला कदम है, और छात्रों को इसे अपवाद समझना चाहिए। जब न्यायालय संतुष्ट हो कि प्रतिवादी जानबूझकर तामील से बच रहा है, तो वह समाचार पत्र में प्रकाशन द्वारा या न्यायालय-भवन पर समन चिपकाकर तामील का आदेश दे सकता है, और वह तामील फिर उचित तामील मानी जाती है।"
+     "en": "Substituted service is the court's next step, and students should treat it as exceptional. Under Rule 20, only when the court is satisfied that the defendant is keeping out of the way to avoid service, or that the summons cannot be served in the ordinary way for any other reason, may it order substituted service: affixation at the court-house and at the house where the defendant last resided or carried on business, publication in a daily newspaper circulating in that locality (Rule 20(1A)), or such other manner as the court thinks fit — and that service then counts as personal service.",
+     "hi": "स्थानापन्न तामील न्यायालय का अगला कदम है, और छात्रों को इसे अपवाद समझना चाहिए। नियम 20 के अंतर्गत, केवल जब न्यायालय संतुष्ट हो कि प्रतिवादी तामील से बचने के लिए छिप रहा है, या समन किसी अन्य कारण से सामान्य तरीके से तामील नहीं हो सकता, तभी वह स्थानापन्न तामील का आदेश दे सकता है: न्यायालय-भवन पर और प्रतिवादी के अंतिम निवास या कारोबार वाले घर पर चिपकाना, उस इलाके में चलने वाले दैनिक समाचार पत्र में प्रकाशन (नियम 20(1A)), या अन्य उचित तरीका — और वह तामील फिर व्यक्तिगत तामील जैसी मानी जाती है।"
     },
     {
      "en": "Service by post, courier and electronic means now sits alongside these older methods, but the principle has not changed: the method must be one that is reasonably likely to bring the summons to the defendant's notice. A method chosen only because it is cheap, when the defendant's real address is known, will not satisfy the court.",
@@ -6118,7 +6118,7 @@
      "hi": "वादी के लिए व्यावहारिक सबक यह है कि शुरू से ही प्रतिवादी का सही, पूरा पता दें और बदलने पर उसे अपडेट करें। दीवानी वादों में तामील की ज़्यादातर देर न्यायालय की वजह से नहीं होती; वह गलत पते, पुराने पते, या ऐसे प्रतिवादी की वजह से होती है जिसका वर्णन ही पहले ठीक से नहीं किया गया था।"
     }
    ],
-   "sections": "Order V CPC",
+   "sections": "Order V CPC (Rules 15, 17, 20)",
    "title": {
     "en": "Service of Summons (Order V CPC)",
     "hi": "समन की तामील (आदेश V CPC)"
@@ -6132,27 +6132,27 @@
      "hi": "विवाद्यक वे प्रश्न हैं जिनका जवाब मुकदमे को देना है, और इनकी रचना वह क्षण है जब दीवानी वाद काग़ज़ों का पुलिंदा न रहकर मामला बन जाता है। न्यायालय वादपत्र, लिखित कथन और दस्तावेज़ पढ़ता है, और पक्षकारों के बीच के विवादों को स्पष्ट, क्रमांकित प्रश्नों में बदल देता है।"
     },
     {
-     "en": "An issue arises only where a material fact is affirmed by one party and denied by the other. If both sides agree on a fact, there is nothing to prove and no issue is framed on it. That simple rule is why good pleadings matter: vague pleadings produce vague issues, and vague issues produce confused trials.",
-     "hi": "विवाद्यक तभी बनता है जब कोई सारवान तथ्य एक पक्ष द्वारा कहा जाए और दूसरे द्वारा इनकार किया जाए। अगर दोनों पक्ष किसी तथ्य पर सहमत हों तो साबित करने को कुछ नहीं है और उस पर कोई विवाद्यक नहीं बनता। यही सरल नियम बताता है कि अच्छे अभिवचन क्यों मायने रखते हैं: अस्पष्ट अभिवचन अस्पष्ट विवाद्यक पैदा करते हैं, और अस्पष्ट विवाद्यक उलझे हुए मुकदमे पैदा करते हैं।"
+     "en": "An issue arises only where a material proposition of fact or law is affirmed by one party and denied by the other (Rule 1(1)). If both sides agree on a fact, there is nothing to prove and no issue is framed on it. That simple rule is why good pleadings matter: vague pleadings produce vague issues, and vague issues produce confused trials.",
+     "hi": "विवाद्यक तभी बनता है जब तथ्य या विधि का कोई सारवान प्रस्ताव एक पक्ष द्वारा कहा जाए और दूसरे द्वारा इनकार किया जाए (नियम 1(1))। अगर दोनों पक्ष किसी तथ्य पर सहमत हों तो साबित करने को कुछ नहीं है और उस पर कोई विवाद्यक नहीं बनता। यही सरल नियम बताता है कि अच्छे अभिवचन क्यों मायने रखते हैं: अस्पष्ट अभिवचन अस्पष्ट विवाद्यक पैदा करते हैं, और अस्पष्ट विवाद्यक उलझे हुए मुकदमे पैदा करते हैं।"
     },
     {
-     "en": "Issues are of two kinds, and students should name them correctly: issues of fact, such as whether a sale deed was executed, and issues of law, such as whether the suit is barred by limitation. Some issues mix both, and the court usually decides issues of law first when they can end the suit.",
-     "hi": "विवाद्यक दो तरह के होते हैं, और छात्रों को इन्हें सही नाम देना चाहिए: तथ्य के विवाद्यक, जैसे क्या बिक्री पत्र निष्पादित हुआ था, और विधि के विवाद्यक, जैसे क्या वाद परिसीमा से बाधित है। कुछ विवाद्यक दोनों का मिश्रण होते हैं, और न्यायालय आमतौर पर विधि के विवाद्यक पहले तय करता है जब वे वाद समाप्त कर सकते हों।"
+     "en": "Issues are of two kinds, and students should name them correctly: issues of fact, such as whether a sale deed was executed, and issues of law, such as whether the suit is barred by limitation. Some issues mix both. As a rule the court pronounces judgment on all issues together (Rule 2(1)); an issue of law only may be tried first only where it relates to the jurisdiction of the court or to a bar to the suit created by any law, such as limitation (Rule 2(2)).",
+     "hi": "विवाद्यक दो तरह के होते हैं, और छात्रों को इन्हें सही नाम देना चाहिए: तथ्य के विवाद्यक, जैसे क्या बिक्री पत्र निष्पादित हुआ था, और विधि के विवाद्यक, जैसे क्या वाद परिसीमा से बाधित है। कुछ विवाद्यक दोनों का मिश्रण होते हैं। नियम के तौर पर न्यायालय सभी विवाद्यकों पर एक साथ निर्णय देता है (नियम 2(1)); केवल विधि का विवाद्यक पहले तभी लिया जा सकता है जब वह न्यायालय के क्षेत्राधिकार या किसी विधि द्वारा बनाए गए वाद-प्रतिबंध, जैसे परिसीमा, से जुड़ा हो (नियम 2(2))।"
     },
     {
      "en": "The burden of proof follows the issue. The party who asserts a fact must prove it, so the plaintiff generally proves the issues arising from the plaint, and the defendant proves the issues arising from a defence such as payment, fraud or limitation. Knowing who must prove what tells you who must lead evidence first.",
      "hi": "सबूत का भार विवाद्यक के साथ चलता है। जो पक्ष किसी तथ्य का दावा करता है उसे उसे साबित करना होगा, इसलिए वादी आमतौर पर वादपत्र से उठने वाले विवाद्यक साबित करता है, और प्रतिवादी भुगतान, कपट या परिसीमा जैसे बचाव से उठने वाले विवाद्यक साबित करता है। यह जानना कि किसे क्या साबित करना है, यह बताता है कि साक्ष्य पहले कौन देगा।"
     },
     {
-     "en": "Issues are not frozen forever. If the trial shows that an issue was missed, or that an issue as framed does not cover the real dispute, the court may amend the issues or frame additional issues before judgment. But a party cannot spring a wholly new case on the other side at the argument stage and call it an issue.",
-     "hi": "विवाद्यक हमेशा के लिए जमे हुए नहीं होते। अगर मुकदमे में दिखे कि कोई विवाद्यक छूट गया है, या बना हुआ विवाद्यक असली विवाद को नहीं छूता, तो न्यायालय निर्णय से पहले विवाद्यक संशोधित कर सकता है या अतिरिक्त विवाद्यक बना सकता है। लेकिन कोई पक्ष बहस के चरण में दूसरे पक्ष पर बिल्कुल नया मामला थोपकर उसे विवाद्यक नहीं कह सकता।"
+     "en": "Issues are not frozen forever. If the trial shows that an issue was missed, or that an issue as framed does not cover the real dispute, the court may, at any time before passing a decree, amend the issues, frame additional issues, or strike out issues wrongly framed (Rule 5). But a party cannot spring a wholly new case on the other side at the argument stage and call it an issue.",
+     "hi": "विवाद्यक हमेशा के लिए जमे हुए नहीं होते। अगर मुकदमे में दिखे कि कोई विवाद्यक छूट गया है, या बना हुआ विवाद्यक असली विवाद को नहीं छूता, तो न्यायालय डिक्री पारित करने से पहले किसी भी समय विवाद्यक संशोधित कर सकता है, अतिरिक्त विवाद्यक बना सकता है, या गलत बने विवाद्यक हटा सकता है (नियम 5)। लेकिन कोई पक्ष बहस के चरण में दूसरे पक्ष पर बिल्कुल नया मामला थोपकर उसे विवाद्यक नहीं कह सकता।"
     },
     {
      "en": "For a litigant, the lesson is practical: read the issues in your case and check whether they capture your real dispute. If an important point you raised is missing from the issues, raise it at once, because evidence is led issue by issue, and a point with no issue behind it has no place in the trial.",
      "hi": "मुकदमा लड़ने वाले के लिए सबक व्यावहारिक है: अपने मामले के विवाद्यक पढ़ें और देखें कि क्या वे आपके असली विवाद को पकड़ते हैं। अगर आपके उठाए गए किसी ज़रूरी बिंदु का विवाद्यकों में ज़िक्र नहीं है तो उसे तुरंत उठाएँ, क्योंकि साक्ष्य विवाद्यक दर विवाद्यक दिया जाता है, और जिस बिंदु के पीछे कोई विवाद्यक नहीं है उसका मुकदमे में कोई स्थान नहीं है।"
     }
    ],
-   "sections": "Order XIV CPC",
+   "sections": "Order XIV CPC (Rules 1, 2, 5)",
    "title": {
     "en": "Framing of Issues (Order XIV CPC)",
     "hi": "विवाद्यकों की रचना (आदेश XIV CPC)"

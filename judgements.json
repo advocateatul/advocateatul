@@ -2283,14 +2283,15 @@
    },
    "year": 1999,
    "summary": {
-    "en": "Strict proof of marriage is not required in summary Section 125 proceedings — living together as husband and wife raises a presumption of marriage.",
-    "hi": "न्यायालय ने कहा कि धारा 125 की संक्षिप्त कार्यवाही में विवाह का कठोर प्रमाण जरूरी नहीं है। पति-पत्नी के रूप में साथ रहने से ही विवाह की उपधारणा बन जाती है। यह फैसला भरण-पोषण मांगने वाली महिलाओं के लिए बड़ी राहत है।"
+    "en": "Strict proof of marriage is not required in summary maintenance proceedings under Section 125 CrPC (now Section 144 BNSS) — where the parties have lived together as husband and wife, the court can presume a valid marriage, and the party denying it must rebut the presumption; the finding is tentative and subject to a civil court's declaration.",
+    "hi": "धारा 125 CrPC (अब धारा 144 BNSS) की संक्षिप्त भरण-पोषण कार्यवाही में विवाह का कठोर प्रमाण जरूरी नहीं है — जहाँ पक्षकार पति-पत्नी के रूप में साथ रहे हों, न्यायालय वैध विवाह की उपधारणा कर सकता है, और इनकार करने वाले पक्ष को उसे खंडित करना होगा; यह निष्कर्ष अस्थायी है और दीवानी न्यायालय की घोषणा के अधीन है।"
    },
-   "pdfUrl": "https://indiankanoon.org/search/?formInput=Dwarika%20Prasad%20Satpathy%20vs%20Bidyut%20Prava%20Dixit",
+   "pdfUrl": "https://indiankanoon.org/doc/305700/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "द्वारिका प्रसाद सत्पथी बनाम बिद्युत प्रवा दीक्षित",
    "sections": [
-    "SEC 125"
+    "CRPC 125",
+    "BNSS 144"
    ]
   },
   {
@@ -2302,8 +2303,8 @@
    },
    "year": 1999,
    "summary": {
-    "en": "Laid down the five components completing the Section 138 offence and held that under Section 178 CrPC the complaint may be tried in any local area where one of those acts occurred.",
-    "hi": "धारा 138 के अपराध को पूर्ण करने वाले पाँच घटक तय किए गए और कहा गया कि धारा 178 सीआरपीसी के तहत शिकायत उस किसी भी स्थानीय क्षेत्र में चल सकती है जहां इनमें से कोई कार्य हुआ हो। चेक-बाउंस मामलों में अधिकार-क्षेत्र का यह आधारभूत फैसला है।"
+    "en": "Laid down the five components completing the Section 138 NI Act offence. Its territorial-jurisdiction rule — trial in any local area where any of the five acts occurred, under Section 178 CrPC — was overruled in Dashrath Rupsingh Rathod v. State of Maharashtra (2014) 9 SCC 129; jurisdiction is now governed by Section 142(2) NI Act (inserted in 2015): the branch where the payee maintains the account if the cheque was delivered for collection through an account, otherwise the drawee branch where the drawer maintains the account.",
+    "hi": "धारा 138 NI Act के अपराध को पूर्ण करने वाले पाँच घटक तय किए गए। इसका अधिकार-क्षेत्र वाला नियम — धारा 178 CrPC के तहत पाँचों में से किसी कार्य के स्थान पर मुकदमा — Dashrath Rupsingh Rathod v. State of Maharashtra (2014) 9 SCC 129 में रद्द हो गया; अब अधिकार-क्षेत्र धारा 142(2) NI Act (2015 में जोड़ी गई) से तय होता है: खाते के माध्यम से वसूली हेतु दिया गया हो तो आदाता की खाता-शाखा, अन्यथा आहर्ता की खाता वाली आहर्ती शाखा।"
    },
    "pdfUrl": "https://indiankanoon.org/doc/529907/",
    "sourceName": "Indian Kanoon",
@@ -2311,7 +2312,7 @@
    "sections": [
     "CRPC 178",
     "NI 138",
-    "NI 141"
+    "NI 142"
    ]
   },
   {
