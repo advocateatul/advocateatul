@@ -2324,14 +2324,17 @@
    },
    "year": 1999,
    "summary": {
-    "en": "Read \"after\" in Section 6(a) of the Hindu Minority and Guardianship Act as \"in the absence of\" — a mother can act as natural guardian even when the father is alive.",
-    "hi": "न्यायालय ने हिंदू अवयस्कता और संरक्षकता अधिनियम की धारा 6(क) में आए शब्द 'के बाद' (after) का अर्थ 'की अनुपस्थिति में' (in the absence of) पढ़ा। इस व्याख्या से माँ भी बच्चे की प्राकृतिक संरक्षक के रूप में कार्य कर सकती है, भले ही पिता जीवित हो। इस फैसले ने महिलाओं के संरक्षकता अधिकारों को महत्वपूर्ण मान्यता दी।"
+    "en": "Section 6(a), Hindu Minority and Guardianship Act, 1956 ('the father, and after him, the mother') read down to save it under Articles 14-15: 'after' means 'in the absence of' the father — where the father is not in actual charge of the minor (indifference, agreement leaving the minor in the mother's exclusive care, or physical/mental incapacity), the mother can act as natural guardian during the father's lifetime, and her acts are valid. The RBI was wrong to insist on the father's signature or a guardianship certificate where the parents had agreed the mother would act (relief bonds for the minor son). Same meaning for Sec 19(b), Guardians and Wards Act, 1890; judgment prospective, past transactions not reopened. (1999) 2 SCC 228.",
+    "hi": "हिंदू अवयस्कता और संरक्षकता अधिनियम, 1956 की धारा 6(क) ('पिता, और उसके बाद माता') को अनुच्छेद 14-15 के तहत बचाने हेतु संकुचित पढ़ा गया: 'बाद' का अर्थ पिता 'की अनुपस्थिति में' है — जहाँ पिता अवयस्क के वास्तविक प्रभार में न हो (उदासीनता, माता के एकमात्र संरक्षण में छोड़ने का करार, या शारीरिक/मानसिक अक्षमता), वहाँ माता पिता के जीवनकाल में भी प्राकृतिक संरक्षक के रूप में कार्य कर सकती है और उसके कार्य वैध हैं। जहाँ माता-पिता सहमत थे कि माता कार्य करेगी (अवयस्क पुत्र हेतु राहत बांड), RBI का पिता के हस्ताक्षर या संरक्षकता प्रमाणपत्र पर अड़ना गलत था। संरक्षक और प्रतिपाल्य अधिनियम, 1890 की धारा 19(ख) का भी यही अर्थ; निर्णय भविष्यलक्षी, पिछले लेनदेन पुनः नहीं खुलेंगे। (1999) 2 SCC 228।"
    },
    "pdfUrl": "https://indiankanoon.org/doc/1241462/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "सुश्री गीता हरिहरन बनाम भारतीय रिज़र्व बैंक",
    "sections": [
-    "SEC 6"
+    "HMGA 6",
+    "Guardians and Wards Act 19",
+    "ART 14",
+    "ART 15"
    ]
   },
   {
@@ -2343,16 +2346,19 @@
    },
    "year": 2000,
    "summary": {
-    "en": "A landlord cannot evict an occupant without recourse to rent-control eviction procedure — an unlawful lockout is not a lawful eviction.",
-    "hi": "न्यायालय ने कहा कि मकान मालिक किराया नियंत्रण विधि के अंतर्गत निष्कासन की प्रक्रिया अपनाए बिना किसी अधिकर्ता को बेदखल नहीं कर सकता। अवैध रूप से ताला लगाकर कब्ज़ा लेना विधिपूर्ण बेदखली नहीं है।"
+    "en": "An unregistered lease deed for five years cannot itself create a lease exceeding one year (TPA Sec 107; Registration Act Sec 17(1)(d) and 49) — but that does not end the inquiry. The occupant was inducted into possession by the owner and paid monthly rent (Rs 140, deed dated 4 January 1974), so a landlord-tenant relationship existed by conduct, independent of the void deed, as a lease not exceeding one year. He therefore became a statutory tenant under the Kerala Buildings (Lease and Rent Control) Act, 1965 and could be evicted only on an application before the Rent Control Court; the civil eviction suit was dismissed, without prejudice to proceedings under the Rent Act. No lockout was in issue — the point is tenancy by conduct despite the unregistered deed.",
+    "hi": "पाँच वर्ष का अपंजीकृत पट्टा-विलेख स्वयं एक वर्ष से अधिक का पट्टा नहीं बना सकता (TPA धारा 107; पंजीकरण अधिनियम धारा 17(1)(घ) व 49) — लेकिन जाँच यहीं खत्म नहीं होती। अधिभोगी को मालिक ने कब्ज़ा दिया था और वह मासिक किराया देता था (रु. 140, विलेख दिनांक 4 जनवरी 1974), इसलिए शून्य विलेख से स्वतंत्र, आचरण से मकान-मालिक–किरायेदार संबंध था, एक वर्ष से अधिक न होने वाले पट्टे के रूप में। अतः वह केरल भवन (पट्टा और किराया नियंत्रण) अधिनियम, 1965 के तहत वैधानिक किरायेदार बन गया और केवल किराया नियंत्रण न्यायालय के आवेदन पर बेदखल हो सकता था; दीवानी बेदखली वाद खारिज हुआ, किराया अधिनियम के तहत कार्यवाही के अधिकार बिना प्रभावित हुए। ताला लगाने का कोई प्रश्न नहीं था — बिंदु अपंजीकृत विलेख के बावजूद आचरण से किरायेदारी है।"
    },
-   "pdfUrl": "https://indiankanoon.org/search/?formInput=Anthony%20v.%20K.C.%20Ittoop%20%26%20Sons",
+   "pdfUrl": "https://indiankanoon.org/doc/830805/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "एंथनी बनाम के.सी. इट्टूप एंड संस",
    "sections": [
-    "Kerala Rent Control Act 2",
+    "Kerala Rent Control Act 2(6)",
+    "Kerala Rent Control Act 11",
     "TPA 105",
-    "TPA 107"
+    "TPA 107",
+    "Registration Act 17",
+    "Registration Act 49"
    ]
   },
   {
