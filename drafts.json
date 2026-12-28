@@ -5921,7 +5921,7 @@
     "en": "As the complainant in a Section 138 cheque-bounce trial, seek interim compensation up to 20% of the cheque amount while the trial is pending — after the drawer pleads not guilty in a summary trial/summons case, or on framing of charge in any other case. The power is discretionary, not automatic.",
     "hi": "धारा 138 चेक बाउंस विचारण में शिकायतकर्ता के रूप में, विचारण लंबित रहते चेक राशि के 20% तक अंतरिम मुआवजे की मांग करें — संक्षिप्त विचारण/समन मामले में आहर्ता के दोषी न होने का अभिवाक् करने के बाद, या अन्य मामले में आरोप विरचित होने पर। यह शक्ति विवेकाधीन है, स्वतः नहीं मिलती।"
    },
-   "template": "IN THE COURT OF [JUDICIAL MAGISTRATE FIRST CLASS / MM], [PLACE]\n\nComplaint Case No. [____] of [YEAR]\n[COMPLAINANT NAME]                                                    ... Complainant\n\nVERSUS\n\n[ACCUSED NAME]                                                         ... Accused\n\nAPPLICATION UNDER SECTION 143A OF THE NEGOTIABLE INSTRUMENTS ACT, 1881 FOR GRANT OF INTERIM COMPENSATION\n\nMay it please the Court:\n\n1. That the applicant/complainant has filed the present complaint under Section 138 of the NI Act against the accused in respect of cheque No. [____] dated [DATE] for Rs. [AMOUNT] drawn on [BANK].\n\n2. That the accused/drawer has pleaded not guilty to the accusation in this summary trial / summons case [OR: charge has been framed against the accused on [DATE]] and the trial is in progress; the next date fixed is [DATE]. The offence under Section 138 was committed after 1 September 2018, when Section 143A came into force.\n\n3. That Section 143A(1) of the NI Act empowers this Hon'ble Court, in its discretion, to direct the drawer of the cheque to pay interim compensation to the complainant, not exceeding 20% of the cheque amount (Sec 143A(2)), at the stage stated above. The complainant makes out a prima facie case and no prima facie plausible defence is disclosed, as required by Rakesh Ranjan Shrivastava v. State of Jharkhand (2024 INSC 205).\n\n4. That the applicant has a prima facie case: the cheque was issued towards a legally enforceable debt/liability of Rs. [AMOUNT], was dishonoured vide memo dated [DATE] for [REASON], and statutory notice dated [DATE] was duly served.\n\n5. That the applicant is suffering financial hardship as the substantial sum of Rs. [AMOUNT] remains blocked, and the trial is likely to take considerable time.\n\nPRAYER:\nIt is therefore prayed that this Hon'ble Court may be pleased to direct the accused to pay interim compensation of Rs. [AMOUNT — up to 20% of Rs. ____] to the applicant/complainant within 60 days from the date of the order, as provided under Section 143A(3) of the NI Act (any further period not exceeding 30 days only on sufficient cause shown by the drawer), along with any other just order.\n\n[PLACE]\n[DATE]\n\n                                                                   Applicant/Complainant\n                                                                   (Through Counsel)\n\nNote: Under Sec. 143A(4), if the drawer is acquitted, the Court shall direct the complainant to repay the interim compensation with interest at the bank rate as published by the Reserve Bank of India, prevalent at the beginning of the relevant financial year, within 60 days from the date of the order, or within a further period not exceeding 30 days on sufficient cause shown by the complainant. Under Sec. 143A(5) it is recoverable as if it were a fine under Sec. 421 CrPC, and under Sec. 143A(6) the amount paid or recovered is reduced from the fine under Sec. 138 or compensation under Sec. 357 CrPC on conviction.",
+   "template": "IN THE COURT OF [JUDICIAL MAGISTRATE FIRST CLASS / MM], [PLACE]\n\nComplaint Case No. [____] of [YEAR]\n[COMPLAINANT NAME]                                                    ... Complainant\n\nVERSUS\n\n[ACCUSED NAME]                                                         ... Accused\n\nAPPLICATION UNDER SECTION 143A OF THE NEGOTIABLE INSTRUMENTS ACT, 1881 FOR GRANT OF INTERIM COMPENSATION\n\nMay it please the Court:\n\n1. That the applicant/complainant has filed the present complaint under Section 138 of the NI Act against the accused in respect of cheque No. [____] dated [DATE] for Rs. [AMOUNT] drawn on [BANK].\n\n2. That the accused/drawer has pleaded not guilty to the accusation in this summary trial / summons case [OR: charge has been framed against the accused on [DATE]] and the trial is in progress; the next date fixed is [DATE]. The offence under Section 138 was committed after 1 September 2018, when Section 143A came into force.\n\n3. That Section 143A(1) of the NI Act empowers this Hon'ble Court, in its discretion, to direct the drawer of the cheque to pay interim compensation to the complainant, not exceeding 20% of the cheque amount (Sec 143A(2)), at the stage stated above. The complainant makes out a prima facie case and no prima facie plausible defence is disclosed, as required by Rakesh Ranjan Shrivastava v. State of Jharkhand (2024 INSC 205).\n\n4. That the applicant has a prima facie case: the cheque was issued towards a legally enforceable debt/liability of Rs. [AMOUNT], was dishonoured vide memo dated [DATE] for [REASON], and statutory notice dated [DATE] was duly served.\n\n5. That the applicant is suffering financial hardship as the substantial sum of Rs. [AMOUNT] remains blocked, and the trial is likely to take considerable time.\n\nPRAYER:\nIt is therefore prayed that this Hon'ble Court may be pleased to direct the accused to pay interim compensation of Rs. [AMOUNT — up to 20% of Rs. ____] to the applicant/complainant within 60 days from the date of the order, as provided under Section 143A(3) of the NI Act (any further period not exceeding 30 days only on sufficient cause shown by the drawer), along with any other just order.\n\n[PLACE]\n[DATE]\n\n                                                                   Applicant/Complainant\n                                                                   (Through Counsel)\n\nNote: Under Sec. 143A(4), if the drawer is acquitted, the Court shall direct the complainant to repay the interim compensation with interest at the bank rate as published by the Reserve Bank of India, prevalent at the beginning of the relevant financial year, within 60 days from the date of the order, or within a further period not exceeding 30 days on sufficient cause shown by the complainant. Under Sec. 143A(5) it is recoverable as if it were a fine under Sec. 461 BNSS, 2023 (old Sec. 421 CrPC), and under Sec. 143A(6) the amount paid or recovered is reduced from the fine under Sec. 138 or compensation under Sec. 395 BNSS, 2023 (old Sec. 357 CrPC) on conviction.",
    "filedIn": {
     "en": "The same Magistrate's court where the Section 138 complaint trial is pending",
     "hi": "उसी मजिस्ट्रेट न्यायालय में जहाँ धारा 138 की शिकायत का विचारण लंबित है"
@@ -5952,7 +5952,7 @@
      "धारा 138 अपराध की तिथि (1 सितंबर 2018 के बाद होनी चाहिए) और प्रथम दृष्टया मामला दर्शाने वाली सामग्री"
     ]
    },
-   "templateHi": "[न्यायिक मजिस्ट्रेट प्रथम श्रेणी / MM] के न्यायालय में, [स्थान]\n\nशिकायत वाद संख्या [____] सन् [वर्ष]\n[शिकायतकर्ता का नाम]                                                    ... शिकायतकर्ता\n\nबनाम\n\n[अभियुक्त का नाम]                                                         ... अभियुक्त\n\nपरक्राम्य लिखत अधिनियम, 1881 की धारा 143A के अंतर्गत अंतरिम प्रतिकर हेतु आवेदन\n\nमाननीय न्यायालय को निवेदन है:\n\n1. कि आवेदक/शिकायतकर्ता ने अभियुक्त के विरुद्ध चेक संख्या [____] दिनांक [तिथि] रु. [राशि] हेतु [बैंक] पर आहरित के संबंध में NI अधिनियम की धारा 138 के अंतर्गत वर्तमान शिकायत दाखिल की है।\n\n2. कि अभियुक्त/आहर्ता ने इस संक्षिप्त विचारण / समन मामले में दोषी न होने का अभिवाक् किया है [अथवा: अभियुक्त के विरुद्ध दिनांक [तिथि] को आरोप विरचित हुआ है] और विचारण चल रहा है; अगली नियत तिथि [तिथि] है। धारा 138 का अपराध 1 सितंबर 2018 के बाद हुआ, जब धारा 143A लागू हुई।\n\n3. कि NI अधिनियम की धारा 143A(1) इस माननीय न्यायालय को अपने विवेक से सशक्त करती है कि उपरोक्त चरण पर चेक के आहर्ता को शिकायतकर्ता को चेक राशि के 20% से अनधिक (धारा 143A(2)) अंतरिम प्रतिकर अदा करने का निर्देश दे। शिकायतकर्ता का प्रथम दृष्टया मामला बनता है और कोई प्रथम दृष्टया संभाव्य बचाव प्रकट नहीं होता, जैसा Rakesh Ranjan Shrivastava v. State of Jharkhand (2024 INSC 205) में आवश्यक है।\n\n4. कि आवेदक का प्रथम दृष्टया मामला है: चेक रु. [राशि] के विधिक रूप से प्रवर्तनीय ऋण/दायित्व हेतु जारी किया गया था, दिनांक [तिथि] के ज्ञापन द्वारा [कारण] हेतु अनादरित हुआ, और दिनांक [तिथि] की सांविधिक सूचना सम्यक रूप से तामील की गई।\n\n5. कि आवेदक आर्थिक कठिनाई झेल रहा है क्योंकि रु. [राशि] की पर्याप्त राशि अवरुद्ध है, और विचारण में पर्याप्त समय लगने की संभावना है।\n\nप्रार्थना:\nअतः प्रार्थना है कि यह माननीय न्यायालय अभियुक्त को NI अधिनियम की धारा 143A के अंतर्गत यथा उपबंधित आवेदक/शिकायतकर्ता को आदेश की तिथि से 60 दिनों के भीतर (धारा 143A(3); अधिकतम 30 दिन और केवल आहर्ता द्वारा पर्याप्त कारण दर्शाने पर) रु. [राशि — रु. ____ के 20% तक] का अंतरिम प्रतिकर अदा करने का निर्देश देने की कृपा करे, तथा कोई अन्य न्यायोचित आदेश पारित करे।\n\n[स्थान]\n[तिथि]\n\n                                                                   आवेदक/शिकायतकर्ता\n                                                                   (अधिवक्ता द्वारा)\n\nटिप्पणी: धारा 143A(4) के अंतर्गत, यदि आहर्ता दोषमुक्त होता है, तो न्यायालय शिकायतकर्ता को अंतरिम प्रतिकर, भारतीय रिज़र्व बैंक द्वारा प्रकाशित बैंक दर (संबंधित वित्तीय वर्ष के आरंभ में प्रचलित) पर ब्याज सहित, आदेश की तिथि से 60 दिनों के भीतर, या शिकायतकर्ता द्वारा पर्याप्त कारण दर्शाने पर अधिकतम 30 दिन और, वापस करने का निर्देश देगा। धारा 143A(5) से यह धारा 421 CrPC के जुर्माने की तरह वसूलीय है, और धारा 143A(6) से दोषसिद्धि पर अदा/वसूल राशि धारा 138 के जुर्माने या धारा 357 CrPC के मुआवजे से घटाई जाती है।",
+   "templateHi": "[न्यायिक मजिस्ट्रेट प्रथम श्रेणी / MM] के न्यायालय में, [स्थान]\n\nशिकायत वाद संख्या [____] सन् [वर्ष]\n[शिकायतकर्ता का नाम]                                                    ... शिकायतकर्ता\n\nबनाम\n\n[अभियुक्त का नाम]                                                         ... अभियुक्त\n\nपरक्राम्य लिखत अधिनियम, 1881 की धारा 143A के अंतर्गत अंतरिम प्रतिकर हेतु आवेदन\n\nमाननीय न्यायालय को निवेदन है:\n\n1. कि आवेदक/शिकायतकर्ता ने अभियुक्त के विरुद्ध चेक संख्या [____] दिनांक [तिथि] रु. [राशि] हेतु [बैंक] पर आहरित के संबंध में NI अधिनियम की धारा 138 के अंतर्गत वर्तमान शिकायत दाखिल की है।\n\n2. कि अभियुक्त/आहर्ता ने इस संक्षिप्त विचारण / समन मामले में दोषी न होने का अभिवाक् किया है [अथवा: अभियुक्त के विरुद्ध दिनांक [तिथि] को आरोप विरचित हुआ है] और विचारण चल रहा है; अगली नियत तिथि [तिथि] है। धारा 138 का अपराध 1 सितंबर 2018 के बाद हुआ, जब धारा 143A लागू हुई।\n\n3. कि NI अधिनियम की धारा 143A(1) इस माननीय न्यायालय को अपने विवेक से सशक्त करती है कि उपरोक्त चरण पर चेक के आहर्ता को शिकायतकर्ता को चेक राशि के 20% से अनधिक (धारा 143A(2)) अंतरिम प्रतिकर अदा करने का निर्देश दे। शिकायतकर्ता का प्रथम दृष्टया मामला बनता है और कोई प्रथम दृष्टया संभाव्य बचाव प्रकट नहीं होता, जैसा Rakesh Ranjan Shrivastava v. State of Jharkhand (2024 INSC 205) में आवश्यक है।\n\n4. कि आवेदक का प्रथम दृष्टया मामला है: चेक रु. [राशि] के विधिक रूप से प्रवर्तनीय ऋण/दायित्व हेतु जारी किया गया था, दिनांक [तिथि] के ज्ञापन द्वारा [कारण] हेतु अनादरित हुआ, और दिनांक [तिथि] की सांविधिक सूचना सम्यक रूप से तामील की गई।\n\n5. कि आवेदक आर्थिक कठिनाई झेल रहा है क्योंकि रु. [राशि] की पर्याप्त राशि अवरुद्ध है, और विचारण में पर्याप्त समय लगने की संभावना है।\n\nप्रार्थना:\nअतः प्रार्थना है कि यह माननीय न्यायालय अभियुक्त को NI अधिनियम की धारा 143A के अंतर्गत यथा उपबंधित आवेदक/शिकायतकर्ता को आदेश की तिथि से 60 दिनों के भीतर (धारा 143A(3); अधिकतम 30 दिन और केवल आहर्ता द्वारा पर्याप्त कारण दर्शाने पर) रु. [राशि — रु. ____ के 20% तक] का अंतरिम प्रतिकर अदा करने का निर्देश देने की कृपा करे, तथा कोई अन्य न्यायोचित आदेश पारित करे।\n\n[स्थान]\n[तिथि]\n\n                                                                   आवेदक/शिकायतकर्ता\n                                                                   (अधिवक्ता द्वारा)\n\nटिप्पणी: धारा 143A(4) के अंतर्गत, यदि आहर्ता दोषमुक्त होता है, तो न्यायालय शिकायतकर्ता को अंतरिम प्रतिकर, भारतीय रिज़र्व बैंक द्वारा प्रकाशित बैंक दर (संबंधित वित्तीय वर्ष के आरंभ में प्रचलित) पर ब्याज सहित, आदेश की तिथि से 60 दिनों के भीतर, या शिकायतकर्ता द्वारा पर्याप्त कारण दर्शाने पर अधिकतम 30 दिन और, वापस करने का निर्देश देगा। धारा 143A(5) से यह धारा 461 BNSS, 2023 (पुरानी धारा 421 CrPC) के जुर्माने की तरह वसूलीय है, और धारा 143A(6) से दोषसिद्धि पर अदा/वसूल राशि धारा 138 के जुर्माने या धारा 395 BNSS, 2023 (पुरानी धारा 357 CrPC) के मुआवजे से घटाई जाती है।",
    "when": {
     "en": "As the complainant in a Section 138 cheque-bounce trial, seek interim compensation up to 20% of the cheque amount while the trial is pending — after the drawer pleads not guilty in a summary trial/summons case, or on framing of charge in any other case. The power is discretionary, not automatic.",
     "hi": "धारा 138 चेक बाउंस विचारण में शिकायतकर्ता के रूप में, विचारण लंबित रहते चेक राशि के 20% तक अंतरिम मुआवजे की मांग करें — संक्षिप्त विचारण/समन मामले में आहर्ता के दोषी न होने का अभिवाक् करने के बाद, या अन्य मामले में आरोप विरचित होने पर। यह शक्ति विवेकाधीन है, स्वतः नहीं मिलती।"
@@ -23431,6 +23431,516 @@
    "where": {
     "en": "Electronically in Form GST APL-01 before the Appellate Authority, with final acknowledgement in Form GST APL-02.",
     "hi": "अपीलीय प्राधिकारी के समक्ष फॉर्म जीएसटी APL-01 में इलेक्ट्रॉनिक रूप से, फॉर्म जीएसटी APL-02 में अंतिम पावती सहित।"
+   }
+  },
+  {
+   "id": "complaint-robbery-309-bns",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Complaint for Robbery — Section 309 BNS, 2023 (Loot, Dakaiti se alag loot-paat, Snatching with hurt/threat, Highway robbery)",
+    "hi": "लूट की शिकायत — धारा 309 BNS, 2023 (लूट-पाट, मारपीट/धमकी के साथ छीनना, राजमार्ग पर लूट)"
+   },
+   "use": {
+    "en": "For the victim of robbery where property was taken by causing or threatening instant hurt, death or wrongful restraint; file before the Magistrate when the police do not register an FIR or for court cognizance. Also searched as loot complaint, snatching complaint, highway loot case.",
+    "hi": "जिसके साथ लूट हुई हो और तुरंत चोट, मौत या गलत रोक की धमकी देकर सामान छीना गया हो, उसके लिए; पुलिस FIR न लिखे तो मजिस्ट्रेट के सामने दाखिल करें। इसे लूट शिकायत, छीनने की शिकायत, राजमार्ग लूट केस भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE JUDICIAL MAGISTRATE FIRST CLASS / CHIEF JUDICIAL MAGISTRATE, [DISTRICT], [STATE]\n\nComplaint Case No. [____] of [YEAR]\nUnder Section 309 of the Bharatiya Nyaya Sanhita, 2023 and Section 223 of the Bharatiya Nagarik Suraksha Sanhita, 2023\n\n[COMPLAINANT NAME], S/o / D/o / W/o [NAME], Age [__], R/o [FULL ADDRESS], Mobile [__________] ... Complainant / Victim\n\nVERSUS\n\n1. [ACCUSED NAME / UNKNOWN PERSONS], S/o [NAME], R/o [ADDRESS IF KNOWN]\n2. [OTHER ACCUSED, IF ANY] ... Accused\n\nCOMPLAINT FOR THE OFFENCE OF ROBBERY\n\nMay it please the Court:\n\n1. That the complainant is a law-abiding citizen residing at the address given above and is the victim of the offence described below.\n2. That on [DATE] at about [TIME], the complainant was [travelling on the road from ____ to ____ / present at PLACE, LANDMARK] when the accused person(s), numbering [__], came on [motorcycle / car / on foot] and wrongfully restrained the complainant by [blocking the way / holding the complainant / showing a weapon, namely ____].\n3. That the accused voluntarily caused / attempted to cause hurt and fear of instant hurt and death to the complainant by [describe exactly: beating, pushing, showing knife/pistol, threatening words spoken], and in that very transaction forcibly took away the following property of the complainant: [cash Rs. ____, mobile phone make/model/IMEI ____, gold chain weight ____, bag, documents, vehicle No. ____ — list each item with value].\n4. That the total value of the looted property is about Rs. [__________]. The complainant raised an alarm and [persons named ____ gathered / the accused fled towards ____ on vehicle No. ____].\n5. That the complainant suffered [injuries described] and was medically examined at [HOSPITAL] on [DATE]; the medico-legal report is annexed. [Delete if no injury.]\n6. That the complainant immediately approached Police Station [NAME] on [DATE] and gave a written application, copy annexed, but no FIR has been registered so far / FIR No. [____] was registered only for a lesser offence and the robbery aspect was not taken. [Keep the correct alternative.]\n7. That the acts of the accused clearly make out robbery under Section 309 BNS, 2023, because the property was taken by causing fear of instant hurt/death and wrongful restraint in the same transaction. The offence is cognizable and non-bailable.\n8. That witnesses [NAMES AND ADDRESSES] saw the occurrence and will support the complainant. CCTV footage of [place/camera] may also show the incident and needs to be preserved urgently.\n9. That the cause of action arose on [DATE] at [PLACE], within the jurisdiction of this Hon'ble Court.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to:\n(a) take cognizance of the offence under Section 309 BNS, 2023 (and other sections found made out) and summon and try the accused according to law;\n(b) in the alternative, direct the SHO, P.S. [NAME], under Section 175(3) BNSS, 2023 to register an FIR and investigate, including preserving CCTV footage and recovering the looted property;\n(c) pass any other order deemed fit in the interest of justice.\n\nPlace: [__________] Date: [__________]\n\nComplainant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nVERIFICATION: I, [COMPLAINANT NAME], verify that the contents of paragraphs 1 to 9 are true to my personal knowledge and belief. Verified at [PLACE] on [DATE]. — Complainant\n\nList of witnesses: 1. [NAME, ADDRESS] 2. [NAME, ADDRESS]\nList of documents: written application to police, medico-legal report, bills/IMEI proof of looted articles, photographs.",
+   "filedIn": {
+    "en": "Before the Judicial Magistrate First Class / Chief Judicial Magistrate of the place of occurrence",
+    "hi": "घटना स्थान के न्यायिक मजिस्ट्रेट प्रथम श्रेणी / मुख्य न्यायिक मजिस्ट्रेट के समक्ष"
+   },
+   "sections": {
+    "en": "Section 309 BNS, 2023 — robbery: theft/extortion with instant hurt, death or wrongful restraint or fear of it; punishment up to 10 years rigorous imprisonment and fine under Section 309(4), up to 14 years if on highway between sunset and sunrise; Section 223 BNSS — complaint to Magistrate; Section 175(3) BNSS — direction for FIR/investigation.",
+    "hi": "धारा 309 BNS, 2023 — लूट: तुरंत चोट, मौत या गलत रोक या उसके डर के साथ चोरी/जबरन वसूली; धारा 309(4) में 10 वर्ष तक कठोर कारावास और जुर्माना, राजमार्ग पर सूर्यास्त से सूर्योदय के बीच हो तो 14 वर्ष तक; धारा 223 BNSS — मजिस्ट्रेट को शिकायत; धारा 175(3) BNSS — FIR/जाँच का निर्देश।"
+   },
+   "jurisdiction": {
+    "en": "Magistrate of the place where the robbery happened; cognizable and non-bailable offence.",
+    "hi": "जहाँ लूट हुई उस स्थान का मजिस्ट्रेट; संज्ञेय और गैर-जमानती अपराध।"
+   },
+   "requirements": {
+    "en": [
+     "Written application given to the police station with receipt/acknowledgement",
+     "Medico-legal report if injured",
+     "List of looted articles with bills, IMEI, vehicle papers",
+     "Names and addresses of eyewitnesses",
+     "CCTV location details for preservation"
+    ],
+    "hi": [
+     "थाने में दिया लिखित प्रार्थना पत्र रसीद सहित",
+     "चोट हो तो चिकित्सा रिपोर्ट",
+     "लूटे सामान की सूची बिल, IMEI, वाहन कागजात सहित",
+     "चश्मदीद गवाहों के नाम-पते",
+     "CCTV स्थान का विवरण सुरक्षित रखने हेतु"
+    ]
+   },
+   "templateHi": "न्यायिक मजिस्ट्रेट प्रथम श्रेणी / मुख्य न्यायिक मजिस्ट्रेट के न्यायालय में, [जिला], [राज्य]\n\nशिकायत केस संख्या [____] सन् [वर्ष]\nभारतीय न्याय संहिता, 2023 की धारा 309 तथा भारतीय नागरिक सुरक्षा संहिता, 2023 की धारा 223 के अंतर्गत\n\n[शिकायतकर्ता का नाम], पुत्र/पुत्री/पत्नी [नाम], आयु [__], निवासी [पूरा पता], मोबाइल [__________] ... शिकायतकर्ता / पीड़ित\n\nबनाम\n\n1. [आरोपी का नाम / अज्ञात व्यक्ति], पुत्र [नाम], निवासी [पता, यदि पता हो]\n2. [अन्य आरोपी, यदि कोई हो] ... आरोपी\n\nलूट के अपराध की शिकायत\n\nमाननीय न्यायालय से निवेदन है:\n\n1. शिकायतकर्ता ऊपर दिए पते पर रहने वाला कानून मानने वाला नागरिक है और नीचे बताए अपराध का पीड़ित है।\n2. दिनांक [तिथि] को लगभग [समय] बजे शिकायतकर्ता [____ से ____ जाने वाले रास्ते पर था / स्थान, पहचान चिह्न पर मौजूद था], तभी आरोपी, संख्या में [__], [मोटरसाइकिल / कार / पैदल] आए और [रास्ता रोककर / शिकायतकर्ता को पकड़कर / हथियार दिखाकर, अर्थात् ____] शिकायतकर्ता को गलत तरीके से रोक लिया।\n3. आरोपी ने [सटीक बताएं: मारपीट, धक्का, चाकू/पिस्तौल दिखाना, धमकी के शब्द] करके जानबूझकर चोट पहुँचाई / तुरंत चोट और मौत का डर पैदा किया और उसी घटना में शिकायतकर्ता का निम्न सामान जबरन छीन लिया: [नकद रु. ____, मोबाइल फोन कंपनी/मॉडल/IMEI ____, सोने की चेन वजन ____, बैग, कागजात, वाहन संख्या ____ — हर सामान कीमत सहित लिखें]।\n4. लूटे गए सामान की कुल कीमत लगभग रु. [__________] है। शिकायतकर्ता ने शोर मचाया और [____ नाम के लोग इकट्ठा हुए / आरोपी वाहन संख्या ____ से ____ की ओर भाग गए]।\n5. शिकायतकर्ता को [चोटों का विवरण] चोटें आईं और दिनांक [तिथि] को [अस्पताल] में चिकित्सा जाँच हुई; चिकित्सा रिपोर्ट साथ लगी है। [चोट न हो तो हटाएं।]\n6. शिकायतकर्ता दिनांक [तिथि] को तुरंत थाना [नाम] गया और लिखित प्रार्थना पत्र दिया, प्रति साथ लगी है, लेकिन अब तक FIR दर्ज नहीं हुई / केवल छोटे अपराध में FIR संख्या [____] दर्ज हुई और लूट वाला पहलू नहीं लिया गया। [सही विकल्प रखें।]\n7. आरोपी का काम धारा 309 BNS, 2023 के अंतर्गत साफ लूट बनता है, क्योंकि उसी घटना में तुरंत चोट/मौत का डर और गलत रोक करके सामान छीना गया। यह अपराध संज्ञेय और गैर-जमानती है।\n8. गवाह [नाम और पते] ने घटना देखी है और वे शिकायतकर्ता का समर्थन करेंगे। [स्थान/कैमरा] की CCTV फुटेज में भी घटना हो सकती है, उसे तुरंत सुरक्षित रखना जरूरी है।\n9. वाद कारण दिनांक [तिथि] को [स्थान] पर उत्पन्न हुआ, जो इस माननीय न्यायालय के क्षेत्राधिकार में है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके:\n(क) धारा 309 BNS, 2023 (और जो अन्य धाराएं बनती हों) के अपराध का संज्ञान लेकर आरोपी को तलब कर कानून के अनुसार मुकदमा चलाए;\n(ख) विकल्प में, धारा 175(3) BNSS, 2023 के अंतर्गत थाना प्रभारी, थाना [नाम] को FIR दर्ज कर जाँच करने का निर्देश दे, जिसमें CCTV फुटेज सुरक्षित रखना और लूटा सामान बरामद करना शामिल हो;\n(ग) न्याय के हित में उचित अन्य आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\n\nशिकायतकर्ता\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nसत्यापन: मैं, [शिकायतकर्ता का नाम], सत्यापित करता हूँ कि पैरा 1 से 9 की बातें मेरी निजी जानकारी और विश्वास के अनुसार सत्य हैं। [स्थान] पर दिनांक [तिथि] को सत्यापित। — शिकायतकर्ता\n\nगवाहों की सूची: 1. [नाम, पता] 2. [नाम, पता]\nकागजातों की सूची: पुलिस को दिया लिखित प्रार्थना पत्र, चिकित्सा रिपोर्ट, लूटे सामान के बिल/IMEI प्रमाण, फोटो।",
+   "when": {
+    "en": "Immediately after the incident; delay weakens recovery of property and CCTV footage.",
+    "hi": "घटना के तुरंत बाद; देरी से सामान बरामदगी और CCTV फुटेज कमजोर पड़ती है।"
+   },
+   "where": {
+    "en": "Police station first for FIR; Magistrate court if FIR is refused or a lesser offence is registered.",
+    "hi": "FIR के लिए पहले थाना; FIR से इनकार हो या छोटा अपराध दर्ज हो तो मजिस्ट्रेट न्यायालय।"
+   }
+  },
+  {
+   "id": "complaint-kidnapping-137-bns",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Complaint for Kidnapping — Section 137 BNS, 2023 (Apaharan, Bachcha uthana, Minor ko behla-phusla kar le jana, Kidnapping from lawful guardianship)",
+    "hi": "अपहरण की शिकायत — धारा 137 BNS, 2023 (बच्चा उठाना, नाबालिग को बहला-फुसलाकर ले जाना, वैध अभिभावक से अपहरण)"
+   },
+   "use": {
+    "en": "For a parent/guardian whose minor child has been taken or enticed away from lawful guardianship, or where a person is kidnapped from India; file before the Magistrate when police do not register an FIR. Also searched as apaharan complaint, child lifting case, minor missing kidnapping.",
+    "hi": "उस माता-पिता/अभिभावक के लिए जिसका नाबालिग बच्चा वैध अभिभावकता से ले जाया या बहलाकर ले जाया गया हो; पुलिस FIR न लिखे तो मजिस्ट्रेट के सामने दाखिल करें। इसे अपहरण शिकायत, बच्चा उठाने का केस, नाबालिग गुमशुदगी अपहरण भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE JUDICIAL MAGISTRATE FIRST CLASS / CHIEF JUDICIAL MAGISTRATE, [DISTRICT], [STATE]\n\nComplaint Case No. [____] of [YEAR]\nUnder Sections 137 and [138/140, if applicable] of the Bharatiya Nyaya Sanhita, 2023 and Section 223 of the Bharatiya Nagarik Suraksha Sanhita, 2023\n\n[COMPLAINANT NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS], Mobile [__________] ... Complainant\n\nVERSUS\n\n[ACCUSED NAME], S/o [NAME], R/o [ADDRESS] [and unknown persons] ... Accused\n\nCOMPLAINT FOR THE OFFENCE OF KIDNAPPING\n\nMay it please the Court:\n\n1. That the complainant is the [father / mother / lawful guardian] of [CHILD NAME], aged [__] years, date of birth [DATE], who was living with the complainant at [ADDRESS] and studying at [SCHOOL, CLASS].\n2. That on [DATE] at about [TIME], the child [went to school / was playing near ____ / was returning from ____] and did not return. On enquiry it came to notice that the accused, who is [relation/known person/unknown], had taken/enticed the child away by [describe: promising ____, giving eatables, taking on motorcycle No. ____, last seen at ____ by ____].\n3. That the child is a minor below 18 years of age and was taken out of the keeping of the lawful guardian without the consent of the complainant. The act is kidnapping from lawful guardianship under Section 137(1)(b) BNS, 2023, punishable under Section 137(2) with imprisonment up to seven years and fine. [If ransom/murder purpose is suspected, add: The circumstances also raise suspicion of Section 140 BNS and urgent recovery is necessary.]\n4. That the complainant immediately informed Police Station [NAME] on [DATE] vide written application, copy annexed, and also gave the child's photograph and description: height [__], complexion [__], wearing [clothes], identification mark [__]. Despite this, no FIR has been registered / no effective steps for recovery have been taken. [Keep the correct alternative.]\n5. That every hour's delay puts the child's life and safety in danger. The accused is likely to take the child to [suspected place] and may harm or hide the child.\n6. That witnesses [NAMES] last saw the child with the accused and CCTV cameras at [places] may show the movement; the footage must be preserved and checked at once.\n7. That the cause of action arose on [DATE] at [PLACE], within the jurisdiction of this Hon'ble Court.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to:\n(a) direct the SHO, P.S. [NAME], under Section 175(3) BNSS, 2023 to register an FIR under Section 137 BNS, 2023 (and other sections found made out) and immediately recover the child and produce the child before this Court;\n(b) take cognizance and summon and try the accused according to law;\n(c) pass any other urgent order for the safety and recovery of the child.\n\nPlace: [__________] Date: [__________]\nComplainant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nVERIFICATION: I, [COMPLAINANT NAME], verify that paragraphs 1 to 7 are true to my knowledge and belief. Verified at [PLACE] on [DATE]. — Complainant\n\nAnnexures: child's photograph, birth certificate/school record showing age, copy of application to police, identity proof of complainant.",
+   "filedIn": {
+    "en": "Before the Judicial Magistrate First Class / Chief Judicial Magistrate; FIR at the police station of the place from where the child was taken",
+    "hi": "न्यायिक मजिस्ट्रेट प्रथम श्रेणी / मुख्य न्यायिक मजिस्ट्रेट के समक्ष; FIR उस थाने में जहाँ से बच्चा ले जाया गया"
+   },
+   "sections": {
+    "en": "Section 137 BNS, 2023 — kidnapping from India and from lawful guardianship (minor below 18 years); punishment up to 7 years and fine under Section 137(2); Section 138 BNS — abduction; Section 140 BNS — kidnapping for murder/ransom etc.; Sections 223 and 175(3) BNSS — complaint and direction for investigation.",
+    "hi": "धारा 137 BNS, 2023 — भारत से और वैध अभिभावकता से अपहरण (18 वर्ष से कम नाबालिग); धारा 137(2) में 7 वर्ष तक कारावास और जुर्माना; धारा 138 BNS — व्यपहरण; धारा 140 BNS — हत्या/फिरौती आदि के लिए अपहरण; धारा 223 और 175(3) BNSS — शिकायत और जाँच का निर्देश।"
+   },
+   "jurisdiction": {
+    "en": "Magistrate/police station of the place from where the minor was taken; cognizable offence.",
+    "hi": "जहाँ से नाबालिग ले जाया गया उस स्थान का मजिस्ट्रेट/थाना; संज्ञेय अपराध।"
+   },
+   "requirements": {
+    "en": [
+     "Child's recent photograph and full description",
+     "Birth certificate or school record proving age below 18",
+     "Copy of written application to police",
+     "Names of persons who last saw the child",
+     "Suspected places and accused details, if known"
+    ],
+    "hi": [
+     "बच्चे की हाल की फोटो और पूरा हुलिया",
+     "18 वर्ष से कम आयु का जन्म प्रमाण पत्र या स्कूल रिकॉर्ड",
+     "पुलिस को दिए लिखित प्रार्थना पत्र की प्रति",
+     "बच्चे को अंतिम बार देखने वालों के नाम",
+     "शक वाले स्थान और आरोपी का विवरण, यदि पता हो"
+    ]
+   },
+   "templateHi": "न्यायिक मजिस्ट्रेट प्रथम श्रेणी / मुख्य न्यायिक मजिस्ट्रेट के न्यायालय में, [जिला], [राज्य]\n\nशिकायत केस संख्या [____] सन् [वर्ष]\nभारतीय न्याय संहिता, 2023 की धारा 137 और [138/140, यदि लागू हो] तथा भारतीय नागरिक सुरक्षा संहिता, 2023 की धारा 223 के अंतर्गत\n\n[शिकायतकर्ता का नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता], मोबाइल [__________] ... शिकायतकर्ता\n\nबनाम\n\n[आरोपी का नाम], पुत्र [नाम], निवासी [पता] [और अज्ञात व्यक्ति] ... आरोपी\n\nअपहरण के अपराध की शिकायत\n\nमाननीय न्यायालय से निवेदन है:\n\n1. शिकायतकर्ता [बच्चे का नाम], आयु [__] वर्ष, जन्म तिथि [तिथि] का [पिता / माता / वैध अभिभावक] है। बच्चा शिकायतकर्ता के साथ [पता] पर रहता था और [स्कूल, कक्षा] में पढ़ता था।\n2. दिनांक [तिथि] को लगभग [समय] बजे बच्चा [स्कूल गया / ____ के पास खेल रहा था / ____ से लौट रहा था] और वापस नहीं आया। पता करने पर मालूम हुआ कि आरोपी, जो [रिश्ता/जान-पहचान वाला/अज्ञात] है, बच्चे को [बताएं: ____ का लालच देकर, खाने की चीज देकर, मोटरसाइकिल संख्या ____ पर बिठाकर, अंतिम बार ____ पर ____ द्वारा देखा गया] ले गया है।\n3. बच्चा 18 वर्ष से कम आयु का नाबालिग है और उसे शिकायतकर्ता की सहमति के बिना वैध अभिभावक की देखरेख से बाहर ले जाया गया है। यह काम धारा 137(1)(b) BNS, 2023 के अंतर्गत वैध अभिभावकता से अपहरण है, जिसकी सजा धारा 137(2) में सात वर्ष तक कारावास और जुर्माना है। [फिरौती/हत्या का शक हो तो जोड़ें: हालात से धारा 140 BNS का भी शक होता है और तुरंत बरामदगी जरूरी है।]\n4. शिकायतकर्ता ने दिनांक [तिथि] को तुरंत थाना [नाम] को लिखित प्रार्थना पत्र देकर सूचना दी, प्रति साथ लगी है, और बच्चे की फोटो व हुलिया भी दिया: कद [__], रंग [__], पहने कपड़े [__], पहचान चिह्न [__]। फिर भी FIR दर्ज नहीं हुई / बरामदगी के असरदार कदम नहीं उठाए गए। [सही विकल्प रखें।]\n5. हर घंटे की देरी बच्चे की जान और सुरक्षा को खतरे में डालती है। आरोपी बच्चे को [शक वाला स्थान] ले जा सकता है और बच्चे को नुकसान पहुँचा या छिपा सकता है।\n6. गवाह [नाम] ने बच्चे को अंतिम बार आरोपी के साथ देखा था और [स्थानों] के CCTV कैमरों में आवाजाही दिख सकती है; फुटेज तुरंत सुरक्षित रखकर जाँचनी जरूरी है।\n7. वाद कारण दिनांक [तिथि] को [स्थान] पर उत्पन्न हुआ, जो इस माननीय न्यायालय के क्षेत्राधिकार में है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके:\n(क) धारा 175(3) BNSS, 2023 के अंतर्गत थाना प्रभारी, थाना [नाम] को धारा 137 BNS, 2023 (और जो अन्य धाराएं बनती हों) में FIR दर्ज कर बच्चे को तुरंत बरामद कर इस न्यायालय के सामने पेश करने का निर्देश दे;\n(ख) संज्ञान लेकर आरोपी को तलब कर कानून के अनुसार मुकदमा चलाए;\n(ग) बच्चे की सुरक्षा और बरामदगी के लिए अन्य जरूरी आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\nशिकायतकर्ता\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nसत्यापन: मैं, [शिकायतकर्ता का नाम], सत्यापित करता हूँ कि पैरा 1 से 7 मेरी जानकारी और विश्वास के अनुसार सत्य हैं। [स्थान] पर दिनांक [तिथि] को सत्यापित। — शिकायतकर्ता\n\nसंलग्नक: बच्चे की फोटो, आयु दिखाने वाला जन्म प्रमाण पत्र/स्कूल रिकॉर्ड, पुलिस को दिए प्रार्थना पत्र की प्रति, शिकायतकर्ता का पहचान प्रमाण।",
+   "when": {
+    "en": "Immediately — the same day the child goes missing; do not wait.",
+    "hi": "तुरंत — बच्चा गुम होते ही उसी दिन; इंतजार न करें।"
+   },
+   "where": {
+    "en": "Police station for FIR and recovery first; Magistrate court if FIR is refused or recovery is not being done.",
+    "hi": "FIR और बरामदगी के लिए पहले थाना; FIR से इनकार हो या बरामदगी न हो रही हो तो मजिस्ट्रेट न्यायालय।"
+   }
+  },
+  {
+   "id": "complaint-false-charge-248-bns",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Complaint for False Charge Made with Intent to Injure — Section 248 BNS, 2023 (Jhootha mukadma, Jhoothi FIR karwane par karwai, False case revenge)",
+    "hi": "नुकसान पहुँचाने के इरादे से झूठा आरोप लगाने की शिकायत — धारा 248 BNS, 2023 (झूठा मुकदमा, झूठी FIR करवाने पर कार्रवाई, झूठा केस बदला)"
+   },
+   "use": {
+    "en": "For a person against whom a false criminal charge/FIR was knowingly made to injure him, after the false case ends in discharge/acquittal/closure; also searched as jhootha mukadma complaint, false FIR action, malicious prosecution criminal complaint.",
+    "hi": "उस व्यक्ति के लिए जिसके खिलाफ जानबूझकर नुकसान पहुँचाने के लिए झूठा आपराधिक आरोप/FIR किया गया हो, झूठा केस डिस्चार्ज/बरी/बंद होने के बाद; इसे झूठा मुकदमा शिकायत, झूठी FIR कार्रवाई, द्वेषपूर्ण अभियोजन शिकायत भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE JUDICIAL MAGISTRATE FIRST CLASS / CHIEF JUDICIAL MAGISTRATE, [DISTRICT], [STATE]\n\nComplaint Case No. [____] of [YEAR]\nUnder Section 248 of the Bharatiya Nyaya Sanhita, 2023 and Section 223 of the Bharatiya Nagarik Suraksha Sanhita, 2023\n\n[COMPLAINANT NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS], Mobile [__________] ... Complainant\n\nVERSUS\n\n[ACCUSED NAME], S/o [NAME], R/o [ADDRESS] ... Accused\n\nCOMPLAINT FOR FALSE CHARGE MADE WITH INTENT TO INJURE\n\nMay it please the Court:\n\n1. That the complainant is a respectable citizen of [PLACE] and there is a background of [property dispute / family dispute / enmity] between the parties since [YEAR], because of which the accused wanted to injure and harass the complainant.\n2. That with that intention, the accused lodged FIR No. [____] dated [DATE] at P.S. [NAME] under Sections [____] BNS/IPC against the complainant, alleging that [brief false allegation]. The accused knew that there was no just or lawful ground for that charge.\n3. That the complainant had to obtain bail, attend the police station and court on many dates, spend about Rs. [__________] on legal defence and suffered loss of reputation in society and at [workplace].\n4. That after investigation/trial, the false case ended by [closure report accepted on DATE / discharge order dated ____ by ____ Court / acquittal judgment dated ____ in Case No. ____], copy annexed. The Court/police found that [no evidence was found / witnesses turned hostile because the story was false / the alleged incident never happened].\n5. That the facts show the accused instituted the criminal proceeding and falsely charged the complainant knowing there was no just or lawful ground, with intent to injure the complainant. This is an offence under Section 248 BNS, 2023 — imprisonment up to five years, or fine up to Rs. 2,00,000, or both; and if the false charge was of an offence punishable with death, life imprisonment or imprisonment of ten years or more, imprisonment up to ten years and fine.\n6. That witnesses [NAMES] know about the enmity and the falseness of the earlier case and will support this complaint.\n7. That the cause of action arose on [DATE OF FALSE FIR] and again on [DATE OF DISCHARGE/ACQUITTAL/CLOSURE], within the jurisdiction of this Hon'ble Court.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to take cognizance under Section 248 BNS, 2023, summon the accused and try and punish him according to law, and pass any other order deemed fit.\n\nPlace: [__________] Date: [__________]\nComplainant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nVERIFICATION: I, [COMPLAINANT NAME], verify that paragraphs 1 to 7 are true to my knowledge and belief. Verified at [PLACE] on [DATE]. — Complainant\n\nAnnexures: copy of false FIR, bail order, closure/discharge/acquittal order, proof of expenses.",
+   "filedIn": {
+    "en": "Before the Judicial Magistrate First Class / Chief Judicial Magistrate where the false case was filed",
+    "hi": "जहाँ झूठा केस दाखिल हुआ था वहाँ के न्यायिक मजिस्ट्रेट प्रथम श्रेणी / मुख्य न्यायिक मजिस्ट्रेट के समक्ष"
+   },
+   "sections": {
+    "en": "Section 248 BNS, 2023 — false charge with intent to injure (old Section 211 IPC); up to 5 years or fine up to Rs. 2 lakh or both, up to 10 years and fine if false charge was of a grave offence; Section 223 BNSS — complaint to Magistrate. Note: for offences against public justice in court proceedings, a court complaint under Section 379 BNSS may be required — check before filing.",
+    "hi": "धारा 248 BNS, 2023 — नुकसान के इरादे से झूठा आरोप (पुरानी धारा 211 IPC); 5 वर्ष तक या रु. 2 लाख तक जुर्माना या दोनों, गंभीर अपराध का झूठा आरोप हो तो 10 वर्ष तक और जुर्माना; धारा 223 BNSS — मजिस्ट्रेट को शिकायत। नोट: न्यायालय कार्यवाही से जुड़े लोक न्याय अपराधों में धारा 379 BNSS के अंतर्गत न्यायालय की शिकायत जरूरी हो सकती है — दाखिल करने से पहले जाँच लें।"
+   },
+   "jurisdiction": {
+    "en": "Magistrate of the place where the false FIR/case was instituted.",
+    "hi": "जहाँ झूठी FIR/केस शुरू हुआ उस स्थान का मजिस्ट्रेट।"
+   },
+   "requirements": {
+    "en": [
+     "Copy of the false FIR/complaint",
+     "Closure report accepted / discharge / acquittal order",
+     "Bail order and dates attended",
+     "Proof of legal expenses and loss of reputation",
+     "Witnesses of enmity and falseness"
+    ],
+    "hi": [
+     "झूठी FIR/शिकायत की प्रति",
+     "स्वीकृत बंद रिपोर्ट / डिस्चार्ज / बरी आदेश",
+     "जमानत आदेश और पेशी की तारीखें",
+     "कानूनी खर्च और इज्जत नुकसान का प्रमाण",
+     "दुश्मनी और झूठ के गवाह"
+    ]
+   },
+   "templateHi": "न्यायिक मजिस्ट्रेट प्रथम श्रेणी / मुख्य न्यायिक मजिस्ट्रेट के न्यायालय में, [जिला], [राज्य]\n\nशिकायत केस संख्या [____] सन् [वर्ष]\nभारतीय न्याय संहिता, 2023 की धारा 248 तथा भारतीय नागरिक सुरक्षा संहिता, 2023 की धारा 223 के अंतर्गत\n\n[शिकायतकर्ता का नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता], मोबाइल [__________] ... शिकायतकर्ता\n\nबनाम\n\n[आरोपी का नाम], पुत्र [नाम], निवासी [पता] ... आरोपी\n\nनुकसान पहुँचाने के इरादे से झूठा आरोप लगाने की शिकायत\n\nमाननीय न्यायालय से निवेदन है:\n\n1. शिकायतकर्ता [स्थान] का सम्मानित नागरिक है और पक्षों के बीच [संपत्ति विवाद / पारिवारिक विवाद / दुश्मनी] [वर्ष] से चल रहा है, जिसकी वजह से आरोपी शिकायतकर्ता को नुकसान पहुँचाना और परेशान करना चाहता था।\n2. उसी इरादे से आरोपी ने शिकायतकर्ता के खिलाफ थाना [नाम] में दिनांक [तिथि] को धारा [____] BNS/IPC में FIR संख्या [____] दर्ज कराई, जिसमें आरोप लगाया कि [झूठा आरोप संक्षेप में]। आरोपी जानता था कि उस आरोप का कोई सही या कानूनी आधार नहीं था।\n3. शिकायतकर्ता को जमानत लेनी पड़ी, कई तारीखों पर थाने और न्यायालय जाना पड़ा, कानूनी बचाव पर लगभग रु. [__________] खर्च हुए और समाज व [कार्यस्थल] में इज्जत का नुकसान हुआ।\n4. जाँच/मुकदमे के बाद झूठा केस [दिनांक ____ को स्वीकृत बंद रिपोर्ट / ____ न्यायालय के दिनांक ____ डिस्चार्ज आदेश / केस संख्या ____ में दिनांक ____ बरी फैसले] से खत्म हुआ, प्रति साथ लगी है। न्यायालय/पुलिस ने पाया कि [कोई सबूत नहीं मिला / कहानी झूठी होने से गवाह मुकर गए / बताई घटना हुई ही नहीं]।\n5. तथ्यों से साफ है कि आरोपी ने जानबूझकर, बिना किसी सही या कानूनी आधार के, शिकायतकर्ता को नुकसान पहुँचाने के इरादे से आपराधिक कार्यवाही शुरू की और झूठा आरोप लगाया। यह धारा 248 BNS, 2023 का अपराध है — पाँच वर्ष तक कारावास, या रु. 2,00,000 तक जुर्माना, या दोनों; और यदि झूठा आरोप मृत्यु, आजीवन कारावास या दस वर्ष या अधिक कारावास वाले अपराध का था, तो दस वर्ष तक कारावास और जुर्माना।\n6. गवाह [नाम] दुश्मनी और पहले केस के झूठ के बारे में जानते हैं और इस शिकायत का समर्थन करेंगे।\n7. वाद कारण दिनांक [झूठी FIR की तिथि] को और फिर दिनांक [डिस्चार्ज/बरी/बंद होने की तिथि] को उत्पन्न हुआ, जो इस माननीय न्यायालय के क्षेत्राधिकार में है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके धारा 248 BNS, 2023 के अंतर्गत संज्ञान लेकर आरोपी को तलब करे और कानून के अनुसार मुकदमा चलाकर सजा दे, तथा उचित अन्य आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\nशिकायतकर्ता\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nसत्यापन: मैं, [शिकायतकर्ता का नाम], सत्यापित करता हूँ कि पैरा 1 से 7 मेरी जानकारी और विश्वास के अनुसार सत्य हैं। [स्थान] पर दिनांक [तिथि] को सत्यापित। — शिकायतकर्ता\n\nसंलग्नक: झूठी FIR की प्रति, जमानत आदेश, बंद रिपोर्ट/डिस्चार्ज/बरी आदेश, खर्च का प्रमाण।",
+   "when": {
+    "en": "After the false case ends in closure, discharge or acquittal; file without long delay thereafter.",
+    "hi": "झूठा केस बंद, डिस्चार्ज या बरी होने के बाद; उसके बाद लंबी देरी न करें।"
+   },
+   "where": {
+    "en": "Magistrate court where the false case was filed.",
+    "hi": "जहाँ झूठा केस दाखिल हुआ था वह मजिस्ट्रेट न्यायालय।"
+   }
+  },
+  {
+   "id": "application-joint-trial-246-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Application for Joint Trial / Clubbing of Cases — Section 246 BNSS, 2023 (Ek saath trial, Cases club karna, Same transaction trial)",
+    "hi": "संयुक्त विचारण / केस जोड़ने का आवेदन — धारा 246 BNSS, 2023 (एक साथ ट्रायल, केस क्लब करना, एक ही घटना का मुकदमा)"
+   },
+   "use": {
+    "en": "For accused persons or the prosecution where connected cases arising from the same transaction are pending separately and should be tried together to avoid conflicting judgments and repeated evidence. Also searched as clubbing of FIRs, ek saath mukadma, joint charge application.",
+    "hi": "आरोपियों या अभियोजन के लिए, जहाँ एक ही घटना से जुड़े केस अलग-अलग चल रहे हों और विरोधी फैसलों व बार-बार गवाही से बचने के लिए एक साथ चलने चाहिए। इसे FIR जोड़ना, एक साथ मुकदमा, संयुक्त आरोप आवेदन भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE [SESSIONS JUDGE / JUDICIAL MAGISTRATE FIRST CLASS], [DISTRICT], [STATE]\n\nCase No. [____] of [YEAR]\nState Versus [ACCUSED NAMES]\nFIR No. [____], P.S. [NAME], Sections [____]\n\nAPPLICATION UNDER SECTION 246 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023 FOR JOINT TRIAL / CLUBBING OF CONNECTED CASES\n\n[APPLICANT NAME / STATE THROUGH PUBLIC PROSECUTOR] ... Applicant\n\nMay it please the Court:\n\n1. That the following connected cases arising out of the same transaction dated [DATE] at [PLACE] are pending separately: (i) Case No. [____], FIR No. [____], P.S. [NAME], against [ACCUSED], Sections [____], pending before [COURT], next date [DATE]; (ii) Case No. [____], FIR No. [____], P.S. [NAME], against [ACCUSED], Sections [____], pending before [COURT], next date [DATE]. [Add rows as needed.]\n2. That all these cases relate to the same occurrence, the same set of witnesses namely [NAMES], and common documents namely [FIR, medical report, recovery memo, CCTV]. The evidence in each case is substantially the same.\n3. That Section 246 BNSS, 2023 permits persons accused of the same offence in the same transaction, and persons accused of different offences in the same transaction, to be charged and tried together. The present cases fall squarely in clauses (a)/(d) of Section 246. [Keep the correct clause.]\n4. That separate trials will cause the same witnesses to depose again and again, waste court time and create a real risk of conflicting findings on the same facts.\n5. That no prejudice will be caused to any accused by a joint trial; rather, each accused will get one fair opportunity to cross-examine the common witnesses. [If the applicant is an accused outside the clauses of Section 246, add: The applicants desire a joint trial by this written application under the proviso to Section 246 and will not be prejudicially affected.]\n6. That this application is bona fide and in the interest of a speedy and consistent trial.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to club the above connected cases and direct that they be tried together by this Court / one Court, with common evidence recorded once, and pass any other order deemed fit.\n\nPlace: [__________] Date: [__________]\nApplicant / Counsel [NAME, ENROLMENT NO.]\n\nCopy served on the Public Prosecutor / opposite counsel on [DATE].",
+   "filedIn": {
+    "en": "In the court where the main/connected case is pending; if cases are in different courts, before the Sessions Judge for transfer and clubbing",
+    "hi": "जहाँ मुख्य/जुड़ा केस लंबित है उस न्यायालय में; केस अलग न्यायालयों में हों तो स्थानांतरण और जोड़ने हेतु सत्र न्यायाधीश के समक्ष"
+   },
+   "sections": {
+    "en": "Section 246 BNSS, 2023 (old Section 223 CrPC) — what persons may be charged jointly; clauses (a) to (g) and proviso for joint trial on written desire of accused if no prejudice and expedient.",
+    "hi": "धारा 246 BNSS, 2023 (पुरानी धारा 223 CrPC) — किन व्यक्तियों पर एक साथ आरोप लग सकता है; खंड (a) से (g) और परंतुक — आरोपियों की लिखित इच्छा पर, नुकसान न हो और उचित हो तो संयुक्त विचारण।"
+   },
+   "jurisdiction": {
+    "en": "Court trying the connected cases; Sessions Judge can transfer cases within the sessions division for clubbing.",
+    "hi": "जुड़े केसों का मुकदमा चलाने वाला न्यायालय; सत्र न्यायाधीश सत्र मंडल के भीतर केस स्थानांतरित कर जोड़ सकता है।"
+   },
+   "requirements": {
+    "en": [
+     "List of all connected cases with FIR numbers and courts",
+     "Copies of FIRs/charge-sheets showing same transaction",
+     "List of common witnesses and documents",
+     "Next dates in each case"
+    ],
+    "hi": [
+     "सभी जुड़े केसों की सूची FIR संख्या और न्यायालय सहित",
+     "एक ही घटना दिखाने वाली FIR/आरोप-पत्र की प्रतियां",
+     "साझा गवाहों और कागजातों की सूची",
+     "हर केस की अगली तारीख"
+    ]
+   },
+   "templateHi": "[सत्र न्यायाधीश / न्यायिक मजिस्ट्रेट प्रथम श्रेणी] के न्यायालय में, [जिला], [राज्य]\n\nकेस संख्या [____] सन् [वर्ष]\nराज्य बनाम [आरोपियों के नाम]\nFIR संख्या [____], थाना [नाम], धाराएं [____]\n\nभारतीय नागरिक सुरक्षा संहिता, 2023 की धारा 246 के अंतर्गत संयुक्त विचारण / जुड़े केस जोड़ने का आवेदन\n\n[आवेदक का नाम / राज्य द्वारा लोक अभियोजक] ... आवेदक\n\nमाननीय न्यायालय से निवेदन है:\n\n1. दिनांक [तिथि] को [स्थान] पर हुई एक ही घटना से जुड़े निम्न केस अलग-अलग चल रहे हैं: (i) केस संख्या [____], FIR संख्या [____], थाना [नाम], [आरोपी] के खिलाफ, धाराएं [____], [न्यायालय] के समक्ष लंबित, अगली तिथि [तिथि]; (ii) केस संख्या [____], FIR संख्या [____], थाना [नाम], [आरोपी] के खिलाफ, धाराएं [____], [न्यायालय] के समक्ष लंबित, अगली तिथि [तिथि]। [जरूरत अनुसार और जोड़ें।]\n2. ये सभी केस एक ही घटना, एक ही गवाहों अर्थात् [नाम], और साझा कागजात अर्थात् [FIR, चिकित्सा रिपोर्ट, बरामदगी मेमो, CCTV] से जुड़े हैं। हर केस का सबूत लगभग एक जैसा है।\n3. धारा 246 BNSS, 2023 एक ही घटना में एक ही अपराध के आरोपियों और एक ही घटना में अलग-अलग अपराधों के आरोपियों पर एक साथ आरोप लगाकर मुकदमा चलाने की अनुमति देती है। वर्तमान केस धारा 246 के खंड (a)/(d) में साफ आते हैं। [सही खंड रखें।]\n4. अलग-अलग मुकदमों से वही गवाह बार-बार बयान देंगे, न्यायालय का समय बर्बाद होगा और एक ही तथ्यों पर विरोधी निष्कर्षों का असली खतरा रहेगा।\n5. संयुक्त विचारण से किसी आरोपी को नुकसान नहीं होगा; बल्कि हर आरोपी को साझा गवाहों से एक बार ठीक से जिरह का मौका मिलेगा। [यदि आवेदक धारा 246 के खंडों से बाहर का आरोपी है तो जोड़ें: आवेदक धारा 246 के परंतुक के अंतर्गत इस लिखित आवेदन से संयुक्त विचारण चाहते हैं और उन्हें कोई नुकसान नहीं होगा।]\n6. यह आवेदन सद्भावना से और तेज व एक समान मुकदमे के हित में है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके ऊपर के जुड़े केसों को जोड़कर निर्देश दे कि उनका मुकदमा इस न्यायालय / एक ही न्यायालय में एक साथ चले, साझा सबूत एक बार दर्ज हो, तथा उचित अन्य आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक / अधिवक्ता [नाम, पंजीकरण संख्या]\n\nप्रति लोक अभियोजक / विपक्षी अधिवक्ता को दिनांक [तिथि] को दी गई।",
+   "when": {
+    "en": "Before evidence begins, or as early as possible in the trial.",
+    "hi": "गवाही शुरू होने से पहले, या मुकदमे में जितना जल्दी हो सके।"
+   },
+   "where": {
+    "en": "Court where the main case is pending; Sessions Judge if transfer is needed.",
+    "hi": "जहाँ मुख्य केस लंबित है वह न्यायालय; स्थानांतरण जरूरी हो तो सत्र न्यायाधीश।"
+   }
+  },
+  {
+   "id": "application-production-warrant-302-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Application for Production Warrant of Prisoner — Section 302 BNSS, 2023 (Jail se peshi, Dusri jail se accused bulana, B-Warrant application)",
+    "hi": "कैदी को पेश करने के वारंट का आवेदन — धारा 302 BNSS, 2023 (जेल से पेशी, दूसरी जेल से आरोपी बुलाना, बी-वारंट आवेदन)"
+   },
+   "use": {
+    "en": "Where the accused is lodged in another jail in another case and his production is needed in this case for remand, charge, evidence or judgment. Also searched as production warrant, jail peshi application, accused ko dusre case me bulana.",
+    "hi": "जहाँ आरोपी किसी दूसरे केस में दूसरी जेल में बंद हो और इस केस में रिमांड, आरोप, गवाही या फैसले के लिए उसकी पेशी जरूरी हो। इसे प्रोडक्शन वारंट, जेल पेशी आवेदन, आरोपी को दूसरे केस में बुलाना भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE [SESSIONS JUDGE / JUDICIAL MAGISTRATE FIRST CLASS], [DISTRICT], [STATE]\n\nCase No. [____] of [YEAR]\nState Versus [ACCUSED NAME]\nFIR No. [____], P.S. [NAME], Sections [____]\n\nAPPLICATION UNDER SECTION 302 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023 FOR PRODUCTION OF THE ACCUSED FROM JAIL\n\n[STATE THROUGH PUBLIC PROSECUTOR / COMPLAINANT / ACCUSED THROUGH COUNSEL] ... Applicant\n\nMay it please the Court:\n\n1. That the accused [NAME], S/o [NAME], is an accused in the present case. His presence is necessary on the next date, [DATE], for [framing of charge / recording of evidence / statement of accused / judgment / remand proceedings], and the case cannot proceed fairly in his absence.\n2. That the accused is presently lodged in [NAME OF JAIL, DISTRICT, STATE] in connection with Case/FIR No. [____], P.S. [NAME], under Sections [____], as undertrial/convict No. [____, if known].\n3. That under Section 302 BNSS, 2023 this Hon'ble Court may require the officer in charge of the prison to produce the prisoner before this Court to answer the charge / for the purpose of the proceedings in this case.\n4. That production through video-conferencing may be considered if physical production is not possible on the date fixed, so that the trial is not delayed. [Keep if suitable.]\n5. That this application is bona fide and necessary to avoid unnecessary adjournments.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to issue a production warrant under Section 302 BNSS, 2023 to the Superintendent, [JAIL NAME], directing production of accused [NAME] before this Court on [DATE] at [TIME], and thereafter as directed, and pass any other order deemed fit.\n\nPlace: [__________] Date: [__________]\nApplicant / Counsel [NAME, ENROLMENT NO.]",
+   "filedIn": {
+    "en": "In the court where the case is pending and production is needed",
+    "hi": "जहाँ केस लंबित है और पेशी जरूरी है उस न्यायालय में"
+   },
+   "sections": {
+    "en": "Section 302 BNSS, 2023 (old Section 267 CrPC) — power to require attendance of prisoners; Sections 303-304 BNSS — exclusion and contingencies where prison officer may abstain.",
+    "hi": "धारा 302 BNSS, 2023 (पुरानी धारा 267 CrPC) — कैदियों की उपस्थिति माँगने की शक्ति; धारा 303-304 BNSS — छूट और वे स्थितियाँ जहाँ जेल अधिकारी आदेश न माने।"
+   },
+   "jurisdiction": {
+    "en": "Court before which the accused is to be produced; warrant goes to the jail superintendent where the accused is lodged.",
+    "hi": "जिस न्यायालय के सामने आरोपी पेश होना है; वारंट उस जेल अधीक्षक को जाता है जहाँ आरोपी बंद है।"
+   },
+   "requirements": {
+    "en": [
+     "Accused name, parentage and case details",
+     "Name of jail where lodged and other case number",
+     "Purpose and date for which production is needed"
+    ],
+    "hi": [
+     "आरोपी का नाम, पिता का नाम और केस विवरण",
+     "जिस जेल में बंद है उसका नाम और दूसरे केस की संख्या",
+     "पेशी का उद्देश्य और तिथि"
+    ]
+   },
+   "templateHi": "[सत्र न्यायाधीश / न्यायिक मजिस्ट्रेट प्रथम श्रेणी] के न्यायालय में, [जिला], [राज्य]\n\nकेस संख्या [____] सन् [वर्ष]\nराज्य बनाम [आरोपी का नाम]\nFIR संख्या [____], थाना [नाम], धाराएं [____]\n\nभारतीय नागरिक सुरक्षा संहिता, 2023 की धारा 302 के अंतर्गत आरोपी को जेल से पेश करने का आवेदन\n\n[राज्य द्वारा लोक अभियोजक / शिकायतकर्ता / आरोपी द्वारा अधिवक्ता] ... आवेदक\n\nमाननीय न्यायालय से निवेदन है:\n\n1. आरोपी [नाम], पुत्र [नाम], वर्तमान केस में आरोपी है। अगली तिथि [तिथि] को [आरोप तय करने / गवाही दर्ज करने / आरोपी के बयान / फैसले / रिमांड कार्यवाही] के लिए उसकी मौजूदगी जरूरी है और उसकी गैर-मौजूदगी में केस ठीक से आगे नहीं बढ़ सकता।\n2. आरोपी वर्तमान में केस/FIR संख्या [____], थाना [नाम], धारा [____] के संबंध में [जेल का नाम, जिला, राज्य] में विचाराधीन/दोषी संख्या [____, यदि पता हो] के रूप में बंद है।\n3. धारा 302 BNSS, 2023 के अंतर्गत यह माननीय न्यायालय जेल प्रभारी अधिकारी को कैदी को आरोप का जवाब देने / इस केस की कार्यवाही हेतु इस न्यायालय के सामने पेश करने का निर्देश दे सकता है।\n4. यदि तय तिथि पर शारीरिक पेशी संभव न हो तो वीडियो-कॉन्फ्रेंसिंग से पेशी पर विचार किया जाए, ताकि मुकदमे में देरी न हो। [उचित हो तो रखें।]\n5. यह आवेदन सद्भावना से और बेकार की तारीखों से बचने के लिए जरूरी है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके धारा 302 BNSS, 2023 के अंतर्गत अधीक्षक, [जेल का नाम] को प्रोडक्शन वारंट जारी कर आरोपी [नाम] को दिनांक [तिथि] को [समय] बजे इस न्यायालय के सामने पेश करने, और आगे निर्देश अनुसार पेश करने का आदेश दे, तथा उचित अन्य आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक / अधिवक्ता [नाम, पंजीकरण संख्या]",
+   "when": {
+    "en": "Well before the date fixed, so the jail and escort can arrange production.",
+    "hi": "तय तिथि से काफी पहले, ताकि जेल और सुरक्षा दल पेशी की व्यवस्था कर सकें।"
+   },
+   "where": {
+    "en": "Court where the case is pending.",
+    "hi": "जहाँ केस लंबित है वह न्यायालय।"
+   }
+  },
+  {
+   "id": "application-compensation-groundless-arrest-399-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Application for Compensation for Groundless Arrest — Section 399 BNSS, 2023 (Bina wajah giraftari muavza, Galat giraftari harjana)",
+    "hi": "बिना आधार गिरफ्तारी के मुआवज़े का आवेदन — धारा 399 BNSS, 2023 (बिना वजह गिरफ्तारी मुआवज़ा, गलत गिरफ्तारी हरजाना)"
+   },
+   "use": {
+    "en": "For a person arrested without sufficient ground on a complaint/FIR and later discharged/acquitted, to seek compensation from the person who caused the arrest, in the same court. Also searched as wrong arrest compensation, bina kasoor jail muavza.",
+    "hi": "उस व्यक्ति के लिए जिसे शिकायत/FIR पर बिना पर्याप्त आधार गिरफ्तार किया गया और बाद में डिस्चार्ज/बरी हुआ, उसी न्यायालय में गिरफ्तारी करवाने वाले से मुआवज़ा माँगने हेतु। इसे गलत गिरफ्तारी मुआवज़ा, बिना कसूर जेल मुआवज़ा भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE [JUDICIAL MAGISTRATE FIRST CLASS / CHIEF JUDICIAL MAGISTRATE], [DISTRICT], [STATE]\n\nCase No. [____] of [YEAR] (Arising out of FIR No. [____], P.S. [NAME])\nState Versus [APPLICANT NAME]\n\nAPPLICATION UNDER SECTION 399 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023 FOR COMPENSATION FOR GROUNDLESS ARREST\n\n[APPLICANT NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS] ... Applicant / Discharged Accused\n\nVERSUS\n\nState of [STATE] and [COMPLAINANT/INFORMANT NAME], R/o [ADDRESS] ... Respondents\n\nMay it please the Court:\n\n1. That on the complaint/information of respondent No. 2, FIR No. [____] dated [DATE] was registered at P.S. [NAME] under Sections [____] and the applicant was arrested on [DATE] and remained in custody till [DATE OF BAIL/RELEASE], i.e. [__] days.\n2. That by order/judgment dated [DATE] this Hon'ble Court [discharged / acquitted] the applicant, holding that [no prima facie case was made out / the prosecution failed to prove the charge / the allegation was false]. Copy of the order is annexed.\n3. That there was no sufficient ground for causing the arrest of the applicant. The respondent No. 2 acted [out of enmity / on a false story / without verifying simple facts], as shown by [brief facts].\n4. That because of the groundless arrest the applicant suffered loss of liberty for [__] days, loss of work/income of about Rs. [__________], legal expenses of Rs. [__________] and serious loss of reputation in society.\n5. That Section 399 BNSS, 2023 empowers this Court, where a person is arrested without sufficient ground and is discharged/acquitted, to award compensation not exceeding the fine the Court can impose, to be paid by the person who caused the arrest, after giving that person an opportunity to show cause.\n6. That this application is filed in the same proceedings without delay after the discharge/acquittal.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to issue notice to respondent No. 2 to show cause and thereafter award compensation of Rs. [__________] (or the maximum permissible) to the applicant under Section 399 BNSS, 2023 for groundless arrest, recoverable as a fine, and pass any other order deemed fit.\n\nPlace: [__________] Date: [__________]\nApplicant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nAnnexures: FIR copy, arrest/remand and bail orders, discharge/acquittal order, proof of income loss and expenses.",
+   "filedIn": {
+    "en": "In the same Magistrate court which discharged/acquitted the applicant",
+    "hi": "उसी मजिस्ट्रेट न्यायालय में जिसने आवेदक को डिस्चार्ज/बरी किया"
+   },
+   "sections": {
+    "en": "Section 399 BNSS, 2023 (old Section 358 CrPC) — compensation to persons groundlessly arrested; court may award compensation up to the fine it can impose, paid by the person who caused the arrest, after show-cause; recoverable as fine, with simple imprisonment up to 30 days in default.",
+    "hi": "धारा 399 BNSS, 2023 (पुरानी धारा 358 CrPC) — बिना आधार गिरफ्तार व्यक्तियों को मुआवज़ा; न्यायालय अपने जुर्माना अधिकार तक मुआवज़ा गिरफ्तारी करवाने वाले से, कारण बताओ के बाद, दिला सकता है; जुर्माने की तरह वसूलीय, न देने पर 30 दिन तक साधारण कारावास।"
+   },
+   "jurisdiction": {
+    "en": "Magistrate court which tried and discharged/acquitted the applicant.",
+    "hi": "वह मजिस्ट्रेट न्यायालय जिसने मुकदमा चलाकर आवेदक को डिस्चार्ज/बरी किया।"
+   },
+   "requirements": {
+    "en": [
+     "FIR and arrest/remand papers",
+     "Bail/release order showing custody period",
+     "Discharge/acquittal order",
+     "Proof of income loss and legal expenses"
+    ],
+    "hi": [
+     "FIR और गिरफ्तारी/रिमांड कागजात",
+     "हिरासत अवधि दिखाने वाला जमानत/रिहाई आदेश",
+     "डिस्चार्ज/बरी आदेश",
+     "आय नुकसान और कानूनी खर्च का प्रमाण"
+    ]
+   },
+   "templateHi": "[न्यायिक मजिस्ट्रेट प्रथम श्रेणी / मुख्य न्यायिक मजिस्ट्रेट] के न्यायालय में, [जिला], [राज्य]\n\nकेस संख्या [____] सन् [वर्ष] (FIR संख्या [____], थाना [नाम] से उत्पन्न)\nराज्य बनाम [आवेदक का नाम]\n\nभारतीय नागरिक सुरक्षा संहिता, 2023 की धारा 399 के अंतर्गत बिना आधार गिरफ्तारी के मुआवज़े का आवेदन\n\n[आवेदक का नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता] ... आवेदक / डिस्चार्ज आरोपी\n\nबनाम\n\nराज्य [राज्य] और [शिकायतकर्ता/सूचनादाता का नाम], निवासी [पता] ... प्रत्यर्थी\n\nमाननीय न्यायालय से निवेदन है:\n\n1. प्रत्यर्थी संख्या 2 की शिकायत/सूचना पर थाना [नाम] में दिनांक [तिथि] को धारा [____] में FIR संख्या [____] दर्ज हुई और आवेदक को दिनांक [तिथि] को गिरफ्तार कर दिनांक [जमानत/रिहाई की तिथि] तक, अर्थात् [__] दिन, हिरासत में रखा गया।\n2. दिनांक [तिथि] के आदेश/फैसले से इस माननीय न्यायालय ने आवेदक को [डिस्चार्ज किया / बरी किया], यह मानते हुए कि [प्रथम दृष्टया केस नहीं बना / अभियोजन आरोप साबित नहीं कर सका / आरोप झूठा था]। आदेश की प्रति साथ लगी है।\n3. आवेदक की गिरफ्तारी करवाने का कोई पर्याप्त आधार नहीं था। प्रत्यर्थी संख्या 2 ने [दुश्मनी से / झूठी कहानी पर / साधारण तथ्य जाँचे बिना] काम किया, जैसा कि [संक्षिप्त तथ्य] से साफ है।\n4. बिना आधार गिरफ्तारी से आवेदक को [__] दिन स्वतंत्रता का नुकसान, लगभग रु. [__________] काम/आय का नुकसान, रु. [__________] कानूनी खर्च और समाज में गंभीर इज्जत का नुकसान हुआ।\n5. धारा 399 BNSS, 2023 इस न्यायालय को शक्ति देती है कि जहाँ किसी व्यक्ति को बिना पर्याप्त आधार गिरफ्तार किया गया हो और वह डिस्चार्ज/बरी हो, वहाँ गिरफ्तारी करवाने वाले व्यक्ति को कारण बताने का मौका देकर उससे मुआवज़ा दिलाया जाए, जो न्यायालय द्वारा लगाए जा सकने वाले जुर्माने से अधिक न हो।\n6. यह आवेदन डिस्चार्ज/बरी के बाद बिना देरी उसी कार्यवाही में दाखिल किया गया है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके प्रत्यर्थी संख्या 2 को कारण बताओ नोटिस जारी करे और उसके बाद धारा 399 BNSS, 2023 के अंतर्गत बिना आधार गिरफ्तारी हेतु आवेदक को रु. [__________] (या अधिकतम अनुमेय) मुआवज़ा दिलाए, जो जुर्माने की तरह वसूलीय हो, तथा उचित अन्य आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nसंलग्नक: FIR प्रति, गिरफ्तारी/रिमांड और जमानत आदेश, डिस्चार्ज/बरी आदेश, आय नुकसान और खर्च का प्रमाण।",
+   "when": {
+    "en": "Soon after discharge/acquittal, in the same case proceedings.",
+    "hi": "डिस्चार्ज/बरी के शीघ्र बाद, उसी केस कार्यवाही में।"
+   },
+   "where": {
+    "en": "Same Magistrate court which discharged/acquitted the applicant.",
+    "hi": "वही मजिस्ट्रेट न्यायालय जिसने आवेदक को डिस्चार्ज/बरी किया।"
+   }
+  },
+  {
+   "id": "application-expunge-remarks-528-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Application/Petition to Expunge Adverse Remarks — Section 528 BNSS, 2023 (Galat tippani hatana, Remarks delete karwana, Reputation saaf karna)",
+    "hi": "प्रतिकूल टिप्पणियाँ हटाने का आवेदन/याचिका — धारा 528 BNSS, 2023 (गलत टिप्पणी हटाना, रिमार्क डिलीट करवाना, इज्जत साफ करना)"
+   },
+   "use": {
+    "en": "For a person (accused, witness, officer or third party) against whom harsh adverse remarks were made in a judgment/order without hearing him, to get those remarks expunged by the High Court. Also searched as remarks hatane ki arzi, adverse comment removal.",
+    "hi": "उस व्यक्ति (आरोपी, गवाह, अधिकारी या तीसरे पक्ष) के लिए जिसके खिलाफ फैसले/आदेश में उसे सुने बिना कठोर प्रतिकूल टिप्पणियाँ की गई हों, उच्च न्यायालय से वे टिप्पणियाँ हटवाने हेतु। इसे रिमार्क हटाने की अर्जी, प्रतिकूल टिप्पणी हटाना भी खोजा जाता है।"
+   },
+   "template": "IN THE HIGH COURT OF JUDICATURE AT [__________]\n\nCriminal Misc. Application No. [____] of [YEAR]\nUnder Section 528 of the Bharatiya Nagarik Suraksha Sanhita, 2023\n\n[APPLICANT NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS] ... Applicant\n\nVERSUS\n\nState of [STATE] and [OTHER RESPONDENTS] ... Respondents\n\nAPPLICATION FOR EXPUNGING ADVERSE REMARKS\n\nMay it please the Court:\n\n1. That in Case No. [____], State Versus [____], decided by [COURT] by judgment/order dated [DATE], the following adverse remarks were made against the applicant at paragraph [__]: \"[QUOTE THE EXACT REMARKS]\". Certified copy is annexed.\n2. That the applicant was [not a party to that case / only a witness / not heard on this point] and was given no opportunity to explain before these remarks were recorded. The remarks were not necessary for deciding the case.\n3. That the remarks are [factually incorrect / based on no evidence / beyond the record], because [state correct facts briefly with documents].\n4. That the remarks seriously harm the applicant's reputation, [service record / future employment / social standing] and will be used against the applicant in [departmental proceedings / other cases], although the applicant was never heard.\n5. That it is settled law that adverse remarks should not be made against a person without hearing him and without necessity for the decision, and the High Court can expunge such remarks under its inherent powers under Section 528 BNSS, 2023 to prevent abuse of process and secure the ends of justice.\n6. That no other petition for the same relief is pending before any court.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to expunge/delete the adverse remarks quoted in paragraph 1 from the judgment/order dated [DATE] in Case No. [____], direct that the expunged portion shall not be read or used against the applicant anywhere, and pass any other order deemed fit.\n\nPlace: [__________] Date: [__________]\nApplicant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nAFFIDAVIT: I, [APPLICANT NAME], solemnly affirm that the contents above are true to my knowledge and belief. — Deponent",
+   "filedIn": {
+    "en": "Before the High Court of the State (inherent powers); if remarks are of the High Court itself, by application in that case/appeal as advised",
+    "hi": "राज्य के उच्च न्यायालय के समक्ष (अंतर्निहित शक्तियाँ); टिप्पणियाँ स्वयं उच्च न्यायालय की हों तो सलाह अनुसार उसी केस/अपील में आवेदन द्वारा"
+   },
+   "sections": {
+    "en": "Section 528 BNSS, 2023 (old Section 482 CrPC) — inherent powers of High Court; expunging remarks made without hearing and without necessity.",
+    "hi": "धारा 528 BNSS, 2023 (पुरानी धारा 482 CrPC) — उच्च न्यायालय की अंतर्निहित शक्तियाँ; बिना सुने और बिना जरूरत की गई टिप्पणियाँ हटाना।"
+   },
+   "jurisdiction": {
+    "en": "High Court having jurisdiction over the court which made the remarks.",
+    "hi": "टिप्पणी करने वाले न्यायालय पर क्षेत्राधिकार रखने वाला उच्च न्यायालय।"
+   },
+   "requirements": {
+    "en": [
+     "Certified copy of judgment/order with remarks highlighted",
+     "Proof applicant was not heard / not a party",
+     "Documents showing correct facts",
+     "Proof of harm to reputation/service"
+    ],
+    "hi": [
+     "टिप्पणियाँ चिह्नित फैसले/आदेश की प्रमाणित प्रति",
+     "आवेदक को न सुने जाने / पक्ष न होने का प्रमाण",
+     "सही तथ्य दिखाने वाले कागजात",
+     "इज्जत/सेवा नुकसान का प्रमाण"
+    ]
+   },
+   "templateHi": "[__________] उच्च न्यायालय में\n\nआपराधिक विविध आवेदन संख्या [____] सन् [वर्ष]\nभारतीय नागरिक सुरक्षा संहिता, 2023 की धारा 528 के अंतर्गत\n\n[आवेदक का नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता] ... आवेदक\n\nबनाम\n\nराज्य [राज्य] और [अन्य प्रत्यर्थी] ... प्रत्यर्थी\n\nप्रतिकूल टिप्पणियाँ हटाने का आवेदन\n\nमाननीय न्यायालय से निवेदन है:\n\n1. केस संख्या [____], राज्य बनाम [____], में [न्यायालय] द्वारा दिनांक [तिथि] के फैसले/आदेश के पैरा [__] में आवेदक के खिलाफ निम्न प्रतिकूल टिप्पणियाँ की गईं: \"[टिप्पणियाँ शब्दशः लिखें]\"। प्रमाणित प्रति साथ लगी है।\n2. आवेदक [उस केस में पक्ष नहीं था / केवल गवाह था / इस बिंदु पर सुना नहीं गया] और इन टिप्पणियों से पहले उसे सफाई का कोई मौका नहीं दिया गया। केस के फैसले के लिए ये टिप्पणियाँ जरूरी भी नहीं थीं।\n3. टिप्पणियाँ [तथ्य रूप से गलत हैं / बिना सबूत के हैं / रिकॉर्ड से बाहर हैं], क्योंकि [सही तथ्य कागजात सहित संक्षेप में बताएं]।\n4. टिप्पणियों से आवेदक की इज्जत, [सेवा रिकॉर्ड / भविष्य के रोजगार / सामाजिक स्थिति] को गंभीर नुकसान पहुँचता है और ये [विभागीय कार्यवाही / अन्य केसों] में आवेदक के खिलाफ इस्तेमाल होंगी, जबकि आवेदक को कभी सुना ही नहीं गया।\n5. स्थापित कानून है कि किसी व्यक्ति को सुने बिना और फैसले के लिए जरूरी हुए बिना उसके खिलाफ प्रतिकूल टिप्पणियाँ नहीं की जानी चाहिए, और उच्च न्यायालय धारा 528 BNSS, 2023 की अंतर्निहित शक्तियों से प्रक्रिया के दुरुपयोग को रोकने और न्याय हेतु ऐसी टिप्पणियाँ हटा सकता है।\n6. इसी राहत के लिए कोई अन्य याचिका किसी न्यायालय में लंबित नहीं है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके केस संख्या [____] में दिनांक [तिथि] के फैसले/आदेश से पैरा 1 में उद्धृत प्रतिकूल टिप्पणियाँ हटा/मिटा दे, निर्देश दे कि हटाया भाग कहीं भी आवेदक के खिलाफ न पढ़ा या इस्तेमाल किया जाए, तथा उचित अन्य आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nशपथ पत्र: मैं, [आवेदक का नाम], शपथपूर्वक कहता हूँ कि ऊपर की बातें मेरी जानकारी और विश्वास के अनुसार सत्य हैं। — शपथकर्ता",
+   "when": {
+    "en": "Soon after the judgment/order comes to knowledge; explain any delay.",
+    "hi": "फैसला/आदेश पता चलते ही शीघ्र; देरी हो तो कारण बताएं।"
+   },
+   "where": {
+    "en": "High Court of the State.",
+    "hi": "राज्य का उच्च न्यायालय।"
+   }
+  },
+  {
+   "id": "enforcement-custody-visitation-order",
+   "category": {
+    "en": "Family",
+    "hi": "पारिवारिक"
+   },
+   "title": {
+    "en": "Application for Enforcement of Child Custody / Visitation Order (Bachcha milne ka order lagu karwana, Visitation nahi dene par karwai, Custody order execution)",
+    "hi": "बच्चे की अभिरक्षा / मिलने के आदेश को लागू करवाने का आवेदन (बच्चा मिलने का आदेश लागू करवाना, मिलने न देने पर कार्रवाई, अभिरक्षा आदेश निष्पादन)"
+   },
+   "use": {
+    "en": "For a parent who has a court custody/visitation order but the other parent is not obeying it and not letting the child meet or be handed over. Also searched as bachcha nahi milne dena, visitation enforcement, custody order todna.",
+    "hi": "उस माता-पिता के लिए जिसके पास न्यायालय का अभिरक्षा/मिलने का आदेश है लेकिन दूसरा पक्ष उसे नहीं मान रहा और बच्चे से मिलने या सौंपने नहीं दे रहा। इसे बच्चा नहीं मिलने देना, मिलने का आदेश लागू, अभिरक्षा आदेश तोड़ना भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE [FAMILY COURT / DISTRICT JUDGE], [DISTRICT], [STATE]\n\nCase No. [____] of [YEAR] (In [Custody/Divorce] Case No. [____] of [YEAR])\n\n[APPLICANT PARENT NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS] ... Applicant\n\nVERSUS\n\n[OTHER PARENT NAME], S/o / D/o / W/o [NAME], R/o [ADDRESS] ... Respondent\n\nAPPLICATION FOR ENFORCEMENT OF CUSTODY / VISITATION ORDER DATED [DATE]\n\nMay it please the Court:\n\n1. That by order dated [DATE] in Case No. [____], this Hon'ble Court directed that [quote the operative part: e.g., the respondent shall hand over the minor child ____, aged __, to the applicant every Saturday at 10 a.m. at ____ and the child shall return by 6 p.m. / custody of the child shall remain with the applicant]. Copy of the order is annexed.\n2. That the respondent has wilfully disobeyed the order on the following dates: [DATE — applicant reached at ____, respondent refused / did not bring the child / kept the phone switched off; DATE — same]. Messages/calls and [witness names] prove the refusal.\n3. That because of this disobedience the child is being deprived of the love and company of the applicant parent and the order of this Court is being made ineffective. The welfare of the child needs regular contact with both parents as ordered.\n4. That the applicant has always obeyed the order, reached on time and behaved peacefully, and is ready to follow every condition fixed by this Court.\n5. That this application is filed under Section 26 of the Hindu Marriage Act, 1955 / Sections 7 and 12 of the Guardians and Wards Act, 1890 [keep applicable] read with Section 151 CPC for enforcement and implementation of this Court's own order, including police assistance if needed.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to:\n(a) direct the respondent to strictly obey the order dated [DATE] and hand over / allow meeting with the child as ordered, on the next date [DATE] and thereafter regularly;\n(b) direct the SHO, P.S. [NAME], to give police assistance for peaceful implementation of the order at [PLACE];\n(c) fix a clear handover place and time and warn the respondent of consequences of further disobedience, including costs and change of custody;\n(d) pass any other order in the welfare of the child.\n\nPlace: [__________] Date: [__________]\nApplicant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nAFFIDAVIT: I, [APPLICANT NAME], solemnly affirm that the contents above are true to my knowledge and belief. — Deponent",
+   "filedIn": {
+    "en": "In the same Family Court / District Court which passed the custody/visitation order",
+    "hi": "उसी परिवार न्यायालय / जिला न्यायालय में जिसने अभिरक्षा/मिलने का आदेश दिया"
+   },
+   "sections": {
+    "en": "Section 26 Hindu Marriage Act, 1955 — custody orders in matrimonial cases; Sections 7, 12, 25 Guardians and Wards Act, 1890 — custody and interim orders; Section 151 CPC — inherent powers to enforce own order; wilful disobedience may also invite contempt/costs and custody change.",
+    "hi": "धारा 26 हिंदू विवाह अधिनियम, 1955 — वैवाहिक केसों में अभिरक्षा आदेश; धारा 7, 12, 25 संरक्षक और प्रतिपाल्य अधिनियम, 1890 — अभिरक्षा और अंतरिम आदेश; धारा 151 CPC — अपने आदेश को लागू करने की अंतर्निहित शक्ति; जानबूझकर अवज्ञा पर अवमानना/खर्च और अभिरक्षा बदलाव भी हो सकता है।"
+   },
+   "jurisdiction": {
+    "en": "Same court which passed the order; police assistance through local police station.",
+    "hi": "वही न्यायालय जिसने आदेश दिया; स्थानीय थाने से पुलिस सहायता।"
+   },
+   "requirements": {
+    "en": [
+     "Copy of custody/visitation order",
+     "Dates and proof of refusal (messages, calls, witnesses)",
+     "Applicant ID and child's details"
+    ],
+    "hi": [
+     "अभिरक्षा/मिलने के आदेश की प्रति",
+     "इनकार की तारीखें और प्रमाण (संदेश, कॉल, गवाह)",
+     "आवेदक पहचान और बच्चे का विवरण"
+    ]
+   },
+   "templateHi": "[परिवार न्यायालय / जिला न्यायाधीश] के न्यायालय में, [जिला], [राज्य]\n\nकेस संख्या [____] सन् [वर्ष] ([अभिरक्षा/तलाक] केस संख्या [____] सन् [वर्ष] में)\n\n[आवेदक माता/पिता का नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता] ... आवेदक\n\nबनाम\n\n[दूसरे माता/पिता का नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पता] ... प्रत्यर्थी\n\nदिनांक [तिथि] के अभिरक्षा / मिलने के आदेश को लागू करवाने का आवेदन\n\nमाननीय न्यायालय से निवेदन है:\n\n1. केस संख्या [____] में दिनांक [तिथि] के आदेश से इस माननीय न्यायालय ने निर्देश दिया था कि [आदेश का मुख्य भाग लिखें: जैसे प्रत्यर्थी हर शनिवार सुबह 10 बजे ____ पर नाबालिग बच्चे ____, आयु __, को आवेदक को सौंपेगा और बच्चा शाम 6 बजे तक वापस आएगा / बच्चे की अभिरक्षा आवेदक के पास रहेगी]। आदेश की प्रति साथ लगी है।\n2. प्रत्यर्थी ने जानबूझकर निम्न तारीखों पर आदेश नहीं माना: [तिथि — आवेदक ____ पहुँचा, प्रत्यर्थी ने मना किया / बच्चा नहीं लाया / फोन बंद रखा; तिथि — वही]। संदेश/कॉल और [गवाहों के नाम] इनकार साबित करते हैं।\n3. इस अवज्ञा से बच्चा आवेदक माता/पिता के प्यार और साथ से वंचित हो रहा है और इस न्यायालय का आदेश बेअसर किया जा रहा है। बच्चे के कल्याण के लिए आदेश अनुसार दोनों माता-पिता से नियमित संपर्क जरूरी है।\n4. आवेदक ने हमेशा आदेश माना है, समय पर पहुँचा है और शांति से व्यवहार किया है, और न्यायालय की हर शर्त मानने को तैयार है।\n5. यह आवेदन हिंदू विवाह अधिनियम, 1955 की धारा 26 / संरक्षक और प्रतिपाल्य अधिनियम, 1890 की धारा 7 और 12 [लागू रखें] तथा धारा 151 CPC के अंतर्गत इस न्यायालय के अपने आदेश को लागू करवाने हेतु दाखिल है, जरूरत हो तो पुलिस सहायता सहित।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके:\n(क) प्रत्यर्थी को दिनांक [तिथि] के आदेश का सख्ती से पालन कर आदेश अनुसार बच्चे को सौंपने / मिलने देने का निर्देश दे, अगली तिथि [तिथि] को और उसके बाद नियमित रूप से;\n(ख) थाना प्रभारी, थाना [नाम] को [स्थान] पर आदेश के शांतिपूर्ण पालन हेतु पुलिस सहायता देने का निर्देश दे;\n(ग) सौंपने का साफ स्थान और समय तय करे और प्रत्यर्थी को आगे अवज्ञा के परिणामों, खर्च और अभिरक्षा बदलने सहित, की चेतावनी दे;\n(घ) बच्चे के कल्याण में अन्य उचित आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nशपथ पत्र: मैं, [आवेदक का नाम], शपथपूर्वक कहता हूँ कि ऊपर की बातें मेरी जानकारी और विश्वास के अनुसार सत्य हैं। — शपथकर्ता",
+   "when": {
+    "en": "Immediately after disobedience, noting each date of refusal.",
+    "hi": "अवज्ञा के तुरंत बाद, इनकार की हर तारीख नोट करके।"
+   },
+   "where": {
+    "en": "Same Family Court / District Court which passed the order.",
+    "hi": "वही परिवार न्यायालय / जिला न्यायालय जिसने आदेश दिया।"
+   }
+  },
+  {
+   "id": "deed-cancellation-power-of-attorney",
+   "category": {
+    "en": "Property",
+    "hi": "संपत्ति"
+   },
+   "title": {
+    "en": "Deed of Cancellation / Revocation of Power of Attorney (Mukhtarnama radd karna, POA cancel deed, Vakalat-e-aam mansookh)",
+    "hi": "मुख्तारनामा रद्द करने का विलेख (मुख्तारनामा रद्द करना, POA कैंसिल डीड, आम मुख्तारनामा मंसूख)"
+   },
+   "use": {
+    "en": "For a principal who wants to cancel a registered or unregistered power of attorney given earlier, so the attorney can no longer sell or deal with the property. Also searched as mukhtarnama cancel, POA radd, power of attorney khatm karna.",
+    "hi": "उस मालिक के लिए जो पहले दिया गया पंजीकृत या अपंजीकृत मुख्तारनामा रद्द करना चाहता है, ताकि मुख्तार अब संपत्ति बेच या उसमें कोई काम न कर सके। इसे मुख्तारनामा कैंसिल, POA रद्द, मुख्तारनामा खत्म करना भी खोजा जाता है।"
+   },
+   "template": "DEED OF CANCELLATION / REVOCATION OF POWER OF ATTORNEY\n\nThis Deed of Cancellation is made on [DATE] at [PLACE] by:\n\n[PRINCIPAL NAME], S/o / D/o / W/o [NAME], Age [__], R/o [FULL ADDRESS], Aadhaar last 4 digits [____] ... Principal / Executant\n\nWHEREAS:\n1. That the Principal had executed a [General / Special] Power of Attorney dated [DATE] in favour of [ATTORNEY NAME], S/o [NAME], R/o [ADDRESS], registered as Document No. [____], Book No. [__], Volume [__], Pages [__] to [__], in the office of the Sub-Registrar, [PLACE], on [DATE]. [If unregistered, write: notarised on DATE at PLACE.]\n2. That the said Power of Attorney authorised the attorney to [sell / manage / look after] the property described in the Schedule below.\n3. That the Principal now, of free will and without any pressure, revokes and cancels the said Power of Attorney wholly with effect from today. The attorney shall have no authority from today to sell, mortgage, gift, lease, agree to sell or otherwise deal with the Schedule property, or to receive any money for the Principal.\n4. That any act done by the attorney under the said Power of Attorney after the date of this cancellation and its communication/registration shall not bind the Principal.\n5. That the Principal shall inform the attorney in writing by registered post / hand delivery and, where the original Power of Attorney was registered, shall get this cancellation deed registered in the same Sub-Registrar office and give a copy to the concerned bank / revenue office / society, if any.\n6. That the original Power of Attorney [has been taken back from the attorney / is declared cancelled even if it remains with the attorney].\n\nSCHEDULE OF PROPERTY: [Full description: plot/house No., area, village/mohalla, tehsil, district, boundaries East/West/North/South, khasra/khata numbers if agricultural land.]\n\nIN WITNESS WHEREOF the Principal has signed this deed on the date first written above.\n\nPrincipal / Executant: Signature [__________] Name [__________]\nWitness 1: Signature, Name, Address, Mobile [__________]\nWitness 2: Signature, Name, Address, Mobile [__________]\n\nNote: Get this deed registered where the original registered Power of Attorney was registered, publish a public notice if property dealing is feared, and send a copy to the attorney by registered post keeping the receipt.",
+   "filedIn": {
+    "en": "Executed by the principal; registered in the same Sub-Registrar office where the original registered POA was registered",
+    "hi": "मालिक द्वारा बनाया जाता है; उसी उप-पंजीयक कार्यालय में पंजीकृत होता है जहाँ मूल पंजीकृत मुख्तारनामा पंजीकृत हुआ था"
+   },
+   "sections": {
+    "en": "Sections 201-210 Indian Contract Act, 1872 — revocation of agency; registered POA relating to immovable property should be cancelled by registered deed and communicated to the attorney and third parties.",
+    "hi": "धारा 201-210 भारतीय संविदा अधिनियम, 1872 — अभिकरण का रद्दीकरण; अचल संपत्ति से जुड़ा पंजीकृत मुख्तारनामा पंजीकृत विलेख से रद्द कर मुख्तार और तीसरे पक्षों को सूचित करना चाहिए।"
+   },
+   "jurisdiction": {
+    "en": "Sub-Registrar office of the place where the original POA/property is registered.",
+    "hi": "जहाँ मूल मुख्तारनामा/संपत्ति पंजीकृत है वह उप-पंजीयक कार्यालय।"
+   },
+   "requirements": {
+    "en": [
+     "Copy of original power of attorney with registration details",
+     "Principal ID and property papers",
+     "Two witnesses with ID",
+     "Registered post receipt for notice to attorney"
+    ],
+    "hi": [
+     "पंजीकरण विवरण सहित मूल मुख्तारनामे की प्रति",
+     "मालिक पहचान और संपत्ति कागजात",
+     "पहचान सहित दो गवाह",
+     "मुख्तार को नोटिस की पंजीकृत डाक रसीद"
+    ]
+   },
+   "templateHi": "मुख्तारनामा रद्द करने का विलेख\n\nयह रद्दीकरण विलेख दिनांक [तिथि] को [स्थान] पर निम्न द्वारा बनाया गया:\n\n[मालिक का नाम], पुत्र/पुत्री/पत्नी [नाम], आयु [__], निवासी [पूरा पता], आधार अंतिम 4 अंक [____] ... मालिक / निष्पादक\n\nजबकि:\n1. मालिक ने दिनांक [तिथि] को [मुख्तार का नाम], पुत्र [नाम], निवासी [पता] के पक्ष में [आम / खास] मुख्तारनामा बनाया था, जो उप-पंजीयक, [स्थान] के कार्यालय में दिनांक [तिथि] को दस्तावेज संख्या [____], पुस्तक संख्या [__], खंड [__], पृष्ठ [__] से [__] के रूप में पंजीकृत हुआ था। [अपंजीकृत हो तो लिखें: दिनांक ____ को ____ पर नोटरी कराया गया था।]\n2. उक्त मुख्तारनामे से मुख्तार को नीचे अनुसूची में बताई संपत्ति को [बेचने / प्रबंधन करने / देखरेख करने] का अधिकार दिया गया था।\n3. मालिक अब अपनी स्वतंत्र इच्छा से, बिना किसी दबाव के, उक्त मुख्तारनामे को आज से पूरी तरह रद्द और मंसूख करता है। आज से मुख्तार को अनुसूची संपत्ति को बेचने, गिरवी रखने, दान करने, पट्टा देने, बेचने का करार करने या अन्य कोई काम करने, या मालिक के लिए कोई पैसा लेने का कोई अधिकार नहीं रहेगा।\n4. इस रद्दीकरण की तिथि और इसकी सूचना/पंजीकरण के बाद मुख्तार द्वारा उक्त मुख्तारनामे के अंतर्गत किया गया कोई काम मालिक पर बाध्यकारी नहीं होगा।\n5. मालिक मुख्तार को पंजीकृत डाक / हाथ से देकर लिखित सूचना देगा और, जहाँ मूल मुख्तारनामा पंजीकृत था, वहाँ इस रद्दीकरण विलेख को उसी उप-पंजीयक कार्यालय में पंजीकृत कराएगा और संबंधित बैंक / राजस्व कार्यालय / सोसाइटी, यदि कोई हो, को प्रति देगा।\n6. मूल मुख्तारनामा [मुख्तार से वापस ले लिया गया है / मुख्तार के पास रहने पर भी रद्द घोषित किया जाता है]।\n\nसंपत्ति की अनुसूची: [पूरा विवरण: प्लॉट/मकान संख्या, क्षेत्रफल, गाँव/मोहल्ला, तहसील, जिला, सीमाएं पूरब/पश्चिम/उत्तर/दक्षिण, कृषि भूमि हो तो खसरा/खाता संख्या।]\n\nइसके साक्ष्य में मालिक ने ऊपर लिखी तिथि को इस विलेख पर हस्ताक्षर किए।\n\nमालिक / निष्पादक: हस्ताक्षर [__________] नाम [__________]\nगवाह 1: हस्ताक्षर, नाम, पता, मोबाइल [__________]\nगवाह 2: हस्ताक्षर, नाम, पता, मोबाइल [__________]\n\nनोट: जहाँ मूल पंजीकृत मुख्तारनामा पंजीकृत हुआ था वहाँ इस विलेख को पंजीकृत कराएं, संपत्ति सौदे का डर हो तो सार्वजनिक सूचना छपवाएं, और मुख्तार को पंजीकृत डाक से प्रति भेजकर रसीद संभालकर रखें।",
+   "when": {
+    "en": "As soon as trust ends or misuse is feared; do not delay registration and notice.",
+    "hi": "विश्वास खत्म होते ही या दुरुपयोग का डर होते ही; पंजीकरण और नोटिस में देरी न करें।"
+   },
+   "where": {
+    "en": "Sub-Registrar office; copy to attorney, bank and revenue office.",
+    "hi": "उप-पंजीयक कार्यालय; प्रति मुख्तार, बैंक और राजस्व कार्यालय को।"
+   }
+  },
+  {
+   "id": "application-summary-trial-143-ni-act",
+   "category": {
+    "en": "NI Act",
+    "hi": "एनआई अधिनियम"
+   },
+   "title": {
+    "en": "Application for Summary Trial and Day-to-Day Hearing — Sections 143 and 145 NI Act (Cheque case jaldi chalana, 138 case summary trial, Affidavit evidence)",
+    "hi": "संक्षिप्त विचारण और रोज़ सुनवाई का आवेदन — धारा 143 और 145 NI अधिनियम (चेक केस जल्दी चलाना, 138 केस संक्षिप्त विचारण, शपथ पत्र गवाही)"
+   },
+   "use": {
+    "en": "For the complainant in a cheque bounce case where the trial is dragging, to ask the Magistrate for summary trial, evidence on affidavit and day-to-day hearing as the NI Act requires. Also searched as 138 case jaldi khatm karwana, cheque case speedy trial.",
+    "hi": "चेक बाउंस केस के शिकायतकर्ता के लिए जहाँ मुकदमा खिंच रहा हो, मजिस्ट्रेट से संक्षिप्त विचारण, शपथ पत्र पर गवाही और रोज़ सुनवाई माँगने हेतु जैसा NI अधिनियम कहता है। इसे 138 केस जल्दी खत्म करवाना, चेक केस तेज मुकदमा भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE JUDICIAL MAGISTRATE FIRST CLASS / METROPOLITAN MAGISTRATE, [DISTRICT], [STATE]\n\nComplaint Case No. [____] of [YEAR]\nUnder Section 138 of the Negotiable Instruments Act, 1881\n\n[COMPLAINANT NAME], R/o [FULL ADDRESS] ... Complainant\n\nVERSUS\n\n[ACCUSED NAME], R/o [ADDRESS] ... Accused\n\nAPPLICATION UNDER SECTIONS 143 AND 145 OF THE NEGOTIABLE INSTRUMENTS ACT, 1881 FOR SUMMARY TRIAL AND DAY-TO-DAY HEARING\n\nMay it please the Court:\n\n1. That the present complaint under Section 138 NI Act was filed on [DATE] for cheque No. [____] dated [DATE] for Rs. [__________], dishonoured on [DATE] for the reason \"[reason]\". The accused was summoned on [DATE] and notice under Section 251 BNSS was framed on [DATE]. [Adjust to stage.]\n2. That despite the mandate of Section 143 NI Act that the trial shall, as far as practicable, be held day to day and concluded within six months from the date of filing of the complaint, the case has been adjourned on [NUMBER] dates for [reasons] and evidence has not concluded.\n3. That Section 143 NI Act provides for summary trial of Section 138 offences and Section 145 NI Act permits the complainant's evidence to be given on affidavit, which the Court shall read as evidence, subject to cross-examination as ordered.\n4. That the complainant has already filed / is ready to file evidence affidavit with the cheque, return memo, legal notice and postal proof, and undertakes to remain present for cross-examination on the date fixed.\n5. That delay defeats the purpose of the NI Act, which is speedy recovery and credibility of cheques, and causes financial hardship to the complainant.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to:\n(a) try the case summarily under Section 143 NI Act and fix day-to-day / short dates for evidence and arguments;\n(b) take the complainant's evidence on affidavit under Section 145 NI Act and fix a firm date for cross-examination, closing the opportunity if the accused seeks adjournment without sufficient cause;\n(c) endeavour to conclude the trial within the statutory period and pass any other order deemed fit.\n\nPlace: [__________] Date: [__________]\nComplainant\nThrough Counsel [NAME, ENROLMENT NO.]",
+   "filedIn": {
+    "en": "Before the Magistrate trying the Section 138 NI Act complaint",
+    "hi": "धारा 138 NI अधिनियम शिकायत का मुकदमा चलाने वाले मजिस्ट्रेट के समक्ष"
+   },
+   "sections": {
+    "en": "Section 143 NI Act, 1881 — summary trial, day-to-day hearing, endeavour to conclude within 6 months of filing; Section 145 NI Act — complainant evidence on affidavit; Section 144 NI Act — service of summons.",
+    "hi": "धारा 143 NI अधिनियम, 1881 — संक्षिप्त विचारण, रोज़ सुनवाई, दाखिल होने से 6 माह के भीतर पूरा करने का प्रयास; धारा 145 NI अधिनियम — शिकायतकर्ता गवाही शपथ पत्र पर; धारा 144 NI अधिनियम — समन की तामील।"
+   },
+   "jurisdiction": {
+    "en": "Magistrate court where the cheque complaint is pending.",
+    "hi": "जहाँ चेक शिकायत लंबित है वह मजिस्ट्रेट न्यायालय।"
+   },
+   "requirements": {
+    "en": [
+     "Complaint copy with filing date",
+     "Order sheet showing adjournments",
+     "Evidence affidavit ready with cheque, return memo, notice proof"
+    ],
+    "hi": [
+     "दाखिल तिथि सहित शिकायत प्रति",
+     "तारीखें दिखाने वाली आदेश पत्रक",
+     "चेक, वापसी मेमो, नोटिस प्रमाण सहित तैयार गवाही शपथ पत्र"
+    ]
+   },
+   "templateHi": "न्यायिक मजिस्ट्रेट प्रथम श्रेणी / महानगर मजिस्ट्रेट के न्यायालय में, [जिला], [राज्य]\n\nशिकायत केस संख्या [____] सन् [वर्ष]\nपरक्राम्य लिखत अधिनियम, 1881 की धारा 138 के अंतर्गत\n\n[शिकायतकर्ता का नाम], निवासी [पूरा पता] ... शिकायतकर्ता\n\nबनाम\n\n[आरोपी का नाम], निवासी [पता] ... आरोपी\n\nपरक्राम्य लिखत अधिनियम, 1881 की धारा 143 और 145 के अंतर्गत संक्षिप्त विचारण और रोज़ सुनवाई का आवेदन\n\nमाननीय न्यायालय से निवेदन है:\n\n1. धारा 138 NI अधिनियम के अंतर्गत वर्तमान शिकायत दिनांक [तिथि] को चेक संख्या [____] दिनांक [तिथि] रु. [__________] हेतु दाखिल की गई थी, जो दिनांक [तिथि] को \"[कारण]\" कारण से अनादरित हुआ। आरोपी को दिनांक [तिथि] को तलब किया गया और दिनांक [तिथि] को धारा 251 BNSS के अंतर्गत नोटिस तय हुआ। [चरण अनुसार बदलें।]\n2. धारा 143 NI अधिनियम के इस आदेश के बावजूद कि मुकदमा, जहाँ तक संभव हो, रोज़ चले और शिकायत दाखिल होने से छह माह के भीतर पूरा हो, केस [कारणों] से [संख्या] तारीखों पर टला है और गवाही पूरी नहीं हुई है।\n3. धारा 143 NI अधिनियम धारा 138 अपराधों के संक्षिप्त विचारण का प्रावधान करती है और धारा 145 NI अधिनियम शिकायतकर्ता की गवाही शपथ पत्र पर देने की अनुमति देती है, जिसे न्यायालय गवाही के रूप में पढ़ेगा, आदेश अनुसार जिरह के अधीन।\n4. शिकायतकर्ता ने चेक, वापसी मेमो, कानूनी नोटिस और डाक प्रमाण सहित गवाही शपथ पत्र दाखिल कर दिया है / दाखिल करने को तैयार है, और तय तिथि पर जिरह हेतु मौजूद रहने का वचन देता है।\n5. देरी NI अधिनियम के उद्देश्य, अर्थात् तेज वसूली और चेकों की साख, को हराती है और शिकायतकर्ता को आर्थिक कठिनाई देती है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके:\n(क) धारा 143 NI अधिनियम के अंतर्गत केस का संक्षिप्त विचारण करे और गवाही व बहस हेतु रोज़ / छोटी तारीखें तय करे;\n(ख) धारा 145 NI अधिनियम के अंतर्गत शिकायतकर्ता की गवाही शपथ पत्र पर ले और जिरह हेतु पक्की तिथि तय करे, आरोपी बिना पर्याप्त कारण तारीख माँगे तो अवसर बंद करे;\n(ग) वैधानिक अवधि के भीतर मुकदमा पूरा करने का प्रयास करे तथा उचित अन्य आदेश पारित करे।\n\nस्थान: [__________] दिनांक: [__________]\nशिकायतकर्ता\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]",
+   "when": {
+    "en": "When the case is adjourned repeatedly or crosses the six-month period.",
+    "hi": "जब केस बार-बार टले या छह माह की अवधि पार हो जाए।"
+   },
+   "where": {
+    "en": "Magistrate court trying the cheque case.",
+    "hi": "चेक केस चलाने वाला मजिस्ट्रेट न्यायालय।"
    }
   }
  ]
