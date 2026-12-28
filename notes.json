@@ -6261,7 +6261,7 @@
     "en": "Frame of Suit (Order II Rule 1 CPC)",
     "hi": "वाद की रूपरेखा (आदेश II नियम 1 CPC)"
    },
-   "sections": "Order II Rule 1 CPC",
+   "sections": "Order II Rules 1-2 CPC (read with Order I and Section 11 CPC)",
    "cases": "",
    "points": [
     {
@@ -6273,12 +6273,12 @@
      "hi": "इसका उद्देश्य व्यापक न्यायनिर्णय है: एक ही कार्यवाही में पूरा विवाद तय हो जाना चाहिए — निर्णय की अंतिमता, मुकदमों की भरमार की रोकथाम, समय और खर्च की बचत, और दोनों पक्षों के प्रति निष्पक्षता।"
     },
     {
-     "en": "A badly framed suit is the root of repeated litigation: if the plaint leaves out a part of the dispute, the parties end up filing fresh suits on the same issue, and the court cannot give a complete decision.",
-     "hi": "खराब ढंग से तैयार किया गया वाद बार-बार के मुकदमों की जड़ होता है: यदि वादपत्र में विवाद का कोई हिस्सा छूट जाए, तो पक्ष उसी विषय पर नए वाद दायर करते रहते हैं और न्यायालय पूरा निर्णय नहीं दे पाता।"
+     "en": "Rule 1 must be read with Order II Rule 2: every suit shall include the whole of the claim the plaintiff is entitled to make in respect of the cause of action. A portion omitted or relinquished cannot be sued for afterwards, and a relief omitted without the leave of the court cannot be claimed in a later suit (Rule 2(2)-(3)) — bad framing can therefore bar the left-out part forever.",
+     "hi": "नियम 1 को आदेश II नियम 2 के साथ पढ़ना चाहिए: हर वाद में वह पूरा दावा शामिल होगा जो वादी वाद-कारण के संबंध में करने का हकदार है। छोड़ा गया या त्यागा गया हिस्सा बाद में वाद का विषय नहीं बन सकता, और न्यायालय की अनुमति के बिना छोड़ी गई राहत बाद के वाद में नहीं मांगी जा सकती (नियम 2(2)-(3)) — खराब रूपरेखा छूटे हिस्से को हमेशा के लिए रोक सकती है।"
     },
     {
-     "en": "Rule 1 works together with Order I (joinder of parties) and Section 11 (res judicata): Order I brings all the right people into one suit, Rule 1 brings all the subjects of dispute into one suit, and Section 11 then prevents the same matter from being tried again.",
-     "hi": "नियम 1, आदेश I (पक्षों को जोड़ना) और धारा 11 (res judicata — पूर्व न्याय का सिद्धांत) के साथ मिलकर काम करता है: आदेश I सभी सही लोगों को एक वाद में लाता है, नियम 1 विवाद के सभी विषयों को एक वाद में लाता है, और धारा 11 फिर उसी विषय को दोबारा सुनने से रोकती है।"
+     "en": "The three provisions do different work: Order I brings all the right people into one suit, Order II Rule 1 frames the subjects in dispute for a final decision, Order II Rule 2 compels the whole claim on that cause of action, and Section 11 (res judicata) then prevents the same matter from being tried again.",
+     "hi": "तीनों प्रावधान अलग काम करते हैं: आदेश I सभी सही लोगों को एक वाद में लाता है, आदेश II नियम 1 विवाद के विषयों को अंतिम निर्णय के लिए तैयार करता है, आदेश II नियम 2 उस वाद-कारण पर पूरा दावा शामिल करने को बाध्य करता है, और धारा 11 (res judicata — पूर्व न्याय) फिर उसी विषय को दोबारा सुनने से रोकती है।"
     },
     {
      "en": "Example: a suit over a property should cover title, possession and mesne profits together in one proceeding, instead of three separate suits — one for title, one for possession and one for mesne profits.",
@@ -6299,7 +6299,7 @@
     "en": "Joinder of Causes of Action (Order II Rule 3 CPC)",
     "hi": "वाद-कारणों का संयोजन (आदेश II नियम 3 CPC)"
    },
-   "sections": "Order II Rule 3 CPC",
+   "sections": "Order II Rules 3-7 CPC",
    "cases": "",
    "points": [
     {
@@ -6311,8 +6311,8 @@
      "hi": "नियम 3(2) व्यावहारिक कुंजी है: जब वाद-कारण एक साथ जोड़े जाते हैं, तो न्यायालय का क्षेत्राधिकार वाद दायर करने की तारीख पर सभी विषय-वस्तुओं के कुल मूल्य (aggregate value) पर निर्भर करता है — सभी मूल्य जोड़े जाते हैं।"
     },
     {
-     "en": "Four conditions: (1) there must be multiple causes of action; (2) they must be against the same defendant, or the same defendants jointly; (3) if there are several plaintiffs, they must be jointly interested in the causes; and (4) there must be no express bar under law.",
-     "hi": "चार शर्तें: (1) कई वाद-कारण होने चाहिए; (2) वे एक ही प्रतिवादी, या एक ही प्रतिवादियों के खिलाफ होने चाहिए; (3) यदि कई वादी हों, तो उन्हें उन वाद-कारणों में संयुक्त रूप से हितबद्ध होना चाहिए; और (4) कानून में कोई स्पष्ट रोक नहीं होनी चाहिए।"
+     "en": "Conditions under Rule 3(1): (1) several causes of action; (2) against the same defendant, or the same defendants jointly; (3) several plaintiffs must be jointly interested in the causes against that defendant/those defendants; and (4) the opening words 'save as otherwise provided' — Rules 4 and 5 below still apply. Note: unlike Order I Rules 1 and 3 (joinder of parties), Rule 3 does NOT require the causes to arise from the same transaction.",
+     "hi": "नियम 3(1) की शर्तें: (1) कई वाद-कारण; (2) एक ही प्रतिवादी, या एक ही प्रतिवादियों के खिलाफ संयुक्त रूप से; (3) कई वादी हों तो उस प्रतिवादी/उन प्रतिवादियों के खिलाफ वाद-कारणों में संयुक्त रूप से हितबद्ध हों; और (4) शुरुआती शब्द 'save as otherwise provided' — नीचे के नियम 4 और 5 फिर भी लागू होंगे। ध्यान दें: आदेश I नियम 1 और 3 (पक्षों का संयोजन) से अलग, नियम 3 में यह जरूरी नहीं कि वाद-कारण एक ही संव्यवहार से उत्पन्न हों।"
     },
     {
      "en": "The visual logic is simple: Cause of Action 1 + Cause of Action 2 + Cause of Action 3, all against the same defendant, equals one suit. The common thread is the same defendant.",
@@ -6323,12 +6323,12 @@
      "hi": "अनुमत: एक ही किरायेदार के खिलाफ किराये की वसूली + मध्यवर्ती लाभ; एक ही पक्ष से अनुबंध भंग + हर्जाने का दावा; एक ही खरीदार से कई बकाया चालान — ये सब एक ही वाद में जोड़े जा सकते हैं।"
     },
     {
-     "en": "Not allowed: causes of action against different defendants; claims that do not arise from the same transaction or series of transactions; and any joinder that the law specially prohibits.",
-     "hi": "अनुमत नहीं: अलग-अलग प्रतिवादियों के खिलाफ वाद-कारण; ऐसे दावे जो एक ही संव्यवहार या संव्यवहारों की श्रृंखला से उत्पन्न न हों; और कोई भी संयोजन जिसे कानून विशेष रूप से प्रतिबंधित करता हो।"
+     "en": "Limits: Rule 4 — with a suit for recovery of immovable property, no other cause can be joined without the court's leave except (a) mesne profits/arrears of rent, (b) damages for breach of the contract under which the property is held, and (c) claims based on the same cause of action (foreclosure/redemption possession excepted). Rule 5 — claims by/against an executor, administrator or heir as such cannot be joined with personal claims unless they arise with reference to the estate or joint liability with the deceased. Rule 6 — if joinder may embarrass or delay the trial, the court may order separate trials. Rule 7 — a misjoinder objection not taken at the earliest opportunity (at/before settlement of issues) is deemed waived.",
+     "hi": "सीमाएं: नियम 4 — अचल संपत्ति की वसूली के वाद के साथ न्यायालय की अनुमति के बिना कोई अन्य वाद-कारण नहीं जोड़ा जा सकता, सिवाय (a) मध्यवर्ती लाभ/बकाया किराया, (b) उस अनुबंध के भंग का हर्जाना जिसके तहत संपत्ति धारित है, और (c) एक ही वाद-कारण पर आधारित दावे (बंधक-मोचन/पुरोबंध में कब्जा अपवाद है)। नियम 5 — निष्पादक, प्रशासक या वारिस के रूप में दावे व्यक्तिगत दावों के साथ नहीं जोड़े जा सकते, जब तक वे संपदा के संदर्भ में न उठें या मृतक के साथ संयुक्त दायित्व के न हों। नियम 6 — संयोजन से विचारण में उलझन या देरी हो तो न्यायालय अलग-अलग विचारण का आदेश दे सकता है। नियम 7 — कुसंयोजन की आपत्ति सबसे पहले अवसर पर (विवाद्यक तय होने पर/उससे पहले) न उठाई जाए तो वह त्यागी हुई मानी जाएगी।"
     },
     {
-     "en": "One-line revision: multiple causes of action against the same defendant(s) can be joined in one suit, and jurisdiction is fixed by the aggregate value of all the causes.",
-     "hi": "एक पंक्ति में दोहराव: एक ही प्रतिवादी(यों) के खिलाफ कई वाद-कारण एक ही वाद में जोड़े जा सकते हैं, और क्षेत्राधिकार सभी वाद-कारणों के कुल मूल्य से तय होता है।"
+     "en": "One-line revision: several causes of action against the same defendant(s) jointly can be joined in one suit (no same-transaction condition), jurisdiction follows the aggregate value, Rules 4-5 restrict special cases, Rule 6 allows separate trials, and Rule 7 deems a late misjoinder objection waived.",
+     "hi": "एक पंक्ति में दोहराव: एक ही प्रतिवादी(यों) के खिलाफ संयुक्त रूप से कई वाद-कारण एक ही वाद में जोड़े जा सकते हैं (एक ही संव्यवहार की शर्त नहीं), क्षेत्राधिकार कुल मूल्य से तय होता है, नियम 4-5 विशेष मामलों को सीमित करते हैं, नियम 6 अलग विचारण की अनुमति देता है, और नियम 7 देर से उठाई कुसंयोजन आपत्ति को त्यागा हुआ मानता है।"
     }
    ]
   },
@@ -6337,12 +6337,12 @@
     "en": "Duty of Person Serving Summons (Order V Rule 29 CPC)",
     "hi": "सम्मन तामील करने वाले व्यक्ति का कर्तव्य (आदेश V नियम 29 CPC)"
    },
-   "sections": "Order V Rule 29 CPC",
+   "sections": "Order V Rule 29 CPC (read with Rules 24, 27 and 28)",
    "cases": "",
    "points": [
     {
-     "en": "Order V Rule 29 puts a legal duty on the person to whom the summons is delivered or sent for service: he must serve the summons on the defendant if it is possible to do so.",
-     "hi": "आदेश V नियम 29 उस व्यक्ति पर कानूनी कर्तव्य डालता है जिसे सम्मन तामील के लिए दिया या भेजा गया है: यदि संभव हो तो उसे सम्मन प्रतिवादी पर तामील करना ही होगा।"
+     "en": "Order V Rule 29 applies only where a summons is delivered or sent to a person for service under Rule 24, Rule 27 or Rule 28. That person is bound to serve it if possible — it is a legal duty, not a favour.",
+     "hi": "आदेश V नियम 29 केवल वहाँ लागू होता है जहाँ सम्मन नियम 24, नियम 27 या नियम 28 के तहत किसी व्यक्ति को तामील के लिए दिया या भेजा गया हो। वह व्यक्ति यदि संभव हो तो उसे तामील करने को बाध्य है — यह कानूनी कर्तव्य है, एहसान नहीं।"
     },
     {
      "en": "If he serves the summons, he must obtain the defendant’s written acknowledgment and return the summons to the court under his signature — and that signature is treated as evidence of service.",
@@ -6361,8 +6361,8 @@
      "hi": "दो परिणाम याद रखें, क्योंकि परीक्षक यही अंतर पूछते हैं: तामील होने पर पावती + हस्ताक्षर (तामील का साक्ष्य); तामील न होने पर कारण + उठाए गए कदमों का विवरण (तामील न होने का साक्ष्य)।"
     },
     {
-     "en": "Rule 29 applies where the summons is delivered or sent to a person for service under Rules 24, 27 or 28 — for example, where the court sends the summons to be served by a person other than the court’s own process server.",
-     "hi": "नियम 29 वहाँ लागू होता है जहाँ सम्मन नियम 24, 27 या 28 के तहत किसी व्यक्ति को तामील के लिए दिया या भेजा गया हो — उदाहरण के लिए, जहाँ न्यायालय सम्मन न्यायालय के अपने तामीलकर्ता के बजाय किसी अन्य व्यक्ति से तामील करवाता है।"
+     "en": "Who are these persons? Rule 24 — the officer in charge of the prison, where the defendant is confined in prison; Rule 27 — the head of the office, where the defendant is a civil public officer or an employee of a railway company/local authority and the court finds that method most convenient; Rule 28 — the commanding officer, where the defendant is a soldier, sailor or airman. Rule 29 does not govern the court's ordinary process server.",
+     "hi": "ये व्यक्ति कौन हैं? नियम 24 — कारागार का प्रभारी अधिकारी, जहाँ प्रतिवादी कारागार में बंद हो; नियम 27 — कार्यालय का प्रमुख, जहाँ प्रतिवादी सिविल लोक अधिकारी या रेलवे कंपनी/स्थानीय प्राधिकरण का कर्मचारी हो और न्यायालय को यह तरीका सबसे सुविधाजनक लगे; नियम 28 — कमांडिंग अधिकारी, जहाँ प्रतिवादी सैनिक, नाविक या वायु-सैनिक हो। नियम 29 न्यायालय के सामान्य तामीलकर्ता पर लागू नहीं होता।"
     },
     {
      "en": "One-line revision: the person must serve the summons if possible and return it with acknowledgment as evidence of service; if not possible, return it with a full statement as evidence of non-service. Duty + Accountability = Effective Service of Summons.",
