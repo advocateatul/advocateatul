@@ -844,7 +844,7 @@
     .cf-error { color: #1e1e1e; font-weight: 700; margin: 14px 0 0; }
     .cf-result { margin-top: 20px; }
     .cf-result h4, .cf-other h4 { font-size: .95rem; margin: 0 0 10px; }
-    .cf-echo { margin: 0 0 12px; font-size: .9rem; }
+    .cf-echo { margin: 0 0 12px; font-size: .9rem; color: var(--ink); font-weight: 600; }
     .cf-table { width: 100%; border-collapse: collapse; font-size: .88rem; }
     .cf-table th, .cf-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(0,0,0,.12); }
     .cf-table th { font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: rgba(0,0,0,.55); }
@@ -2158,10 +2158,10 @@ html[data-theme="dark"] .auth-btn:hover{background:#f9fcff}
         <div class="hub-panel" id="hubPanel-compare" role="tabpanel" hidden>
           <div class="cmp-lang" role="group" aria-label="Language">
             <button type="button" data-cmp-lang="en">EN</button>
-            <button type="button" data-cmp-lang="hi">\u0939\u093f\u0902</button>
+            <button type="button" data-cmp-lang="hi">हिं</button>
           </div>
           <div class="section-search" role="search">
-            <input type="search" id="compareSearch" placeholder="Search section number or topic\u2026" aria-label="Search old and new law comparison" autocomplete="off" />
+            <input type="search" id="compareSearch" placeholder="Search section number or topic…" aria-label="Search old and new law comparison" autocomplete="off" />
           </div>
           <div class="cmp-notes" id="compareNotes"></div>
           <div id="compareTables"></div>
@@ -5710,7 +5710,7 @@ function cfBiharFee(v) {
         if (d < 1) d = 1;
         var max = 0;
         for (var k in dailyWords) { var n = parseInt(k, 10); if (n > max) max = n; }
-        if (d > max) d = max;
+        if (max > 0 && d > max) d = ((d - 1) % max) + 1; /* sets cycle for revision, never stale */
         return d;
       }
       function renderDailyWords() {
@@ -5719,7 +5719,7 @@ function cfBiharFee(v) {
         var day = dailyWordsDay();
         var set = dailyWords[day] || [];
         var dateStr = "";
-        try { var dt = new Date(DAILY_WORDS_START.getTime() + (day - 1) * 86400000); dateStr = dt.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
+        try { dateStr = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
         box.textContent = "";
         var head = document.createElement("div");
         head.className = "vocab-head";
