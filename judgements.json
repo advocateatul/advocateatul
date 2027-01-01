@@ -2537,15 +2537,17 @@
    },
    "year": 2003,
    "summary": {
-    "en": "Struck down Section 118 of the Indian Succession Act as discriminatory against Christians in making religious and charitable bequests.",
-    "hi": "न्यायालय ने भारतीय उत्तराधिकार अधिनियम की धारा 118 को रद्द कर दिया, क्योंकि यह ईसाइयों के धार्मिक और परोपकारी वसीयतें बनाने के अधिकार के साथ भेदभाव करती थी। कहा गया कि धर्म के आधार पर वसीयत के अधिकार में अंतर करना समानता के अधिकार का उल्लंघन है। इससे ईसाई नागरिकों को अपनी संपत्ति धार्मिक कार्यों के लिए देने की पूर्ण स्वतंत्रता मिली।"
+    "en": "Struck down Sec 118, Indian Succession Act, 1925. It barred a Christian who had a nephew, niece or nearer relative from bequeathing property for religious or charitable use unless the will was made at least 12 months before death, deposited within 6 months and left in deposit till death — a burden no other community bore. Held arbitrary and violative of Articles 14, 15, 25 and 26.",
+    "hi": "भारतीय उत्तराधिकार अधिनियम, 1925 की धारा 118 रद्द कर दी गई। इसके तहत जिस ईसाई के भतीजा/भतीजी या उससे नज़दीक रिश्तेदार हो, वह धार्मिक या परोपकारी काम के लिए संपत्ति तभी दे सकता था जब वसीयत मौत से कम से कम 12 महीने पहले बनी हो, 6 महीने में जमा हो और मौत तक जमा रहे — ये बोझ किसी और समुदाय पर नहीं था। न्यायालय ने इसे मनमाना और अनुच्छेद 14, 15, 25 व 26 के खिलाफ कहा।"
    },
    "pdfUrl": "https://indiankanoon.org/doc/122853559/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "जॉन वल्लमट्टम बनाम भारत संघ",
    "sections": [
     "ART 14",
+    "ART 15",
     "ART 25",
+    "ART 26",
     "SEC 118"
    ]
   },
@@ -2558,14 +2560,15 @@
    },
    "year": 2003,
    "summary": {
-    "en": "Expanded \"public policy of India\" under Section 34 to include patent illegality, so an award violating statutory provisions or the terms of the contract could be set aside.",
-    "hi": "न्यायालय ने धारा 34 के तहत \"भारत की लोक नीति\" का अर्थ विस्तारित किया और इसमें स्पष्ट अवैधता (पेटेंट इलीगैलिटी) को शामिल किया। अब कानून या अनुबंध का उल्लंघन करने वाला मध्यस्थ निर्णय रद्द किया जा सकता है।"
+    "en": "Under Sec 34(2)(b)(ii), Arbitration and Conciliation Act, 1996, the Court read 'public policy of India' widely: an award against the fundamental policy of Indian law, the interest of India, justice or morality, or patently illegal — illegality going to the root, e.g. against the statute or the contract terms — could be set aside; the liquidated-damages award was set aside. Note: since the 2015 amendment, patent illegality is a separate ground in Sec 34(2A), only for arbitrations other than international commercial arbitrations, and an award is not set aside merely for erroneous application of law or reappreciation of evidence.",
+    "hi": "मध्यस्थता और सुलह अधिनियम, 1996 की धारा 34(2)(b)(ii) में न्यायालय ने 'भारत की लोक नीति' का अर्थ बड़ा किया — जो निर्णय भारतीय कानून की मूल नीति, भारत के हित, न्याय या नैतिकता के खिलाफ हो, या स्पष्ट रूप से अवैध हो (अवैधता जड़ तक जाए, जैसे कानून या अनुबंध की शर्तों के खिलाफ), वह रद्द हो सकता है; इस केस में परिसमाप्त क्षति वाला निर्णय रद्द हुआ। ध्यान दें: 2015 के संशोधन के बाद स्पष्ट अवैधता धारा 34(2A) में अलग आधार है, सिर्फ अंतरराष्ट्रीय वाणिज्यिक मध्यस्थता से अलग मामलों में, और सिर्फ कानून गलत लगाने या साक्ष्य दोबारा तौलने पर निर्णय रद्द नहीं होगा।"
    },
-   "pdfUrl": "https://indiankanoon.org/search/?formInput=ONGC+Saw+Pipes",
+   "pdfUrl": "https://indiankanoon.org/doc/919241/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "ओएनजीसी लिमिटेड बनाम सॉ पाइप्स लिमिटेड",
    "sections": [
-    "SEC 34"
+    "SEC 34",
+    "SEC 74"
    ]
   },
   {

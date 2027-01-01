@@ -6773,24 +6773,24 @@
    "cases": "Anvar P.V. v. P.K. Basheer; Arjun Panditrao Khotkar",
    "points": [
     {
-     "en": "Under BSA, an electronic record is primary evidence (Sec 62) — a CCTV clip or email doesn't sit second anymore. Under the old IEA it was secondary and needed the 65B certificate process to even get in.",
-     "hi": "BSA में इलेक्ट्रॉनिक रिकॉर्ड अब प्राथमिक साक्ष्य है (धारा 62) — CCTV वीडियो या ईमेल अब दूसरे दर्जे का सबूत नहीं रहा। पुरानी IEA में ये द्वितीयक था और 65B प्रमाणपत्र की प्रक्रिया से ही अंदर आता था।"
+     "en": "Under BSA Sec 57, an electronic record is primary evidence only in the situations in Explanations 4–7 (e.g. produced from proper custody and not disputed). A copy or printout is proved under Sec 63 and needs the Sec 63 certificate — just as a copy needed the Sec 65B certificate under the old IEA, while the original device never did.",
+     "hi": "BSA की धारा 57 में इलेक्ट्रॉनिक रिकॉर्ड सिर्फ स्पष्टीकरण 4–7 वाली हालतों में प्राथमिक साक्ष्य है (जैसे सही कस्टडी से आया हो और विवाद न हो)। कॉपी या प्रिंटआउट धारा 63 से साबित होता है और उसके लिए धारा 63 का प्रमाणपत्र चाहिए — ठीक वैसे ही जैसे पुरानी IEA में कॉपी के लिए 65B प्रमाणपत्र चाहिए था, असली डिवाइस के लिए नहीं।"
     },
     {
-     "en": "The certificate format is now fixed in the Schedule, and it covers much more than before — mobiles, servers, CCTV, emails, WhatsApp, GPS. So if a question lists a device, chances are the new certificate covers it.",
-     "hi": "प्रमाणपत्र का प्रारूप अब अनुसूची में तय है, और इसका दायरा पहले से बड़ा है — मोबाइल, सर्वर, CCTV, ईमेल, WhatsApp, GPS सब इसमें आते हैं। इसलिए किसी डिवाइस का नाम आए तो समझो नया प्रमाणपत्र उसे कवर करता है।"
+     "en": "The Sec 63(4) certificate now has a fixed format in the Schedule — Part A by the party, Part B by an expert, both stating the hash value. The Schedule lists the source: computer/storage, DVR, mobile, flash drive, CD/DVD, server, cloud or other.",
+     "hi": "धारा 63(4) के प्रमाणपत्र का प्रारूप अब अनुसूची में तय है — भाग A पक्षकार भरेगा, भाग B विशेषज्ञ, दोनों में हैश वैल्यू लिखनी है। अनुसूची में स्रोत की सूची है — कंप्यूटर/स्टोरेज, DVR, मोबाइल, फ्लैश ड्राइव, CD/DVD, सर्वर, क्लाउड या अन्य।"
     },
     {
-     "en": "Oral evidence now includes electronic communication, and the word 'document' expressly includes electronic records. In plain words: a message you speak or type online can count just like a paper document.",
-     "hi": "मौखिक साक्ष्य में अब इलेक्ट्रॉनिक संचार भी शामिल है, और 'दस्तावेज़' की परिभाषा में इलेक्ट्रॉनिक रिकॉर्ड साफ-साफ जुड़ गया है। सीधी बात — ऑनलाइन बोला या टाइप किया गया संदेश भी काग़ज़ के दस्तावेज़ जैसा ही गिना जाएगा।"
+     "en": "Sec 2(1)(e)(i): a witness's statement given electronically is oral evidence. Sec 2(1)(d): 'document' includes electronic and digital records — emails, messages, server logs, locational evidence and voice mail are documents.",
+     "hi": "धारा 2(1)(e)(i): गवाह का इलेक्ट्रॉनिक तरीके से दिया बयान मौखिक साक्ष्य है। धारा 2(1)(d): 'दस्तावेज़' में इलेक्ट्रॉनिक और डिजिटल रिकॉर्ड शामिल हैं — ईमेल, मैसेज, सर्वर लॉग, लोकेशन साक्ष्य और वॉयस मेल दस्तावेज़ हैं।"
     },
     {
-     "en": "A dying declaration can now come through electronic communication too (Sec 26) — a voice note or message before death can qualify. The idea is the same as before, only the medium has caught up with real life.",
-     "hi": "मृत्युकालिक कथन अब इलेक्ट्रॉनिक संचार से भी हो सकता है (धारा 26) — मौत से पहले भेजा गया वॉयस नोट या मैसेज भी इसमें आ सकता है। सोच वही पुरानी है, बस ज़माना बदल गया है तो माध्यम भी बदल गया।"
+     "en": "Sec 26(a) (old IEA 32(1)) makes a dead person's statement about the cause of death, or the circumstances leading to it, relevant — written or verbal. A voice note or message can be such a statement, but it must still be proved as an electronic record.",
+     "hi": "धारा 26(a) (पुरानी IEA 32(1)) में मृत व्यक्ति का अपनी मौत की वजह या उससे जुड़ी बातों पर कथन सुसंगत है — लिखित या मौखिक। वॉयस नोट या मैसेज ऐसा कथन हो सकता है, पर उसे इलेक्ट्रॉनिक रिकॉर्ड के रूप में साबित करना फिर भी पड़ेगा।"
     },
     {
-     "en": "A witness can now be examined over audio-video, and the law says so expressly — remote testimony isn't a workaround anymore, it has proper statutory backing.",
-     "hi": "गवाह की गवाही अब ऑडियो-वीडियो से हो सकती है, और कानून में ये साफ लिखा है — दूर से गवाही देना अब कोई जुगाड़ नहीं, बल्कि पूरी वैधानिक व्यवस्था है।"
+     "en": "A witness can give evidence electronically — BSA Sec 2(1)(e)(i) treats electronically given statements as oral evidence, and BNSS Sec 530 allows examination of witnesses and recording of evidence in electronic mode.",
+     "hi": "गवाह इलेक्ट्रॉनिक तरीके से गवाही दे सकता है — BSA धारा 2(1)(e)(i) में इलेक्ट्रॉनिक बयान मौखिक साक्ष्य है, और BNSS धारा 530 में गवाहों की परीक्षा और साक्ष्य दर्ज करना इलेक्ट्रॉनिक तरीके से हो सकता है।"
     }
    ]
   },
@@ -6799,28 +6799,28 @@
     "en": "New Provisions in BNS — Must Know",
     "hi": "BNS में नए प्रावधान — अवश्य जानें"
    },
-   "sections": "Sec 111, 113, 103(2), 124, 152, 304 BNS",
+   "sections": "Sec 111, 113, 103(2), 124, 69 BNS",
    "cases": "Practical reference",
    "points": [
     {
-     "en": "Sec 111 targets organised crime — a syndicate doing kidnapping, robbery or extortion faces death or life imprisonment, plus a minimum 5 years and ₹5 lakh fine. The key word to spot in a problem is 'syndicate', not a one-off crime.",
-     "hi": "धारा 111 संगठित अपराध पर लगती है — सिंडिकेट बनाकर अपहरण, लूट या उद्दापन करने पर मृत्यु या आजीवन कारावास के साथ कम से कम 5 साल और ₹5 लाख जुर्माना है। सवाल में 'सिंडिकेट' शब्द दिखे तो समझो यही धारा है, कोई अकेला अपराध नहीं।"
+     "en": "Sec 111: continuing unlawful activity (kidnapping, robbery, extortion, cyber-crime etc.) as a member of, or on behalf of, an organised crime syndicate, by violence, threat or other unlawful means for material benefit. If death results: death or life + fine of at least ₹10 lakh. Otherwise: 5 years to life + fine of at least ₹5 lakh. The key word to spot is 'syndicate', not a one-off crime.",
+     "hi": "धारा 111: संगठित अपराध सिंडिकेट के सदस्य के रूप में या उसकी तरफ से, हिंसा, धमकी या अन्य गैरकानूनी तरीके से, फायदे के लिए लगातार गैरकानूनी काम (अपहरण, लूट, उद्दापन, साइबर अपराध आदि)। मौत हो जाए तो मृत्यु या आजीवन + कम से कम ₹10 लाख जुर्माना। बाकी हालत में 5 साल से आजीवन तक + कम से कम ₹5 लाख जुर्माना। पहचान वाला शब्द है 'सिंडिकेट', अकेला अपराध नहीं।"
     },
     {
-     "en": "Sec 113 gives terrorism a full definition in BNS itself — threats to the country's unity, using bombs, even cyber means. Punishment is death or life, plus property forfeiture, so the law hits both the person and the money behind the act.",
-     "hi": "धारा 113 में आतंकवादी कृत्य की पूरी परिभाषा BNS में ही दी गई है — देश की एकता को खतरा, बम का इस्तेमाल, साइबर तरीका भी। सज़ा मृत्यु या आजीवन है, साथ में संपत्ति ज़ब्त भी, यानी कानून आदमी पर भी और उसके पीछे के पैसे पर भी वार करता है।"
+     "en": "Sec 113 defines terrorist act in BNS itself — acts meant to threaten India's unity, integrity, sovereignty, security or economic security, or to strike terror, by bombs, firearms, hazardous substances or any other means. Death resulting: death or life + fine. Otherwise: 5 years to life + fine. An officer not below SP decides whether the case goes under BNS 113 or UAPA.",
+     "hi": "धारा 113 में आतंकवादी कृत्य की परिभाषा BNS में ही है — भारत की एकता, अखंडता, संप्रभुता, सुरक्षा या आर्थिक सुरक्षा को खतरा पहुँचाने, या आतंक फैलाने के इरादे से बम, हथियार, खतरनाक पदार्थ या किसी अन्य तरीके से किया काम। मौत हो तो मृत्यु या आजीवन + जुर्माना। बाकी हालत में 5 साल से आजीवन + जुर्माना। केस BNS 113 में होगा या UAPA में, ये SP रैंक का अधिकारी तय करेगा।"
     },
     {
-     "en": "Sec 103(2) is for mob lynching — when 5 or more people together kill someone on caste or community grounds, it's death or life imprisonment. The number 5 and the group motive are the two things to remember.",
-     "hi": "धारा 103(2) भीड़ हत्या के लिए है — जब 5 या ज़्यादा लोग मिलकर जाति या समुदाय के आधार पर किसी की हत्या करें, तो सज़ा मृत्यु या आजीवन कारावास है। दो बातें याद रखो — संख्या 5 और समूह का मकसद।"
+     "en": "Sec 103(2): when 5 or more persons acting together commit murder on the ground of race, caste or community, sex, place of birth, language, personal belief or a similar ground, every member gets death or life imprisonment + fine. The number 5 and the group motive are the two things to remember.",
+     "hi": "धारा 103(2): जब 5 या ज़्यादा लोग मिलकर नस्ल, जाति या समुदाय, लिंग, जन्म स्थान, भाषा, निजी विश्वास या ऐसे ही किसी आधार पर हत्या करें, तो हर सदस्य को मृत्यु या आजीवन कारावास + जुर्माना होगा। संख्या 5 और समूह का आधार — ये दो बातें याद रखो।"
     },
     {
-     "en": "Acid attack finally has its own dedicated punishment under Sec 124 — 10 years to life, plus a fine meant for the victim's medical costs. That fine part matters: it's not just punishment, it's meant to help the victim heal.",
-     "hi": "एसिड हमले के लिए अब धारा 124 में अलग सज़ा है — 10 साल से आजीवन तक, और पीड़ित के इलाज के खर्च के लिए जुर्माना भी। जुर्माने वाली बात खास है — ये सिर्फ सज़ा नहीं, पीड़ित के इलाज में मदद के लिए है।"
+     "en": "Sec 124 joins the old IPC 326A/326B in one section. Grievous hurt by acid: 10 years to life + fine, and the fine must meet the victim's medical expenses and is paid to the victim. Throwing or attempting to throw acid: 5 to 7 years + fine.",
+     "hi": "धारा 124 में पुरानी IPC 326A/326B एक ही धारा में आ गई हैं। एसिड से गंभीर चोट: 10 साल से आजीवन + जुर्माना, और जुर्माना पीड़ित के इलाज के खर्च के बराबर होकर पीड़ित को ही दिया जाएगा। एसिड फेंकना या फेंकने की कोशिश: 5 से 7 साल + जुर्माना।"
     },
     {
-     "en": "Sec 69 is a brand-new separate offence: sexual intercourse on a false promise of marriage can get up to 10 years. Don't mix it up with general rape provisions — this one is specifically about the false promise of marriage.",
-     "hi": "धारा 69 एकदम नया अलग अपराध है — शादी के झूठे वादे पर यौन संबंध बनाने पर 10 साल तक की सज़ा हो सकती है। इसे बलात्कार की आम धाराओं से मत मिलाना — ये खास तौर पर शादी के झूठे वादे वाले मामलों के लिए है।"
+     "en": "Sec 69 is a new, separate offence: sexual intercourse by deceitful means — including a promise to marry made without intending to keep it, false promise of employment/promotion, inducement, or marrying by suppressing identity — where it does not amount to rape: up to 10 years + fine.",
+     "hi": "धारा 69 एक नया अलग अपराध है — धोखे से यौन संबंध, जिसमें बिना इरादे शादी का वादा, नौकरी/पदोन्नति का झूठा वादा, लालच देना, या पहचान छिपाकर शादी करना शामिल है — जब ये बलात्कार न बनता हो: 10 साल तक + जुर्माना।"
     }
    ]
   },
@@ -6829,20 +6829,20 @@
     "en": "New Provisions in BNSS — Must Know",
     "hi": "BNSS में नए प्रावधान — अवश्य जानें"
    },
-   "sections": "Sec 173, 193(9), 335, 396, 530 BNSS",
+   "sections": "Sec 173, 193(9), 356, 530, 360, 404 BNSS",
    "cases": "Practical reference",
    "points": [
     {
-     "en": "e-FIR (Sec 173) means you can register a complaint electronically, and Zero FIR means any police station must take it, even if the crime happened elsewhere. Both are victim-friendly — the victim shouldn't have to run station to station.",
-     "hi": "e-FIR (धारा 173) का मतलब है शिकायत ऑनलाइन भी दर्ज हो सकती है, और जीरो FIR का मतलब है कोई भी थाना शिकायत लेगा, चाहे अपराध कहीं और हुआ हो। दोनों पीड़ित के लिए हैं — पीड़ित को थाने-थाने भटकना न पड़े, यही सोच है।"
+     "en": "Sec 173(1): information of a cognizable offence can be given at any police station, whatever the area (Zero FIR), orally or by electronic communication (e-FIR) — but the electronic information is taken on record only when signed within 3 days. The victim shouldn't have to run station to station.",
+     "hi": "धारा 173(1): संज्ञेय अपराध की सूचना किसी भी थाने में दी जा सकती है, इलाका चाहे कोई भी हो (जीरो FIR), मुँह से या इलेक्ट्रॉनिक तरीके से (e-FIR) — पर इलेक्ट्रॉनिक सूचना तभी दर्ज होगी जब 3 दिन के अंदर उस पर दस्तखत हो जाएँ। पीड़ित को थाने-थाने नहीं भागना चाहिए।"
     },
     {
-     "en": "Sec 193(9) lets the police investigate further even after the chargesheet, but only with the court's permission — and then a supplementary chargesheet can follow. So a chargesheet is no longer a full stop on investigation.",
-     "hi": "धारा 193(9) के तहत आरोपपत्र के बाद भी आगे जाँच हो सकती है, पर सिर्फ अदालत की अनुमति से — फिर पूरक आरोपपत्र भी आ सकता है। मतलब आरोपपत्र जाँच पर पूर्णविराम नहीं है।"
+     "en": "Sec 193(9): a chargesheet does not stop further investigation — new evidence goes to the Magistrate in a further report. Only further investigation during the trial needs the trial court's permission, and it must finish in 90 days unless the court extends the time.",
+     "hi": "धारा 193(9): आरोपपत्र के बाद भी आगे जाँच नहीं रुकती — नया सबूत पूरक रिपोर्ट से मजिस्ट्रेट के पास जाएगा। अदालत की अनुमति सिर्फ विचारण के दौरान की आगे जाँच के लिए चाहिए, और वो 90 दिन में पूरी होगी, अदालत चाहे तो समय बढ़ा सकती है।"
     },
     {
-     "en": "Sec 356 allows trial in the absence of a proclaimed offender — evidence is recorded and judgment pronounced without him, once 90 days have passed since the charge was framed. But if he appears during the trial, the court may let him examine the evidence recorded in his absence — there is no fresh trial as of right, and his appearance at the end does not stop the judgment.",
-     "hi": "धारा 356 के तहत उद्घोषित अपराधी की गैरमौजूदगी में भी मुकदमा चल सकता है — आरोप तय होने के 90 दिन बाद साक्ष्य दर्ज होगा और फैसला भी सुनाया जाएगा। पर अगर वो विचारण के दौरान हाज़िर हो जाए तो अदालत उसे उसकी गैरमौजूदगी में दर्ज साक्ष्य की जाँच करने दे सकती है — नया मुकदमा अधिकार के रूप में नहीं मिलता, और अंत में हाज़िर होने से फैसला नहीं रुकता।"
+     "en": "Sec 356 allows trial in the absence of a proclaimed offender — evidence is recorded and judgment pronounced without him, once 90 days have passed since the charge was framed. This applies when the proclaimed offender has absconded to evade trial with no immediate prospect of arrest; the court appoints an advocate for him. He can appeal only by presenting himself before the appeal court, and no appeal against conviction lies after 3 years from the judgment. But if he appears during the trial, the court may let him examine the evidence recorded in his absence — there is no fresh trial as of right, and his appearance at the end does not stop the judgment.",
+     "hi": "धारा 356 के तहत उद्घोषित अपराधी की गैरमौजूदगी में भी मुकदमा चल सकता है — आरोप तय होने के 90 दिन बाद साक्ष्य दर्ज होगा और फैसला भी सुनाया जाएगा। पर अगर वो विचारण के दौरान हाज़िर हो जाए तो अदालत उसे उसकी गैरमौजूदगी में दर्ज साक्ष्य की जाँच करने दे सकती है — नया मुकदमा अधिकार के रूप में नहीं मिलता, और अंत में हाज़िर होने से फैसला नहीं रुकता। ये तब है जब उद्घोषित अपराधी विचारण से बचने के लिए फरार हो और पकड़े जाने की तुरंत उम्मीद न हो; अदालत उसके लिए अधिवक्ता भी रखती है। अपील तभी होगी जब वो अपील अदालत के सामने खुद हाज़िर हो, और दोषसिद्धि के खिलाफ अपील फैसले के 3 साल बाद नहीं होगी।"
     },
     {
      "en": "Sec 530 says trials, inquiries and appeals can all happen in electronic mode — video conferencing now has full statutory backing. Think of it as the law finally admitting that a screen can be a courtroom too.",
