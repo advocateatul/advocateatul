@@ -1703,6 +1703,42 @@
       "en": "Short for 'Judicial Magistrate' — a judge of the lower criminal court who tries cases and can grant bail and remand.",
       "hi": "'Judicial Magistrate' का संक्षिप्त रूप — निचली आपराधिक अदालत का न्यायाधीश, जो मामलों की सुनवाई करता है और ज़मानत व रिमांड दे सकता है।"
      }
+    },
+    {
+     "en": "Trial in Absentia",
+     "hi": "अभियुक्त की अनुपस्थिति में विचारण",
+     "example": {
+      "en": "After ninety days from framing of charge, the court began the trial in absentia of the proclaimed offender.",
+      "hi": "आरोप विरचित होने के नब्बे दिन बाद न्यायालय ने घोषित अपराधी का उसकी अनुपस्थिति में विचारण प्रारंभ किया।"
+     },
+     "definition": {
+      "en": "Under Section 356 BNSS, where a proclaimed offender has absconded to evade trial and there is no immediate prospect of arrest, the court may conduct the inquiry, trial and pronounce judgment in his absence, after the prescribed notices and with a State-provided advocate if he has none.",
+      "hi": "भारतीय नागरिक सुरक्षा संहिता की धारा 356 के तहत जहाँ घोषित अपराधी विचारण से बचने के लिए फरार हो गया हो और उसकी गिरफ्तारी की तत्काल संभावना न हो, वहाँ न्यायालय निर्धारित सूचनाओं के बाद तथा उसका अधिवक्ता न होने पर राज्य द्वारा अधिवक्ता उपलब्ध कराकर उसकी अनुपस्थिति में जाँच, विचारण और निर्णय कर सकता है।"
+     }
+    },
+    {
+     "en": "Electronic Summons",
+     "hi": "इलेक्ट्रॉनिक समन",
+     "example": {
+      "en": "The witness received an electronic summons bearing the seal of the court on his mobile phone.",
+      "hi": "साक्षी को उसके मोबाइल फोन पर न्यायालय की मुहर वाला इलेक्ट्रॉनिक समन प्राप्त हुआ।"
+     },
+     "definition": {
+      "en": "A summons issued in encrypted or other electronic form bearing the image of the court's seal or digital signature, and served by electronic communication, as permitted by Sections 63 and 64 BNSS.",
+      "hi": "न्यायालय की मुहर की छवि या डिजिटल हस्ताक्षर वाला, एन्क्रिप्टेड अथवा अन्य इलेक्ट्रॉनिक रूप में जारी और इलेक्ट्रॉनिक संचार द्वारा तामील किया गया समन, जैसा कि भारतीय नागरिक सुरक्षा संहिता की धारा 63 और 64 में अनुमत है।"
+     }
+    },
+    {
+     "en": "Mercy Petition",
+     "hi": "दया याचिका",
+     "example": {
+      "en": "After all appeals were exhausted, a mercy petition was filed under Section 472 BNSS.",
+      "hi": "सभी अपीलें समाप्त होने के बाद भारतीय नागरिक सुरक्षा संहिता की धारा 472 के तहत दया याचिका दायर की गई।"
+     },
+     "definition": {
+      "en": "In a death sentence case, a petition to the Governor or the President seeking pardon, reprieve, respite, remission, suspension or commutation, filed and decided within the time limits and procedure laid down in Section 472 BNSS.",
+      "hi": "मृत्यु दंड के मामले में राज्यपाल या राष्ट्रपति से क्षमा, प्रविलंबन, विराम, परिहार, निलंबन अथवा लघुकरण की माँग करने वाली याचिका, जो भारतीय नागरिक सुरक्षा संहिता की धारा 472 में दी गई समय-सीमा और प्रक्रिया के अनुसार दायर और निर्णीत होती है।"
+     }
     }
    ]
   },
@@ -2595,6 +2631,78 @@
      "definition": {
       "en": "Recruiting, transporting, harbouring or receiving a person by force, fraud or deceit for exploitation; punishable under Section 143 of the BNS.",
       "hi": "शोषण के लिए बल, छल या धोखे से किसी व्यक्ति की भर्ती, परिवहन, शरण या प्राप्ति; बीएनएस की धारा 143 के तहत दंडनीय।"
+     }
+    },
+    {
+     "en": "Section 69 BNS",
+     "hi": "भारतीय न्याय संहिता की धारा 69",
+     "example": {
+      "en": "The complaint alleged a false promise of marriage, so the police registered the case under Section 69 BNS.",
+      "hi": "शिकायत में विवाह का झूठा वादा करने का आरोप था, इसलिए पुलिस ने भारतीय न्याय संहिता की धारा 69 के तहत मामला दर्ज किया।"
+     },
+     "definition": {
+      "en": "Sexual intercourse with a woman obtained by deceitful means, including a promise to marry made without any intention of fulfilling it, where the act does not amount to rape. Punishment extends to ten years' imprisonment with fine.",
+      "hi": "छलपूर्ण साधनों से, जिसमें पूरा करने के इरादे के बिना किया गया विवाह का वादा भी शामिल है, किसी महिला के साथ किया गया संभोग, जहाँ वह कृत्य बलात्कार की श्रेणी में नहीं आता। इसमें दस वर्ष तक का कारावास और जुर्माना हो सकता है।"
+     }
+    },
+    {
+     "en": "Section 152 BNS",
+     "hi": "भारतीय न्याय संहिता की धारा 152",
+     "example": {
+      "en": "The prosecution invoked Section 152 BNS for acts said to endanger the unity and integrity of India.",
+      "hi": "अभियोजन ने भारत की एकता और अखंडता को संकट में डालने वाले कृत्यों के लिए भारतीय न्याय संहिता की धारा 152 का सहारा लिया।"
+     },
+     "definition": {
+      "en": "Acts done purposely or knowingly, by words, signs, electronic communication or otherwise, that excite secession, armed rebellion or subversive activities, or endanger the sovereignty, unity and integrity of India. Punishment is imprisonment for life or up to seven years, with fine.",
+      "hi": "जानबूझकर या जानकारी रखते हुए शब्दों, संकेतों, इलेक्ट्रॉनिक संचार या अन्य माध्यम से किए गए ऐसे कृत्य जो अलगाव, सशस्त्र विद्रोह या विध्वंसक गतिविधियों को भड़काते हैं या भारत की संप्रभुता, एकता और अखंडता को संकट में डालते हैं। इसमें आजीवन कारावास या सात वर्ष तक का कारावास और जुर्माना हो सकता है।"
+     }
+    },
+    {
+     "en": "Section 95 BNS",
+     "hi": "भारतीय न्याय संहिता की धारा 95",
+     "example": {
+      "en": "Using a child to carry stolen goods attracted Section 95 BNS against the adult who engaged him.",
+      "hi": "चोरी का सामान ले जाने के लिए बच्चे का उपयोग करने पर उसे लगाने वाले वयस्क के विरुद्ध भारतीय न्याय संहिता की धारा 95 लागू हुई।"
+     },
+     "definition": {
+      "en": "Hiring, employing or engaging a child to commit an offence, punishable with imprisonment of not less than three years and up to ten years with fine; if the offence is committed, the same punishment as for that offence applies.",
+      "hi": "किसी अपराध को करने के लिए बच्चे को काम पर रखना, नियोजित करना या लगाना, जिसमें कम से कम तीन वर्ष और दस वर्ष तक का कारावास तथा जुर्माना हो सकता है; यदि अपराध हो जाए तो उसी अपराध की सजा भी लागू होती है।"
+     }
+    },
+    {
+     "en": "Section 106 BNS",
+     "hi": "भारतीय न्याय संहिता की धारा 106",
+     "example": {
+      "en": "The driver was chargesheeted under Section 106 BNS for causing death by a rash and negligent act.",
+      "hi": "उतावलेपन और लापरवाही भरे कृत्य से मृत्यु कारित करने पर चालक के विरुद्ध भारतीय न्याय संहिता की धारा 106 के तहत आरोप-पत्र दाखिल किया गया।"
+     },
+     "definition": {
+      "en": "Causing death by a rash or negligent act not amounting to culpable homicide, punishable up to five years with fine, and up to two years for a registered medical practitioner during a medical procedure. The hit-and-run sub-section 106(2) was kept out of the commencement notification.",
+      "hi": "आपराधिक मानव वध की श्रेणी में न आने वाले उतावलेपन या लापरवाही भरे कृत्य से मृत्यु कारित करना, जिसमें पाँच वर्ष तक का कारावास और जुर्माना हो सकता है, तथा चिकित्सा प्रक्रिया के दौरान पंजीकृत चिकित्सक के लिए दो वर्ष तक का कारावास है। टक्कर मारकर भागने वाली उपधारा 106(2) को लागू होने की अधिसूचना से बाहर रखा गया था।"
+     }
+    },
+    {
+     "en": "Section 318 BNS",
+     "hi": "भारतीय न्याय संहिता की धारा 318",
+     "example": {
+      "en": "By a false job promise he induced her to transfer money, a case of cheating under Section 318 BNS.",
+      "hi": "नौकरी के झूठे वादे से उसने उससे धन हस्तांतरित करवाया, जो भारतीय न्याय संहिता की धारा 318 के तहत छल का मामला है।"
+     },
+     "definition": {
+      "en": "Cheating: deceiving a person to dishonestly induce delivery of property or to do or omit an act causing damage or harm. Where property is delivered, punishment extends to seven years with fine under Section 318(4).",
+      "hi": "छल: किसी व्यक्ति को धोखा देकर बेईमानी से संपत्ति दिलवाना या ऐसा कार्य करवाना अथवा न करवाना जिससे क्षति या हानि हो। जहाँ संपत्ति दी जाती है, वहाँ धारा 318(4) के तहत सात वर्ष तक का कारावास और जुर्माना हो सकता है।"
+     }
+    },
+    {
+     "en": "Section 356 BNS",
+     "hi": "भारतीय न्याय संहिता की धारा 356",
+     "example": {
+      "en": "A false imputation published online led to a defamation complaint under Section 356 BNS.",
+      "hi": "इंटरनेट पर प्रकाशित झूठे आरोप के कारण भारतीय न्याय संहिता की धारा 356 के तहत मानहानि की शिकायत हुई।"
+     },
+     "definition": {
+      "en": "Defamation: making or publishing an imputation about a person intending, or knowing or having reason to believe, that it will harm that person's reputation, subject to the exceptions in the section. Punishment is simple imprisonment up to two years, or fine, or both, or community service.",
+      "hi": "मानहानि: किसी व्यक्ति के बारे में ऐसा आरोप लगाना या प्रकाशित करना जिससे उसकी प्रतिष्ठा को हानि पहुँचाने का इरादा हो या ऐसा होने की जानकारी अथवा विश्वास का कारण हो, धारा में दिए गए अपवादों के अधीन। इसमें दो वर्ष तक का साधारण कारावास, या जुर्माना, या दोनों, या सामुदायिक सेवा हो सकती है।"
      }
     }
    ]
@@ -5013,6 +5121,54 @@
       "en": "A formal statement made by a witness on oath in court.",
       "hi": "अदालत में शपथ लेकर गवाह द्वारा दिया गया औपचारिक बयान।"
      }
+    },
+    {
+     "en": "Res Gestae",
+     "hi": "एक ही संव्यवहार का भाग (रेस जेस्टे)",
+     "example": {
+      "en": "Her spontaneous cry at the spot was admitted as res gestae under Section 4 BSA.",
+      "hi": "घटनास्थल पर उसकी सहज चीख भारतीय साक्ष्य अधिनियम की धारा 4 के तहत एक ही संव्यवहार के भाग के रूप में स्वीकार की गई।"
+     },
+     "definition": {
+      "en": "Facts so connected with a fact in issue as to form part of the same transaction are relevant under Section 4 BSA, whether they occurred at the same time and place or at different times and places.",
+      "hi": "विवाद्यक तथ्य से इतने जुड़े तथ्य कि वे एक ही संव्यवहार का भाग बनते हों, भारतीय साक्ष्य अधिनियम की धारा 4 के तहत सुसंगत होते हैं, चाहे वे एक ही समय और स्थान पर हुए हों या भिन्न समय और स्थान पर।"
+     }
+    },
+    {
+     "en": "Section 63 BSA Certificate",
+     "hi": "भारतीय साक्ष्य अधिनियम की धारा 63 का प्रमाण-पत्र",
+     "example": {
+      "en": "The CCTV footage was filed with a Section 63 BSA certificate in the prescribed form.",
+      "hi": "सीसीटीवी फुटेज निर्धारित प्रपत्र में भारतीय साक्ष्य अधिनियम की धारा 63 के प्रमाण-पत्र के साथ दाखिल की गई।"
+     },
+     "definition": {
+      "en": "The certificate required by Section 63 BSA for admitting a computer output or copy of an electronic record, in the form in the Schedule — Part A filled by the party and Part B by an expert — filed each time the record is submitted for admission.",
+      "hi": "इलेक्ट्रॉनिक अभिलेख के कंप्यूटर निर्गम या प्रति को स्वीकार करने के लिए भारतीय साक्ष्य अधिनियम की धारा 63 द्वारा अपेक्षित प्रमाण-पत्र, अनुसूची के प्रपत्र में — भाग क पक्ष द्वारा और भाग ख विशेषज्ञ द्वारा भरा गया — जो अभिलेख को स्वीकार करने हेतु प्रस्तुत करते समय हर बार दाखिल किया जाता है।"
+     }
+    },
+    {
+     "en": "Hash Value",
+     "hi": "हैश मान",
+     "example": {
+      "en": "The hash value of the pen drive matched the value recorded at the time of seizure.",
+      "hi": "पेन ड्राइव का हैश मान जब्ती के समय दर्ज किए गए मान से मेल खाता था।"
+     },
+     "definition": {
+      "en": "A fixed-length digital fingerprint generated from electronic data by a mathematical process; any change in the data changes the hash value, so matching values help show the record has not been altered.",
+      "hi": "गणितीय प्रक्रिया द्वारा इलेक्ट्रॉनिक आँकड़ों से उत्पन्न निश्चित लंबाई की डिजिटल पहचान; आँकड़ों में कोई भी परिवर्तन हैश मान बदल देता है, इसलिए मानों का मेल खाना यह दर्शाने में सहायक होता है कि अभिलेख बदला नहीं गया है।"
+     }
+    },
+    {
+     "en": "Examiner of Electronic Evidence",
+     "hi": "इलेक्ट्रॉनिक साक्ष्य परीक्षक",
+     "example": {
+      "en": "The report of the Examiner of Electronic Evidence was relied upon to prove the call records.",
+      "hi": "कॉल अभिलेखों को सिद्ध करने के लिए इलेक्ट्रॉनिक साक्ष्य परीक्षक की रिपोर्ट का सहारा लिया गया।"
+     },
+     "definition": {
+      "en": "An expert notified for examining electronic evidence, whose opinion is relevant under Section 39(2) BSA and who signs Part B of the Section 63 BSA certificate.",
+      "hi": "इलेक्ट्रॉनिक साक्ष्य की जाँच के लिए अधिसूचित विशेषज्ञ, जिसकी राय भारतीय साक्ष्य अधिनियम की धारा 39(2) के तहत सुसंगत होती है और जो धारा 63 के प्रमाण-पत्र के भाग ख पर हस्ताक्षर करता है।"
+     }
     }
    ]
   },
@@ -6565,6 +6721,42 @@
       "en": "Short for 'Anti-Corruption Bureau' — the state agency that investigates corruption cases against public servants.",
       "hi": "'Anti-Corruption Bureau' का संक्षिप्त रूप — लोक सेवकों के खिलाफ भ्रष्टाचार के मामलों की जाँच करने वाली राज्य एजेंसी।"
      }
+    },
+    {
+     "en": "Audio-Video Recording of Search and Seizure",
+     "hi": "तलाशी और जब्ती की श्रव्य-दृश्य रिकॉर्डिंग",
+     "example": {
+      "en": "The defence asked for the audio-video recording of the search and seizure made under Section 105 BNSS.",
+      "hi": "बचाव पक्ष ने भारतीय नागरिक सुरक्षा संहिता की धारा 105 के तहत की गई तलाशी और जब्ती की श्रव्य-दृश्य रिकॉर्डिंग माँगी।"
+     },
+     "definition": {
+      "en": "Under Section 105 BNSS, the process of search and seizure, including preparation of the seizure list and signing by witnesses, must be recorded through audio-video electronic means, preferably a mobile phone, and forwarded without delay to the Magistrate.",
+      "hi": "भारतीय नागरिक सुरक्षा संहिता की धारा 105 के तहत तलाशी और जब्ती की प्रक्रिया, जिसमें जब्ती सूची बनाना और साक्षियों के हस्ताक्षर भी शामिल हैं, श्रव्य-दृश्य इलेक्ट्रॉनिक माध्यम से, अधिमानतः मोबाइल फोन से, दर्ज की जानी चाहिए और बिना विलंब मजिस्ट्रेट को भेजी जानी चाहिए।"
+     }
+    },
+    {
+     "en": "Forensic Visit to Crime Scene",
+     "hi": "अपराध-स्थल पर फॉरेंसिक विशेषज्ञ का दौरा",
+     "example": {
+      "en": "In the murder case a forensic visit to the crime scene was made under Section 176(3) BNSS.",
+      "hi": "हत्या के मामले में भारतीय नागरिक सुरक्षा संहिता की धारा 176(3) के तहत अपराध-स्थल पर फॉरेंसिक विशेषज्ञ का दौरा हुआ।"
+     },
+     "definition": {
+      "en": "Under Section 176(3) BNSS, for an offence punishable with imprisonment of seven years or more, the officer in charge must cause a forensic expert to visit the crime scene to collect forensic evidence and have the process videographed.",
+      "hi": "भारतीय नागरिक सुरक्षा संहिता की धारा 176(3) के तहत सात वर्ष या उससे अधिक कारावास से दंडनीय अपराध में थाना प्रभारी को फॉरेंसिक साक्ष्य एकत्र करने के लिए फॉरेंसिक विशेषज्ञ को अपराध-स्थल पर भेजना होता है और प्रक्रिया की वीडियोग्राफी करवानी होती है।"
+     }
+    },
+    {
+     "en": "Attachment of Proceeds of Crime",
+     "hi": "अपराध से अर्जित संपत्ति की कुर्की",
+     "example": {
+      "en": "The court attached the bank accounts as proceeds of crime under Section 107 BNSS.",
+      "hi": "न्यायालय ने भारतीय नागरिक सुरक्षा संहिता की धारा 107 के तहत बैंक खातों को अपराध से अर्जित संपत्ति मानकर कुर्क किया।"
+     },
+     "definition": {
+      "en": "Under Section 107 BNSS, where property is believed to be derived directly or indirectly from criminal activity or the proceeds of a crime, the court may order its attachment, forfeiture or restoration to the victim after notice and hearing.",
+      "hi": "भारतीय नागरिक सुरक्षा संहिता की धारा 107 के तहत जहाँ संपत्ति के आपराधिक गतिविधि या अपराध से प्रत्यक्ष अथवा अप्रत्यक्ष रूप से अर्जित होने का विश्वास हो, वहाँ न्यायालय सूचना और सुनवाई के बाद उसकी कुर्की, जब्ती या पीड़ित को वापसी का आदेश दे सकता है।"
+     }
     }
    ]
   },
@@ -6857,6 +7049,18 @@
      "definition": {
       "en": "Short for 'Bail Application' — an application filed in court asking for the release of an accused on bail.",
       "hi": "'Bail Application' का संक्षिप्त रूप — आरोपी को ज़मानत पर रिहा करने के लिए अदालत में दायर किया गया आवेदन।"
+     }
+    },
+    {
+     "en": "Undertrial Release on Bail",
+     "hi": "विचारणाधीन कैदी की जमानत पर रिहाई",
+     "example": {
+      "en": "As a first-time offender who had undergone one-third of the maximum sentence, he sought undertrial release on bail under Section 479 BNSS.",
+      "hi": "प्रथम बार अपराध करने वाले के रूप में अधिकतम सजा का एक-तिहाई भुगत लेने पर उसने भारतीय नागरिक सुरक्षा संहिता की धारा 479 के तहत विचारणाधीन कैदी के रूप में जमानत पर रिहाई माँगी।"
+     },
+     "definition": {
+      "en": "Under Section 479 BNSS, an undertrial who has undergone detention up to one-half of the maximum imprisonment for the offence, and a first-time offender up to one-third, is to be released on bail, subject to the exclusions and conditions in the section.",
+      "hi": "भारतीय नागरिक सुरक्षा संहिता की धारा 479 के तहत जिस विचारणाधीन कैदी ने अपराध के लिए अधिकतम कारावास का आधा, और प्रथम बार अपराध करने वाले ने एक-तिहाई, निरोध भुगत लिया हो, उसे धारा में दिए गए अपवादों और शर्तों के अधीन जमानत पर छोड़ा जाना होता है।"
      }
     }
    ]
@@ -10650,6 +10854,18 @@
       "en": "A machine attached to an electronic voting machine that prints a paper slip showing the vote cast, letting the voter verify it before it drops into a sealed box.",
       "hi": "इलेक्ट्रॉनिक मतदान यंत्र से जुड़ी मशीन जो डाले गए मत की कागज़ी पर्ची छापती है, ताकि मतदाता सीलबंद डिब्बे में गिरने से पहले अपने मत की जाँच कर सके।"
      }
+    },
+    {
+     "en": "Delimitation",
+     "hi": "परिसीमन",
+     "example": {
+      "en": "Delimitation redrew the boundaries of the assembly constituencies in the State.",
+      "hi": "परिसीमन ने राज्य में विधानसभा निर्वाचन-क्षेत्रों की सीमाएँ पुनः निर्धारित कीं।"
+     },
+     "definition": {
+      "en": "The fixing of boundaries of territorial constituencies for elections to Parliament and State Legislatures, carried out by a Delimitation Commission under Articles 82 and 170 of the Constitution and the Delimitation Act.",
+      "hi": "संसद और राज्य विधानमंडलों के निर्वाचनों हेतु प्रादेशिक निर्वाचन-क्षेत्रों की सीमाएँ निर्धारित करना, जो संविधान के अनुच्छेद 82 और 170 तथा परिसीमन अधिनियम के तहत परिसीमन आयोग द्वारा किया जाता है।"
+     }
     }
    ]
   },
@@ -10779,6 +10995,18 @@
      "definition": {
       "en": "A licence granted by the Controller of Patents, after three years of a patent's grant, allowing another person to make and sell the patented product on reasonable terms when the patentee fails to meet public demand.",
       "hi": "पेटेंट स्वीकृति के तीन वर्ष बाद पेटेंट नियंत्रक द्वारा दिया गया लाइसेंस, जिसके तहत पेटेंटधारी द्वारा जनता की माँग पूरी न करने पर कोई अन्य व्यक्ति उचित शर्तों पर पेटेंट-युक्त उत्पाद बना और बेच सकता है।"
+     }
+    },
+    {
+     "en": "Trade Secret",
+     "hi": "व्यापार रहस्य",
+     "example": {
+      "en": "The former employee was restrained from disclosing the company's trade secret recipe.",
+      "hi": "पूर्व कर्मचारी को कंपनी की व्यापार रहस्य वाली विधि का खुलासा करने से रोका गया।"
+     },
+     "definition": {
+      "en": "Confidential business information, such as a formula, process or customer list, that gives a competitive advantage. India has no separate trade secrets statute, so protection is sought through contract, confidentiality and equitable principles.",
+      "hi": "गोपनीय व्यावसायिक जानकारी, जैसे कोई सूत्र, प्रक्रिया या ग्राहक सूची, जो प्रतिस्पर्धात्मक लाभ देती है। भारत में व्यापार रहस्य पर अलग अधिनियम नहीं है, इसलिए संरक्षण अनुबंध, गोपनीयता और साम्य के सिद्धांतों द्वारा माँगा जाता है।"
      }
     }
    ]
