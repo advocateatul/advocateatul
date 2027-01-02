@@ -2580,28 +2580,29 @@
    },
    "year": 2003,
    "summary": {
-    "en": "Held that a writ of certiorari under Article 226 lies against judicial orders of subordinate courts and that Article 227 superintendence is distinct and wider in scope (later overruled in part by Radhey Shyam).",
-    "hi": "न्यायालय ने कहा कि अनुच्छेद 226 के अंतर्गत अधीनस्थ न्यायालयों के न्यायिक आदेशों के विरुद्ध उत्प्रेषण (सर्शियोरारी) रिट दायर की जा सकती है और अनुच्छेद 227 का पर्यवेक्षण क्षेत्र उससे भिन्न और व्यापक है। बाद में राधे श्याम के निर्णय द्वारा इस मत को आंशिक रूप से अभिभावी कर दिया गया।"
+    "en": "Held that orders of civil courts were amenable to certiorari under Article 226 and explained how Article 227 superintendence differs from Article 226. That certiorari view is no longer good law: Radhey Shyam v. Chhabi Nath, (2015) 5 SCC 423 overruled it — judicial orders of a civil court are not amenable to writ jurisdiction under Article 226; the remedy, in exceptional cases, is superintendence under Article 227, to be exercised sparingly.",
+    "hi": "निर्णय में कहा गया था कि दीवानी न्यायालयों के आदेश अनुच्छेद 226 के तहत उत्प्रेषण (सर्शियोरारी) के अधीन हैं और अनुच्छेद 227 का पर्यवेक्षण अनुच्छेद 226 से कैसे भिन्न है, यह समझाया गया। वह उत्प्रेषण वाला मत अब मान्य विधि नहीं है — राधे श्याम बनाम छबी नाथ, (2015) 5 SCC 423 ने उसे अभिभावी कर दिया: दीवानी न्यायालय के न्यायिक आदेश अनुच्छेद 226 की रिट अधिकारिता के अधीन नहीं हैं; उपचार, अपवादात्मक मामलों में, अनुच्छेद 227 के तहत पर्यवेक्षण है, जिसका प्रयोग संयम से होगा।"
    },
-   "pdfUrl": "https://indiankanoon.org/search/?formInput=Surya+Dev+Rai+Ram+Chander+Rai",
+   "pdfUrl": "https://indiankanoon.org/doc/1016548/",
    "sourceName": "Indian Kanoon",
    "caseNameHi": "सूर्य देव राय बनाम राम चंदर राय",
    "sections": [
     "ART 226",
-    "ART 227"
+    "ART 227",
+    "CPC 115"
    ]
   },
   {
    "caseName": "Union of India v. Azadi Bachao Andolan",
-   "citation": "(2004) 1 SCC 1",
+   "citation": "(2004) 10 SCC 1",
    "court": {
     "en": "Supreme Court of India",
     "hi": "भारत का सर्वोच्च न्यायालय"
    },
    "year": 2003,
    "summary": {
-    "en": "Upheld CBDT Circular 789 and the India–Mauritius DTAA, holding that a Mauritius tax residency certificate suffices for treaty benefits and \"treaty shopping\" is not per se illegal.",
-    "hi": "न्यायालय ने सीबीडीटी परिपत्र 789 और भारत-मॉरीशस दोहरे कराधान बचाव करार (डीटीएए) को वैध ठहराया। मॉरीशस का कर निवास प्रमाणपत्र संधि-लाभ हेतु पर्याप्त है और \"ट्रीटी शॉपिंग\" अपने आप में अवैध नहीं है। यह निर्णय अंतरराष्ट्रीय कर नियोजन की वैधता को मान्यता देता है।"
+    "en": "Upheld CBDT Circular No. 789 dated 13 April 2000 and the India–Mauritius DTAA: a Mauritius tax residency certificate is sufficient evidence of residence for treaty benefits, Section 90 gives the treaty effect where it is more beneficial, and \"treaty shopping\" is not per se illegal. Later law limits this: GAAR (Chapter X-A, with Sec. 90(2A)) and the 2016 Protocol changed capital-gains taxation for later investments, so the case does not by itself settle a present-day claim.",
+    "hi": "सीबीडीटी परिपत्र सं. 789 दिनांक 13 अप्रैल 2000 और भारत-मॉरीशस दोहरे कराधान बचाव करार (डीटीएए) को वैध ठहराया — मॉरीशस का कर निवास प्रमाणपत्र संधि-लाभ हेतु निवास का पर्याप्त प्रमाण है, धारा 90 संधि को वहाँ प्रभाव देती है जहाँ वह अधिक लाभकारी हो, और \"ट्रीटी शॉपिंग\" अपने आप में अवैध नहीं है। बाद की विधि इसे सीमित करती है — GAAR (अध्याय X-A, धारा 90(2A) सहित) और 2016 प्रोटोकॉल ने बाद के निवेशों पर पूँजीगत लाभ कर बदल दिया, इसलिए यह निर्णय अकेले आज का दावा तय नहीं करता।"
    },
    "pdfUrl": "https://indiankanoon.org/doc/1960330/",
    "sourceName": "Indian Kanoon",

@@ -7203,24 +7203,24 @@
    "cases": "Practical reference",
    "points": [
     {
-     "en": "Sec 2 widens the basics: 'evidence' now includes electronic records, and 'fact' includes digital statements. If you remember one thing, it's this — digital stuff is no longer an afterthought in the definitions.",
-     "hi": "धारा 2 ने बुनियादी परिभाषाएँ चौड़ी कर दी हैं — 'साक्ष्य' में इलेक्ट्रॉनिक रिकॉर्ड आ गया और 'तथ्य' में डिजिटल कथन। एक बात याद रखो — डिजिटल चीज़ें अब परिभाषा में बाद में जोड़ी गई चीज़ नहीं, बल्कि शुरुआत से ही शामिल हैं।"
+     "en": "Sec 2(1)(e) widens 'evidence': oral evidence includes statements given electronically, and documentary evidence includes electronic and digital records; 'document' in Sec 2(1)(d) likewise includes electronic and digital records. Digital material is inside the definitions from the start, not an afterthought.",
+     "hi": "धारा 2(1)(e) ने 'साक्ष्य' की परिभाषा चौड़ी कर दी है — मौखिक साक्ष्य में इलेक्ट्रॉनिक रूप से दिए गए कथन आते हैं, और दस्तावेज़ी साक्ष्य में इलेक्ट्रॉनिक व डिजिटल रिकॉर्ड। धारा 2(1)(d) में 'दस्तावेज़' में भी इलेक्ट्रॉनिक व डिजिटल रिकॉर्ड शामिल हैं। डिजिटल सामग्री परिभाषा में शुरुआत से है, बाद में जोड़ी गई चीज़ नहीं।"
     },
     {
-     "en": "Sec 26 says a dying declaration can be an electronic communication — a WhatsApp voice note sent before death can qualify. Imagine someone too weak to write but able to record a message: the law now hears that too.",
-     "hi": "धारा 26 कहती है कि मृत्युकालिक कथन इलेक्ट्रॉनिक संचार भी हो सकता है — मौत से पहले भेजा गया WhatsApp वॉयस नोट भी इसमें आ सकता है। सोचो, कोई लिखने लायक न हो पर मैसेज रिकॉर्ड कर सके — कानून अब उसकी बात भी सुनता है।"
+     "en": "Sec 26(a) is the dying-declaration clause: a statement as to the cause of death or the circumstances leading to it is relevant whether or not the maker expected to die. It may be written or verbal — an electronic recording (say a WhatsApp voice note) does not qualify automatically; it must still be proved and authenticated, with the Sec 63 certificate where a copy is produced.",
+     "hi": "धारा 26(a) मृत्युकालिक कथन का प्रावधान है — मृत्यु के कारण या उससे जुड़ी परिस्थितियों पर कथन प्रासंगिक है, चाहे कथनकर्ता को मृत्यु की आशंका रही हो या नहीं। यह लिखित या मौखिक हो सकता है — इलेक्ट्रॉनिक रिकॉर्डिंग (जैसे WhatsApp वॉयस नोट) अपने-आप योग्य नहीं हो जाती; उसे साबित व प्रमाणित करना होगा, और प्रति पेश हो तो धारा 63 का प्रमाणपत्र भी लगेगा।"
     },
     {
-     "en": "Sec 39 expressly brings electronic evidence examiners and forensic data analysts into 'expert opinion'. Earlier you'd argue they fit; now the law names them, so no argument is needed.",
-     "hi": "धारा 39 में 'विशेषज्ञ राय' में इलेक्ट्रॉनिक साक्ष्य परीक्षक और फोरेंसिक डेटा विश्लेषक साफ-साफ शामिल कर दिए गए हैं। पहले ये बहस करनी पड़ती थी कि ये विशेषज्ञ हैं भी या नहीं; अब कानून ने खुद इनका नाम लिख दिया है।"
+     "en": "Sec 39(1) extends expert opinion to foreign law, science, art, 'any other field', handwriting and finger impressions, and Sec 39(2) separately makes the opinion of an Examiner of Electronic Evidence (notified under Sec 79A, IT Act) relevant. A forensic data analyst is not named as such — he counts only if he is specially skilled in that field.",
+     "hi": "धारा 39(1) विशेषज्ञ राय को विदेशी विधि, विज्ञान, कला, 'किसी अन्य क्षेत्र', हस्तलेख और उँगलियों के निशान तक बढ़ाती है, और धारा 39(2) इलेक्ट्रॉनिक साक्ष्य परीक्षक (IT अधिनियम की धारा 79A के तहत अधिसूचित) की राय को अलग से प्रासंगिक बनाती है। फोरेंसिक डेटा विश्लेषक का नाम इस रूप में नहीं है — वह तभी विशेषज्ञ होगा जब उस क्षेत्र में विशेष कुशल हो।"
     },
     {
-     "en": "The Schedule certificate under Sec 63 has a standard format, and the hash value is mandatory. The hash is like a fingerprint of the file — it proves the recording wasn't tampered with later.",
-     "hi": "धारा 63 के तहत अनुसूची प्रमाणपत्र का एक मानक प्रारूप है, और हैश मान देना अनिवार्य है। हैश समझो फाइल की उँगलियों के निशान जैसा है — इससे साबित होता है कि रिकॉर्डिंग से बाद में छेड़छाड़ नहीं हुई।"
+     "en": "The Sec 63(4) certificate must be in the Schedule format — Part A by the party / person in charge of the device, Part B by an expert — and it carries the hash value of the record. The hash is like a fingerprint of the file: it shows the recording produced is the same one that was certified, not a tampered copy.",
+     "hi": "धारा 63(4) का प्रमाणपत्र अनुसूची के प्रारूप में होगा — भाग A पक्षकार / उपकरण के प्रभारी द्वारा, भाग B विशेषज्ञ द्वारा — और उसमें रिकॉर्ड का हैश मान दर्ज होता है। हैश फाइल की उँगलियों के निशान जैसा है — इससे पता चलता है कि पेश रिकॉर्ड वही है जिसका प्रमाणन हुआ था, छेड़छाड़ वाली प्रति नहीं।"
     },
     {
-     "en": "There's a presumption for old electronic records: a 5-year-old record from proper custody is presumed genuine (Sec 93 BSA). Like old paper documents, old digital records that were kept properly get the benefit of the doubt.",
-     "hi": "पुराने इलेक्ट्रॉनिक रिकॉर्ड के लिए एक उपधारणा है — सही अभिरक्षा से आया 5 साल पुराना रिकॉर्ड असली माना जाएगा (धारा 93 BSA)। जैसे पुराने काग़ज़ी दस्तावेज़ों को सही माना जाता है, वैसे ही ठीक से रखे गए पुराने डिजिटल रिकॉर्ड को भी शक का फायदा मिलता है।"
+     "en": "Sec 93 is a narrow presumption, not a blanket genuineness stamp: where an electronic record purporting to be 5 years old is produced from custody the court considers proper, the court may presume the electronic signature on it was affixed by the person named, for the purpose stated. The contents still have to be proved.",
+     "hi": "धारा 93 एक सीमित उपधारणा है, असली होने की पूरी मुहर नहीं — जहाँ 5 साल पुराना बताया गया इलेक्ट्रॉनिक रिकॉर्ड ऐसी अभिरक्षा से पेश हो जिसे न्यायालय उचित माने, वहाँ न्यायालय उपधारणा कर सकता है कि उस पर इलेक्ट्रॉनिक हस्ताक्षर नामित व्यक्ति ने बताए उद्देश्य से लगाया था। विषय-वस्तु फिर भी साबित करनी होगी।"
     }
    ]
   },
@@ -7237,20 +7237,20 @@
      "hi": "अदालत में हमेशा दोनों नंबर लिखो — नई धारा के साथ पुरानी कोष्ठक में, जैसे 'धारा 103 BNS [302 IPC]'। अदालतें अभी बदलाव के दौर में हैं, और ये एक आदत दोनों तरफ की उलझन से बचा लेती है।"
     },
     {
-     "en": "When drafting an FIR, tell your client about the e-FIR and Zero FIR options, and insist on the free copy under Sec 173(2) BNSS. Clients often don't know they can demand that copy for free — you telling them is half the service.",
-     "hi": "FIR लिखते समय मुवक्किल को e-FIR और जीरो FIR का विकल्प ज़रूर बताओ, और धारा 173(2) BNSS के तहत मुफ्त प्रति पर ज़ोर दो। मुवक्किल अक्सर नहीं जानते कि ये प्रति उन्हें मुफ्त मिलनी है — ये बताना ही आधी सेवा है।"
+     "en": "When an FIR is being lodged, tell your client about the options: information of a cognizable offence can be given electronically (to be signed within 3 days, Sec 173(1) BNSS proviso) and at any police station as a Zero FIR, whatever the area. Insist on the free copy of the FIR under Sec 173(2) BNSS — clients often don't know it must be given free.",
+     "hi": "FIR दर्ज होते समय मुवक्किल को विकल्प बताओ — संज्ञेय अपराध की सूचना इलेक्ट्रॉनिक रूप से दी जा सकती है (3 दिन के भीतर हस्ताक्षर करना होगा, धारा 173(1) BNSS का परंतुक) और किसी भी थाने में जीरो FIR के रूप में, क्षेत्र कोई भी हो। धारा 173(2) BNSS के तहत FIR की मुफ्त प्रति पर ज़ोर दो — मुवक्किल अक्सर नहीं जानते कि यह मुफ्त मिलनी है।"
     },
     {
-     "en": "In bail applications, use the 1/3rd rule for first offenders, and cite the Satender Kumar Antil categories for non-arrest. These two citations together make a bail application look prepared, not generic.",
-     "hi": "ज़मानत अर्ज़ी में पहली बार के अपराधियों के लिए 1/3 वाला नियम लगाओ, और गिरफ्तारी न होने के लिए सतेंद्र कुमार अंतिल की श्रेणियाँ उद्धृत करो। ये दो हवाले साथ हों तो अर्ज़ी तैयार लगती है, रटी-रटाई नहीं।"
+     "en": "In bail applications, use the Sec 479 BNSS rule: a first-time offender (never convicted before) who has undergone detention up to one-third of the maximum imprisonment for the offence shall be released on bail — but not where the offence is punishable with death or life imprisonment, and the court can still refuse for recorded reasons after hearing the Public Prosecutor. Cite the Satender Kumar Antil categories against unnecessary arrest alongside it.",
+     "hi": "ज़मानत अर्ज़ी में धारा 479 BNSS का नियम लगाओ — पहली बार का अपराधी (पहले कभी दोषसिद्ध नहीं) जो अपराध की अधिकतम कैद का एक-तिहाई हिस्सा निरुद्ध रह चुका हो, उसे ज़मानत पर छोड़ा जाएगा — पर जहाँ अपराध मृत्यु या आजीवन कारावास से दंडनीय हो वहाँ नहीं, और लोक अभियोजक को सुनकर कारण दर्ज करके न्यायालय फिर भी मना कर सकता है। साथ में अनावश्यक गिरफ्तारी के विरुद्ध सतेंद्र कुमार अंतिल की श्रेणियाँ उद्धृत करो।"
     },
     {
-     "en": "For electronic evidence, get the Sec 63 BSA certificate early — from the device custodian, with the hash — and even if it was missed with the chargesheet, file it at trial. Late is better than never here, because without it the recording may not be read at all.",
-     "hi": "इलेक्ट्रॉनिक साक्ष्य के लिए धारा 63 BSA का प्रमाणपत्र जल्दी ले लो — उपकरण के प्रभारी से, हैश के साथ — और अगर आरोपपत्र के साथ छूट गया हो तो विचारण में दाखिल कर दो। यहाँ देर से देना भी न देने से बेहतर है, क्योंकि इसके बिना रिकॉर्डिंग पढ़ी ही नहीं जा सकती।"
+     "en": "For electronic evidence, get the Sec 63 BSA certificate early — from the device custodian, with the hash. If it was missed with the chargesheet, do not assume it can simply be filed at trial: apply to the court at the earliest stage and file it before the trial concludes, showing why it could not be filed earlier; the court decides. Without it, the copy may not be read at all.",
+     "hi": "इलेक्ट्रॉनिक साक्ष्य के लिए धारा 63 BSA का प्रमाणपत्र जल्दी ले लो — उपकरण के प्रभारी से, हैश के साथ। अगर आरोपपत्र के साथ छूट गया हो तो यह मत मानो कि विचारण में बस दाखिल कर दोगे — सबसे शुरुआती चरण में न्यायालय में आवेदन करो और विचारण समाप्त होने से पहले दाखिल करो, यह दिखाकर कि पहले क्यों नहीं दाखिल हो सका; निर्णय न्यायालय का होगा। इसके बिना प्रति पढ़ी ही नहीं जा सकती।"
     },
     {
-     "en": "File a Sec 396 victim compensation application with every injury or death case — the DLSA route works even without a conviction. Many lawyers forget this, but for the victim's family it's often the most useful step.",
-     "hi": "हर चोट या मौत वाले मामले में धारा 396 का पीड़ित प्रतिकर आवेदन ज़रूर लगाओ — DLSA का रास्ता दोषसिद्धि के बिना भी चलता है। कई वकील इसे भूल जाते हैं, पर पीड़ित के परिवार के लिए यही सबसे काम की चीज़ होती है।"
+     "en": "Do not forget victim compensation under Sec 396 BNSS, but use the right route: the trial court may recommend compensation to the District/State Legal Services Authority, and the victim (or dependants) can apply to the DLSA/SLSA where the offender is not traced or no trial takes place, or after acquittal/discharge if the victim needs rehabilitation. It works under the State scheme — check eligibility and interim-relief provisions instead of filing it blindly in every case.",
+     "hi": "धारा 396 BNSS के तहत पीड़ित प्रतिकर मत भूलो, पर सही रास्ता अपनाओ — विचारण न्यायालय जिला/राज्य विधिक सेवा प्राधिकरण को प्रतिकर की सिफारिश कर सकता है, और पीड़ित (या आश्रित) DLSA/SLSA में आवेदन कर सकते हैं जहाँ अपराधी न मिले या विचारण न हो, या दोषमुक्ति/उन्मोचन के बाद पीड़ित को पुनर्वास चाहिए हो। यह राज्य योजना के तहत चलता है — हर मामले में अंधाधुंध दाखिल करने के बजाय पात्रता और अंतरिम राहत के प्रावधान देखो।"
     },
     {
      "en": "Keep a BNS-IPC, BNSS-CrPC and BSA-IEA concordance table ready on your desk — judges and police still think in old numbers. It's not glamorous, but it's the cheat sheet you'll reach for every single day.",
@@ -7267,12 +7267,12 @@
    "cases": "Quick reference",
    "points": [
     {
-     "en": "Learn these four by heart as pairs: Murder 302 IPC → 103 BNS, Culpable homicide 299 IPC → 100 BNS, Hurt 319 IPC → 115 BNS, Grievous hurt 320 IPC → 116 BNS. If you can recite these, half the conversion questions are already done.",
-     "hi": "ये चार जोड़े ज़ुबानी याद कर लो — हत्या 302 IPC → 103 BNS, आपराधिक मानव वध 299 IPC → 100 BNS, उपहति 319 IPC → 115 BNS, गंभीर उपहति 320 IPC → 116 BNS। ये याद हों तो आधे रूपांतरण वाले सवाल वैसे ही हो गए।"
+     "en": "Learn these as pairs, definition and punishment separately: Murder 302 IPC → 103(1) BNS, culpable homicide defined in 299 IPC → 100 BNS and punished under 304 IPC → 105 BNS, hurt 319 IPC → 115 BNS, grievous hurt 320 IPC → 116 BNS. Mixing up the definition section with the punishment section is the common trap.",
+     "hi": "ये जोड़े परिभाषा और सज़ा अलग-अलग याद करो — हत्या 302 IPC → 103(1) BNS, आपराधिक मानव वध की परिभाषा 299 IPC → 100 BNS और सज़ा 304 IPC → 105 BNS, उपहति 319 IPC → 115 BNS, गंभीर उपहति 320 IPC → 116 BNS। परिभाषा वाली धारा और सज़ा वाली धारा में गड़बड़ी ही आम जाल है।"
     },
     {
-     "en": "Next set: Theft 378 IPC → 303 BNS, Cheating 420 IPC → 318 BNS, Defamation 499 IPC → 356 BNS, Rape 375-376 IPC → 63-64 BNS. Notice how the famous 420 didn't stay 420 — that's the trap most people fall into.",
-     "hi": "अगला सेट — चोरी 378 IPC → 303 BNS, छल 420 IPC → 318 BNS, मानहानि 499 IPC → 356 BNS, बलात्कार 375-376 IPC → 63-64 BNS। ध्यान दो, मशहूर 420 अब 420 नहीं रहा — यही वो जाल है जिसमें ज़्यादातर लोग फँसते हैं।"
+     "en": "Next set: Theft defined in 378 IPC → 303(1) BNS (punishment 303(2)), cheating punishable under 420 IPC → 318(4) BNS, defamation defined in 499 IPC → 356(1) BNS (punishment 356(2)), rape defined in 375 IPC → 63 BNS and punished under 376 IPC → 64 BNS. Notice how the famous 420 didn't stay 420 — that's the trap most people fall into.",
+     "hi": "अगला सेट — चोरी की परिभाषा 378 IPC → 303(1) BNS (सज़ा 303(2)), 420 IPC से दंडनीय छल → 318(4) BNS, मानहानि की परिभाषा 499 IPC → 356(1) BNS (सज़ा 356(2)), बलात्कार की परिभाषा 375 IPC → 63 BNS और सज़ा 376 IPC → 64 BNS। ध्यान दो, मशहूर 420 अब 420 नहीं रहा — यही वो जाल है जिसमें ज़्यादातर लोग फँसते हैं।"
     },
     {
      "en": "Procedure pairs: FIR 154 CrPC → 173 BNSS, Arrest 41 CrPC → 35 BNSS, Bail 436 → 478, 437 → 480, 438 (anticipatory) → 482, 439 → 483 BNSS (remember 479 is the undertrial-detention rule and 481 is the bond to appear before the next appellate court, old 437A), Chargesheet 173 CrPC → 193 BNSS. The FIR one is asked most often, so lock 154 → 173 first.",
@@ -7283,8 +7283,8 @@
      "hi": "और प्रक्रिया वाले जोड़े — भरण-पोषण 125 CrPC → 144 BNSS, अंतर्निहित शक्ति 482 CrPC → 528 BNSS, रिमांड 167 CrPC → 187 BNSS, परिवाद 200 CrPC → 223 BNSS। 482 → 528 वाला बदलाव लोगों को चौंकाता है क्योंकि नंबर काफी बढ़ गया — यही इसे याद रखने का तरीका है।"
     },
     {
-     "en": "Evidence pairs: Dying declaration 32(1) IEA → 26(a) BSA, Confession to police 25 IEA → 23 BSA, Electronic certificate 65B IEA → 63 BSA, Expert 45 IEA → 39 BSA. The confession rule moved to 23 — don't overthink it.",
-     "hi": "साक्ष्य वाले जोड़े — मृत्युकालिक कथन 32(1) IEA → 26(क) BSA, पुलिस को संस्वीकृति 25 IEA → 23 BSA, इलेक्ट्रॉनिक प्रमाणपत्र 65B IEA → 63 BSA, विशेषज्ञ 45 IEA → 39 BSA। संस्वीकृति वाला नियम 23 में गया है — इस पर ज़्यादा मत सोचो।"
+     "en": "Evidence pairs: Dying declaration 32(1) IEA → 26(a) BSA, confession to police 25 IEA → 23(1) BSA (custody confession and the discovery proviso are in 23(2)), electronic certificate 65B IEA → 63 BSA, expert 45 IEA → 39(1) BSA and Examiner of Electronic Evidence 45A IEA → 39(2) BSA. The confession rule moved to 23 — don't overthink it.",
+     "hi": "साक्ष्य वाले जोड़े — मृत्युकालिक कथन 32(1) IEA → 26(a) BSA, पुलिस को संस्वीकृति 25 IEA → 23(1) BSA (अभिरक्षा में संस्वीकृति और खोज वाला परंतुक 23(2) में है), इलेक्ट्रॉनिक प्रमाणपत्र 65B IEA → 63 BSA, विशेषज्ञ 45 IEA → 39(1) BSA और इलेक्ट्रॉनिक साक्ष्य परीक्षक 45A IEA → 39(2) BSA। संस्वीकृति वाला नियम 23 में गया है — इस पर ज़्यादा मत सोचो।"
     }
    ]
   },
