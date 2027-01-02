@@ -1891,6 +1891,108 @@
      "hi": "बचाव और जमानत के कोण: सदस्यता के प्रमाण पर आक्रमण करो (संबंध सदस्यता नहीं है), पूछो कि कार्य सच में सूचीबद्ध कार्यों के 'समान' है या खींचतान है, और जाँचो कि क्या धारा 112 का उपयोग केवल जमानत हराने के लिए हो रहा है जबकि मामला वास्तव में साधारण चोरी का है। जमानत के लिए 1 से 7 वर्ष की सीमा, कथित गिरोह में अभियुक्त की भूमिका, और बरामदगी या दोहराव, नाम से अधिक मायने रखते हैं। चूँकि धारा 112 केवल 1 जुलाई 2024 से शुरू हुई, उस तारीख से पहले के कार्यों के लिए यह नहीं लगाई जा सकती।"
     }
    ]
+  },
+  {
+   "title": {
+    "en": "Disappearance of Evidence & Harbouring Offender (Sec 238, 249 BNS)",
+    "hi": "साक्ष्य गायब करना और अपराधी को शरण देना (धारा 238, 249 BNS)"
+   },
+   "sections": "Sec 238, 249 BNS (old Sec 201, 212 IPC); Sec 253 BNS (old Sec 216 IPC)",
+   "cases": "Palvinder Kaur v. State of Punjab (1952); V. L. Tresa v. State of Kerala (2001)",
+   "points": [
+    {
+     "en": "Plain meaning first: after a crime, two different ways of protecting the offender are punished. Sec 238 attacks the proof — causing evidence of the offence to disappear, or giving false information about it, intending to screen the offender from legal punishment. Sec 249 attacks the shelter — harbouring or concealing a person known or believed to be the offender, with the same screening intention. Evidence versus person: that one line separates the two sections in every exam and every charge sheet.",
+     "hi": "पहले सीधा मतलब: अपराध के बाद अपराधी को बचाने के दो अलग तरीकों पर दंड है। धारा 238 सबूत पर वार करती है — अपराध का साक्ष्य गायब करना, या उसके बारे में झूठी सूचना देना, इस इरादे से कि अपराधी कानूनी दंड से बच जाए। धारा 249 शरण पर वार करती है — ऐसे व्यक्ति को शरण देना या छिपाना जिसे अपराधी जानता हो या मानने का कारण हो, उसी बचाने के इरादे से। साक्ष्य बनाम व्यक्ति — यही एक पंक्ति दोनों धाराओं को हर परीक्षा और हर आरोप-पत्र में अलग करती है।"
+    },
+    {
+     "en": "Ingredients of Sec 238, each of which the prosecution must prove: (1) an offence has actually been committed; (2) the accused knew or had reason to believe it; (3) he caused evidence of that offence to disappear, or gave information about it which he knew or believed to be false; and (4) he did so intending to screen the offender. Mere silence, mere presence, or merely not informing the police is not enough — there must be a positive act of disappearance or a false statement, plus the screening intention.",
+     "hi": "धारा 238 के तत्व, जिनमें से हर एक अभियोजन को सिद्ध करना होगा: (1) अपराध वास्तव में हुआ हो; (2) अभियुक्त जानता था या मानने का कारण था; (3) उसने उस अपराध का साक्ष्य गायब किया, या उसके बारे में ऐसी सूचना दी जिसे वह झूठी जानता या मानता था; और (4) यह अपराधी को बचाने के इरादे से किया। केवल चुप रहना, केवल मौजूद रहना, या केवल पुलिस को न बताना पर्याप्त नहीं — गायब करने का सकारात्मक कार्य या झूठा कथन होना चाहिए, साथ में बचाने का इरादा भी।"
+    },
+    {
+     "en": "Punishment under Sec 238 is graded by the gravity of the main offence: (a) if the main offence is punishable with death — imprisonment up to 7 years and fine; (b) if punishable with life imprisonment or up to 10 years — up to 3 years and fine; (c) if punishable with less than 10 years — up to one-fourth of the longest term provided for that offence, or fine, or both. So before framing the charge, first fix the maximum punishment of the predicate offence; the clause, the court and the sentence all follow from it.",
+     "hi": "धारा 238 में दंड मुख्य अपराध की गंभीरता से तय होता है: (क) यदि मुख्य अपराध मृत्यु से दंडनीय है — 7 वर्ष तक कारावास और जुर्माना; (ख) यदि आजीवन कारावास या 10 वर्ष तक से दंडनीय है — 3 वर्ष तक और जुर्माना; (ग) यदि 10 वर्ष से कम से दंडनीय है — उस अपराध के लिए नियत सबसे लंबी अवधि का एक-चौथाई तक, या जुर्माना, या दोनों। इसलिए आरोप तय करने से पहले मुख्य अपराध का अधिकतम दंड देखो; खंड, न्यायालय और सज़ा — सब उसी से तय होते हैं।"
+    },
+    {
+     "en": "Sec 249 (harbouring) is graded the same way but one step lower: main offence punishable with death — up to 5 years and fine; life or up to 10 years — up to 3 years and fine; a lesser offence — up to one-fourth of the longest term, or fine, or both. The Exception is important for families: harbouring or concealment by the spouse (husband or wife) of the offender is outside Sec 249. Note the limit — the exception protects only the spouse, not parents, children or other relatives, however natural their help may look.",
+     "hi": "धारा 249 (शरण देना) भी उसी क्रम में है, पर एक कदम नीचे: मुख्य अपराध मृत्यु से दंडनीय हो — 5 वर्ष तक और जुर्माना; आजीवन या 10 वर्ष तक हो — 3 वर्ष तक और जुर्माना; छोटा अपराध हो — सबसे लंबी अवधि का एक-चौथाई तक, या जुर्माना, या दोनों। अपवाद परिवारों के लिए महत्त्वपूर्ण है: अपराधी के पति या पत्नी द्वारा शरण या छिपाव धारा 249 से बाहर है। सीमा ध्यान दो — अपवाद केवल पति/पत्नी को बचाता है, माता-पिता, बच्चों या अन्य रिश्तेदारों को नहीं, चाहे उनकी मदद कितनी ही स्वाभाविक लगे।"
+    },
+    {
+     "en": "Classification traps: Sec 238(a) is bailable and triable by the Court of Session, and its cognizability follows the main offence; Sec 238(b) and (c) are non-cognizable and bailable. Sec 249 is cognizable and bailable in all its clauses, triable by a Magistrate of the first class. Do not confuse Sec 253 BNS — harbouring a person who has escaped from custody or whose arrest has been ordered — with Sec 249, which needs an offence already committed and an intention to screen, not an escape or a warrant.",
+     "hi": "वर्गीकरण की उलझनें: धारा 238(क) ज़मानतीय है और सत्र न्यायालय द्वारा विचारणीय है, और संज्ञेयता मुख्य अपराध के अनुसार है; धारा 238(ख) और (ग) असंज्ञेय और ज़मानतीय हैं। धारा 249 अपने सभी खंडों में संज्ञेय और ज़मानतीय है, प्रथम श्रेणी मजिस्ट्रेट द्वारा विचारणीय। धारा 253 BNS से भ्रम न हो — वह अभिरक्षा से भागे या जिसके गिरफ्तारी का आदेश हुआ हो, ऐसे व्यक्ति को शरण देना है; धारा 249 में पहले से हुआ अपराध और बचाने का इरादा चाहिए, भागना या वारंट नहीं।"
+    },
+    {
+     "en": "Practice points: the main offender himself can also be convicted under Sec 238 along with the main offence — for example, a murderer who burns the body or washes away the blood can face both charges; Sec 238 is not only for helpers. But the prosecution must still prove the main offence was committed and that this accused acted to screen — suspicion, recovery of a burnt article alone, or a weak main case will not carry Sec 238. For the defence, attack knowledge and intention first: innocent disposal, panic, or helping without knowing of the offence breaks the section.",
+     "hi": "व्यवहार की बातें: मुख्य अपराधी स्वयं भी मुख्य अपराध के साथ धारा 238 में दोषी ठहराया जा सकता है — जैसे हत्यारा जो शव जलाए या खून धो डाले, उस पर दोनों आरोप लग सकते हैं; धारा 238 केवल मददगारों के लिए नहीं है। पर अभियोजन को फिर भी सिद्ध करना होगा कि मुख्य अपराध हुआ और इस अभियुक्त ने बचाने के लिए कार्य किया — केवल संदेह, केवल जली वस्तु की बरामदगी, या कमज़ोर मुख्य मामला धारा 238 नहीं चला पाएगा। बचाव पक्ष पहले ज्ञान और इरादे पर प्रहार करे: निर्दोष निपटान, घबराहट, या अपराध जाने बिना मदद — ये धारा को तोड़ देते हैं।"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "False Charge & False Information to Public Servant (Sec 248, 217 BNS)",
+    "hi": "झूठा आरोप और लोक सेवक को झूठी सूचना (धारा 248, 217 BNS)"
+   },
+   "sections": "Sec 248, 217 BNS (old Sec 211, 182 IPC); Sec 215, 379 BNSS (old Sec 195, 340 CrPC)",
+   "cases": "Daulat Ram v. State of Punjab (1962); Perumal v. Janaki (2014); Iqbal Singh Marwah v. Meenakshi Marwah (2005)",
+   "points": [
+    {
+     "en": "Plain meaning first, and a number trap to clear at once: the false-charge offence is Sec 248 BNS (old Sec 211 IPC), not Sec 217. Sec 217 BNS (old Sec 182 IPC) is its smaller companion — giving false information to a public servant. Both punish weaponising the State against an innocent person, but at different stages: Sec 217 hits the false report that sets the machinery moving; Sec 248 hits actually instituting a criminal proceeding or falsely charging a person with an offence.",
+     "hi": "पहले सीधा मतलब, और साथ में नंबर की उलझन दूर करो: झूठे आरोप का अपराध धारा 248 BNS है (पुरानी धारा 211 IPC), धारा 217 नहीं। धारा 217 BNS (पुरानी धारा 182 IPC) उसकी छोटी साथी है — लोक सेवक को झूठी सूचना देना। दोनों निर्दोष व्यक्ति के विरुद्ध राज्य-तंत्र का दुरुपयोग दंडित करती हैं, पर अलग चरणों पर: धारा 217 उस झूठी रिपोर्ट पर लगती है जो तंत्र को चलाती है; धारा 248 वास्तव में आपराधिक कार्यवाही शुरू करने या किसी पर झूठा आरोप लगाने पर लगती है।"
+    },
+    {
+     "en": "Sec 248 ingredients: (1) intent to cause injury to a person; (2) instituting, or causing to be instituted, a criminal proceeding against him, or falsely charging him with an offence; and (3) knowledge that there is no just or lawful ground for it. A complaint that merely fails, or an acquittal, does not by itself prove Sec 248 — the maker may honestly have believed the charge. What must be shown is knowledge of no lawful ground plus intent to injure; that is why closure reports and acquittals often do not automatically become Sec 248 cases.",
+     "hi": "धारा 248 के तत्व: (1) किसी व्यक्ति को क्षति पहुँचाने का इरादा; (2) उसके विरुद्ध आपराधिक कार्यवाही शुरू करना या करवाना, या उस पर अपराध का झूठा आरोप लगाना; और (3) यह ज्ञान कि उसके लिए कोई न्यायोचित या विधिपूर्ण आधार नहीं है। केवल शिकायत का असफल होना, या दोषमुक्ति, अपने आप धारा 248 सिद्ध नहीं करती — शिकायतकर्ता ईमानदारी से आरोप को सच मान सकता था। दिखाना होगा आधार न होने का ज्ञान और क्षति का इरादा; इसीलिए बंद-रिपोर्ट और दोषमुक्तियाँ अक्सर अपने आप धारा 248 का मामला नहीं बन जातीं।"
+    },
+    {
+     "en": "Punishment under Sec 248 is much heavier than under the old IPC: clause (a) — up to 5 years, or fine up to two lakh rupees, or both; clause (b) — where the false charge is of an offence punishable with death, life imprisonment, or 10 years or upwards — up to 10 years and fine. Note the threshold shift: under old Sec 211 IPC the aggravated limb began at 7 years; under Sec 248(b) it begins at 10 years. Both clauses are non-cognizable and bailable; clause (a) is triable by a Magistrate of the first class, clause (b) by the Court of Session.",
+     "hi": "धारा 248 में दंड पुरानी IPC से कहीं भारी है: खंड (क) — 5 वर्ष तक, या दो लाख रुपये तक जुर्माना, या दोनों; खंड (ख) — जहाँ झूठा आरोप मृत्यु, आजीवन कारावास, या 10 वर्ष या अधिक से दंडनीय अपराध का हो — 10 वर्ष तक और जुर्माना। सीमा का बदलाव ध्यान दो: पुरानी धारा 211 IPC में गंभीर खंड 7 वर्ष से शुरू होता था; धारा 248(ख) में 10 वर्ष से शुरू होता है। दोनों खंड असंज्ञेय और ज़मानतीय हैं; खंड (क) प्रथम श्रेणी मजिस्ट्रेट द्वारा, खंड (ख) सत्र न्यायालय द्वारा विचारणीय है।"
+    },
+    {
+     "en": "Sec 217 covers giving a public servant information known or believed to be false, intending or knowing it likely that he will (a) do or omit something he ought not to if the truth were known, or (b) use his lawful power to the injury or annoyance of any person. Punishment: up to 1 year, or fine up to ten thousand rupees, or both — double the old six months. The offence is complete when the false information reaches the public servant; he need not actually act on it or be misled, as Daulat Ram explains for the old section.",
+     "hi": "धारा 217 उस स्थिति को लेती है जहाँ लोक सेवक को ऐसी सूचना दी जाए जिसे देने वाला झूठी जानता या मानता हो, इस इरादे या ज्ञान के साथ कि वह (क) कुछ ऐसा करेगा या छोड़ेगा जो सच पता होने पर न करना चाहिए था, या (ख) अपनी विधिपूर्ण शक्ति का प्रयोग किसी व्यक्ति की क्षति या परेशानी के लिए करेगा। दंड: 1 वर्ष तक, या दस हज़ार रुपये तक जुर्माना, या दोनों — पुराने छह माह से दुगुना। अपराध तब पूरा हो जाता है जब झूठी सूचना लोक सेवक तक पहुँचे; उसका उस पर कार्य करना या भ्रमित होना आवश्यक नहीं, जैसा दौलत राम में पुरानी धारा के लिए कहा गया।"
+    },
+    {
+     "en": "Procedure is where most such cases die: Sec 215 BNSS bars cognizance except on the right written complaint. For Sec 217, only the public servant concerned (or one administratively superior to him) can complain in writing. For Sec 248 committed in or in relation to a court proceeding, only that court (or an authorised officer, or a superior court) can complain, after the Sec 379 BNSS inquiry where the court considers it expedient in the interests of justice. A private complaint or a police charge sheet ignoring this bar is liable to be thrown out at the threshold.",
+     "hi": "प्रक्रिया ही वह जगह है जहाँ ऐसे अधिकांश मामले मर जाते हैं: धारा 215 BNSS सही लिखित शिकायत के बिना संज्ञान पर रोक लगाती है। धारा 217 के लिए केवल संबंधित लोक सेवक (या उससे प्रशासनिक रूप से वरिष्ठ) लिखित शिकायत कर सकता है। न्यायालय-कार्यवाही में या उसके संबंध में हुई धारा 248 के लिए केवल वह न्यायालय (या अधिकृत अधिकारी, या वरिष्ठ न्यायालय) शिकायत कर सकता है, धारा 379 BNSS की जाँच के बाद, जहाँ न्यायालय न्याय के हित में उचित समझे। इस रोक को अनदेखा करती निजी शिकायत या पुलिस आरोप-पत्र शुरुआत में ही खारिज हो सकता है।"
+    },
+    {
+     "en": "For a person falsely accused, keep the routes separate: first get the false case closed or acquitted, preserving the record that shows knowledge and malice; then choose the forum — public servant's complaint for Sec 217 where a false report to police is found false, court complaint under Sec 215/379 BNSS for Sec 248 where proceedings were in court, and a civil suit for malicious prosecution for damages where loss can be proved. Do not file everything at once on anger alone: without proof of knowledge and intent to injure, the counter-case will fail and weaken the original defence.",
+     "hi": "झूठे फँसाए गए व्यक्ति के लिए रास्ते अलग-अलग रखो: पहले झूठा मामला बंद या दोषमुक्ति कराओ, और ज्ञान व द्वेष दिखाने वाला अभिलेख संभालो; फिर मंच चुनो — पुलिस को झूठी रिपोर्ट झूठी पाई जाए तो धारा 217 के लिए लोक सेवक की शिकायत, कार्यवाही न्यायालय में हुई हो तो धारा 248 के लिए धारा 215/379 BNSS के अधीन न्यायालय की शिकायत, और हानि सिद्ध हो सके तो क्षतिपूर्ति के लिए द्वेषपूर्ण अभियोजन का सिविल वाद। केवल क्रोध में सब एक साथ दायर न करो: ज्ञान और क्षति के इरादे के प्रमाण बिना उलटा मामला असफल होगा और मूल बचाव को भी कमज़ोर करेगा।"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Assault on Woman, Sexual Harassment & Disrobing (Sec 74-76 BNS)",
+    "hi": "महिला पर हमला, यौन उत्पीड़न और निर्वस्त्र करना (धारा 74-76 BNS)"
+   },
+   "sections": "Sec 74-76 BNS (old Sec 354, 354A, 354B IPC); Sec 77-79 BNS for voyeurism, stalking, insult",
+   "cases": "State of Punjab v. Major Singh (1967); Raju Pandurang Mahale v. State of Maharashtra (2004); Vishaka v. State of Rajasthan (1997)",
+   "points": [
+    {
+     "en": "Plain meaning first: Sec 74-76 are three graded offences protecting a woman's dignity short of rape. Sec 74 is assault or criminal force intending, or knowing it likely, to outrage her modesty. Sec 75 is sexual harassment by a man through four listed acts. Sec 76 is the gravest of the three — assault or criminal force intending to disrobe her or compel her to be naked, including abetting such an act. Keep them apart from Sec 77 voyeurism, Sec 78 stalking and Sec 79 insulting words or gestures, which have their own notes.",
+     "hi": "पहले सीधा मतलब: धारा 74-76 महिला की गरिमा की रक्षा करने वाले तीन क्रमिक अपराध हैं, बलात्कार से नीचे के स्तर के। धारा 74 वह हमला या आपराधिक बल है जो उसकी लज्जा भंग करने के इरादे से, या ऐसा संभावित जानते हुए, किया जाए। धारा 75 पुरुष द्वारा चार सूचीबद्ध कार्यों से किया गया यौन उत्पीड़न है। धारा 76 तीनों में सबसे गंभीर है — उसे निर्वस्त्र करने या नग्न होने को विवश करने के इरादे से हमला या आपराधिक बल, ऐसे कार्य का दुष्प्रेरण भी शामिल। इन्हें धारा 77 दृश्यरतिकता, धारा 78 पीछा करना और धारा 79 अपमानजनक शब्द/संकेत से अलग रखो, जिनके अपने नोट हैं।"
+    },
+    {
+     "en": "Sec 74 ingredients: (1) the victim is a woman, of any age; (2) the accused assaulted her or used criminal force on her; and (3) he intended to outrage her modesty or knew it was likely. 'Modesty' is not defined; the courts ask whether the act is capable of shocking the sense of decency of a woman, and the accused's culpable intention is the crux, not the woman's reaction (Raju Pandurang Mahale). Even a baby girl has modesty that can be outraged (Major Singh). Punishment: imprisonment not less than 1 year, up to 5 years, and fine.",
+     "hi": "धारा 74 के तत्व: (1) पीड़िता महिला है, किसी भी आयु की; (2) अभियुक्त ने उस पर हमला किया या आपराधिक बल प्रयोग किया; और (3) उसका इरादा लज्जा भंग करने का था या वह जानता था कि ऐसा संभावित है। 'लज्जा' परिभाषित नहीं है; न्यायालय देखते हैं कि कार्य महिला की शालीनता की भावना को ठेस पहुँचाने योग्य है या नहीं, और निर्णायक अभियुक्त का दोषपूर्ण इरादा है, महिला की प्रतिक्रिया नहीं (राजू पांडुरंग महाले)। छोटी बच्ची की भी लज्जा होती है जो भंग हो सकती है (मेजर सिंह)। दंड: कम से कम 1 वर्ष, 5 वर्ष तक कारावास, और जुर्माना।"
+    },
+    {
+     "en": "Sec 75 lists exactly four acts by a man: (i) physical contact and advances involving unwelcome and explicit sexual overtures; (ii) a demand or request for sexual favours; (iii) showing pornography against the will of a woman; and (iv) making sexually coloured remarks. Clauses (i)-(iii) carry rigorous imprisonment up to 3 years, or fine, or both; remarks under clause (iv) carry up to 1 year, or fine, or both. Unlike Sec 74, most of Sec 75 needs no assault or force — the unwelcome, sexual nature of the conduct is the heart of it.",
+     "hi": "धारा 75 पुरुष के ठीक चार कार्य गिनती है: (i) अवांछित और स्पष्ट यौन संकेतों वाला शारीरिक संपर्क और अग्रसर होना; (ii) यौन अनुग्रह की माँग या अनुरोध; (iii) महिला की इच्छा के विरुद्ध अश्लील सामग्री दिखाना; और (iv) यौन-रंग की टिप्पणियाँ करना। खंड (i)-(iii) में 3 वर्ष तक कठोर कारावास, या जुर्माना, या दोनों हैं; खंड (iv) की टिप्पणियों में 1 वर्ष तक, या जुर्माना, या दोनों। धारा 74 के विपरीत, धारा 75 के अधिकांश भाग में हमला या बल आवश्यक नहीं — आचरण का अवांछित, यौन स्वरूप ही उसका केंद्र है।"
+    },
+    {
+     "en": "Sec 76 requires assault or criminal force on a woman, or abetment of it, with the intention of disrobing her or compelling her to be naked. The intention is the aggravating element, which is why the punishment is the heaviest here: imprisonment not less than 3 years, up to 7 years, and fine. Tearing clothes in a scuffle is not automatically Sec 76 — the prosecution must prove the disrobing intention from words, acts and circumstances; without it, the case may fall back to Sec 74 or hurt, so charge Sec 76 only where that intention is genuinely made out.",
+     "hi": "धारा 76 में महिला पर हमला या आपराधिक बल, या उसका दुष्प्रेरण, उसे निर्वस्त्र करने या नग्न होने को विवश करने के इरादे से चाहिए। यही इरादा गंभीर बनाने वाला तत्व है, इसीलिए यहाँ दंड सबसे भारी है: कम से कम 3 वर्ष, 7 वर्ष तक कारावास, और जुर्माना। झड़प में कपड़े फट जाना अपने आप धारा 76 नहीं है — अभियोजन को शब्दों, कार्यों और परिस्थितियों से निर्वस्त्र करने का इरादा सिद्ध करना होगा; उसके बिना मामला धारा 74 या चोट पर लौट सकता है, इसलिए धारा 76 तभी लगाओ जहाँ वह इरादा सचमुच बनता हो।"
+    },
+    {
+     "en": "Classification: all three are cognizable and non-bailable. Sec 74 is triable by any Magistrate; Sec 75 (both limbs) and Sec 76 are triable by the Court of Session. That split surprises many juniors — a remarks case under Sec 75(3) with only 1 year maximum still goes to Sessions, while Sec 74 with up to 5 years stays with the Magistrate. Check the First Schedule entry for the exact clause charged before advising on bail, remand or where the charge sheet will be filed; do not go by punishment alone.",
+     "hi": "वर्गीकरण: तीनों संज्ञेय और अज़मानतीय हैं। धारा 74 किसी भी मजिस्ट्रेट द्वारा विचारणीय है; धारा 75 (दोनों भाग) और धारा 76 सत्र न्यायालय द्वारा विचारणीय हैं। यह विभाजन कई कनिष्ठों को चौंकाता है — केवल 1 वर्ष अधिकतम वाली धारा 75(3) की टिप्पणी-वाला मामला भी सत्र न्यायालय जाता है, जबकि 5 वर्ष तक वाली धारा 74 मजिस्ट्रेट के पास रहती है। ज़मानत, रिमांड या आरोप-पत्र कहाँ दायर होगा, इस पर सलाह से पहले लगाए गए ठीक खंड की प्रथम अनुसूची प्रविष्टि देखो; केवल दंड से अनुमान न लगाओ।"
+    },
+    {
+     "en": "Practice and boundaries: preserve the exact words, messages, CCTV and immediate complaint — intention and unwelcomeness are proved from contemporaneous record, not from later reconstruction. At the workplace, Sec 75 criminal liability runs alongside the POSH Act, 2013 Internal Committee route that grew from Vishaka; one does not cancel the other, but statements in one forum can be used to test consistency in the other. For the defence, accidental contact, absence of sexual intent, and delay or improvement in the first version are the real battlegrounds — not attacking the woman's character.",
+     "hi": "व्यवहार और सीमाएँ: ठीक शब्द, संदेश, CCTV और तुरंत शिकायत संभालो — इरादा और अवांछितता समकालीन अभिलेख से सिद्ध होते हैं, बाद के पुनर्निर्माण से नहीं। कार्यस्थल पर धारा 75 का आपराधिक दायित्व POSH अधिनियम, 2013 की आंतरिक समिति प्रक्रिया के साथ चलता है, जो विशाखा से विकसित हुई; एक दूसरे को समाप्त नहीं करता, पर एक मंच के कथन दूसरे में संगति परखने में उपयोग हो सकते हैं। बचाव पक्ष के लिए आकस्मिक संपर्क, यौन इरादे का अभाव, और पहले संस्करण में देरी या सुधार ही असली युद्ध-क्षेत्र हैं — महिला के चरित्र पर प्रहार नहीं।"
+    }
+   ]
   }
  ],
  "bnss": [
@@ -3575,6 +3677,74 @@
     {
      "en": "Practical preparation: before the Sec 351 date, list each prosecution circumstance, the evidence for it, and the accused's answer — denial, explanation, or alternative version. Keep answers short, consistent with the defence taken in cross-examination, and free of new facts that invite a fresh investigation. Silence is a right, but a clear, truthful explanation on a circumstance especially within the accused's knowledge often decides whether the court draws an adverse inference.",
      "hi": "व्यावहारिक तैयारी: धारा 351 की तारीख से पहले, हर अभियोजन परिस्थिति, उसके लिए साक्ष्य, और अभियुक्त का उत्तर सूचीबद्ध करो — इनकार, स्पष्टीकरण, या वैकल्पिक संस्करण। उत्तर छोटे रखो, प्रति-परीक्षा में लिए गए बचाव से संगत, और नए तथ्यों से मुक्त जो ताज़ा जाँच को आमंत्रित करें। चुप रहना अधिकार है, लेकिन अभियुक्त के विशेष ज्ञान में आने वाली परिस्थिति पर स्पष्ट, सत्य स्पष्टीकरण अक्सर तय करता है कि न्यायालय प्रतिकूल अनुमान निकालेगा या नहीं।"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Death Sentence Confirmation by High Court (Sec 407-412 BNSS)",
+    "hi": "उच्च न्यायालय द्वारा मृत्यु-दंड की पुष्टि (धारा 407-412 BNSS)"
+   },
+   "sections": "Sec 407-412 BNSS (old Sec 366-371 CrPC); Sec 393(3), 453-456 BNSS",
+   "cases": "Bachan Singh v. State of Punjab (1980); Machhi Singh v. State of Punjab (1983); Manoj v. State of Madhya Pradesh (2022)",
+   "points": [
+    {
+     "en": "Plain meaning first: a Sessions Court cannot by itself send a person to execution. When the Court of Session passes a sentence of death, Sec 407(1) BNSS requires the proceedings to be submitted forthwith to the High Court, and the sentence shall not be executed unless it is confirmed by the High Court. Until confirmation, the death sentence is provisional in effect. The sentencing court must also commit the convicted person to jail custody under a warrant (Sec 407(2)) — he is not released, but he also cannot be executed.",
+     "hi": "पहले सीधा मतलब: सत्र न्यायालय स्वयं किसी को फाँसी पर नहीं भेज सकता। जब सत्र न्यायालय मृत्यु-दंड देता है, धारा 407(1) BNSS के अनुसार कार्यवाही तुरंत उच्च न्यायालय को भेजनी होगी, और दंड तब तक निष्पादित नहीं होगा जब तक उच्च न्यायालय उसकी पुष्टि न करे। पुष्टि तक मृत्यु-दंड प्रभाव में अस्थायी है। दंड देने वाले न्यायालय को दोषी को वारंट के अधीन जेल अभिरक्षा में भी भेजना होगा (धारा 407(2)) — वह छूटता नहीं, पर उसे फाँसी भी नहीं दी जा सकती।"
+    },
+    {
+     "en": "Confirmation is not a rubber stamp and not only about sentence. Under Sec 409 the High Court may: (a) confirm the death sentence, or pass any other sentence warranted by law; (b) annul the conviction and convict of any other offence of which the Sessions Court might have convicted him, or order a new trial on the same or an amended charge; or (c) acquit him. So the High Court re-examines guilt itself on the whole record, even if the convict files no appeal — the reference itself puts conviction and sentence both before it.",
+     "hi": "पुष्टि कोई मुहर नहीं है और केवल दंड तक सीमित नहीं है। धारा 409 के अधीन उच्च न्यायालय: (क) मृत्यु-दंड की पुष्टि कर सकता है, या विधि द्वारा अनुमत कोई अन्य दंड दे सकता है; (ख) दोषसिद्धि रद्द करके किसी ऐसे अन्य अपराध में दोषी ठहरा सकता है जिसमें सत्र न्यायालय ठहरा सकता था, या उसी या संशोधित आरोप पर नया विचारण आदेशित कर सकता है; या (ग) उसे दोषमुक्त कर सकता है। अतः उच्च न्यायालय पूरे अभिलेख पर दोष की स्वयं पुनः परीक्षा करता है, चाहे दोषी अपील न भी करे — संदर्भ स्वयं दोषसिद्धि और दंड दोनों उसके सामने रख देता है।"
+    },
+    {
+     "en": "Two safeguards control timing and bench. First, the proviso to Sec 409: no confirmation order until the period for preferring an appeal has expired, or, if an appeal is filed in time, until that appeal is disposed of — confirmation and the convict's own appeal are heard together in substance. Second, Sec 410: where the High Court consists of two or more Judges, the confirmation or any new sentence or order must be made, passed and signed by at least two of them. A single Judge cannot confirm a death sentence.",
+     "hi": "समय और पीठ को दो सुरक्षा-नियम नियंत्रित करते हैं। पहला, धारा 409 का परंतुक: अपील करने की अवधि समाप्त होने तक, या समय पर अपील दायर हो तो उसके निपटारे तक, पुष्टि का कोई आदेश नहीं — पुष्टि और दोषी की अपनी अपील सारतः साथ सुनी जाती हैं। दूसरा, धारा 410: जहाँ उच्च न्यायालय में दो या अधिक न्यायाधीश हों, पुष्टि या कोई नया दंड या आदेश उनमें से कम से कम दो द्वारा किया, पारित और हस्ताक्षरित होना चाहिए। एकल न्यायाधीश मृत्यु-दंड की पुष्टि नहीं कर सकता।"
+    },
+    {
+     "en": "If the record has gaps, Sec 408 lets the High Court direct further inquiry or additional evidence on any point bearing on guilt or innocence — it may take the evidence itself or direct the Court of Session to take it; the convict need not be present unless the court otherwise directs. If the Bench is equally divided, Sec 411 sends the case to be decided in the manner provided by Sec 433 BNSS (opinion of another Judge). Finally, Sec 412: the High Court's proper officer sends a copy of the order, under seal and attested signature, without delay to the Court of Session, physically or electronically.",
+     "hi": "अभिलेख में कमी हो तो धारा 408 उच्च न्यायालय को दोष या निर्दोषता से संबंधित किसी बिंदु पर आगे जाँच या अतिरिक्त साक्ष्य का निर्देश देने देती है — वह साक्ष्य स्वयं ले सकता है या सत्र न्यायालय को लेने का निर्देश दे सकता है; दोषी का उपस्थित होना आवश्यक नहीं, जब तक न्यायालय अन्यथा निर्देश न दे। पीठ बराबर विभाजित हो तो धारा 411 मामला धारा 433 BNSS की रीति से निर्णीत कराती है (एक अन्य न्यायाधीश की राय)। अंत में धारा 412: उच्च न्यायालय का समुचित अधिकारी आदेश की प्रति, मुहर और प्रमाणित हस्ताक्षर सहित, बिना देरी सत्र न्यायालय को भेजता है, भौतिक रूप से या इलेक्ट्रॉनिक माध्यम से।"
+    },
+    {
+     "en": "On sentence, the confirmation court applies Bachan Singh: life imprisonment is the rule, death the exception, only in the rarest of rare cases when the alternative is unquestionably foreclosed, weighing aggravating and mitigating circumstances of both the crime and the criminal. Machhi Singh gives practical categories; Manoj requires real mitigation material — age, background, jail conduct, reform possibility — not a same-day formality. Sec 393(3) BNSS also requires special reasons for a death sentence in the judgment itself; absence of that reasoning is a strong ground in the reference.",
+     "hi": "दंड पर पुष्टि-न्यायालय बचन सिंह लागू करता है: आजीवन कारावास नियम है, मृत्यु अपवाद, केवल विरलतम मामलों में जब विकल्प निःसंदेह बंद हो, अपराध और अपराधी दोनों की गंभीर और शमनकारी परिस्थितियाँ तौलकर। मच्छी सिंह व्यावहारिक श्रेणियाँ देता है; मनोज वास्तविक शमन-सामग्री माँगता है — आयु, पृष्ठभूमि, जेल आचरण, सुधार की संभावना — उसी दिन की औपचारिकता नहीं। धारा 393(3) BNSS निर्णय में ही मृत्यु-दंड के विशेष कारण भी माँगती है; उस तर्क का अभाव संदर्भ में मज़बूत आधार है।"
+    },
+    {
+     "en": "After confirmation the road is still not execution at once: the Court of Session carries the High Court's order into effect by warrant under Sec 453, but Sec 455 requires postponement where a Supreme Court appeal, certificate application or special leave petition under Articles 134, 132 or 136 is in play, and Sec 456 requires commutation to life imprisonment if a woman sentenced to death is found pregnant. Mercy petitions to the Governor and President, and the new Sec 472 BNSS mercy procedure, are separate executive remedies — never advise a family that confirmation means the warrant will issue the next day.",
+     "hi": "पुष्टि के बाद भी रास्ता तुरंत फाँसी नहीं है: सत्र न्यायालय धारा 453 के अधीन वारंट द्वारा उच्च न्यायालय के आदेश को प्रभावी करता है, पर धारा 455 वहाँ स्थगन माँगती है जहाँ अनुच्छेद 134, 132 या 136 के अधीन सर्वोच्च न्यायालय अपील, प्रमाणपत्र आवेदन या विशेष अनुमति याचिका चल रही हो, और धारा 456 मृत्यु-दंड पाई महिला गर्भवती पाई जाए तो आजीवन कारावास में लघुकरण माँगती है। राज्यपाल और राष्ट्रपति को दया याचिकाएँ, और नई धारा 472 BNSS दया प्रक्रिया, अलग कार्यकारी उपचार हैं — परिवार को कभी न कहो कि पुष्टि का अर्थ अगले दिन वारंट निकलना है।"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Pardon to Accomplice — Approver (Sec 343-345 BNSS)",
+    "hi": "सह-अपराधी को क्षमा — सरकारी गवाह (धारा 343-345 BNSS)"
+   },
+   "sections": "Sec 343-345 BNSS (old Sec 306-308 CrPC); Sec 138, 119 BSA (old Sec 133, 114 Evidence Act)",
+   "cases": "Dagdu v. State of Maharashtra (1977); Suresh Chandra Bahri v. State of Bihar (1995)",
+   "points": [
+    {
+     "en": "Plain meaning first: an approver is an accomplice who is tendered a pardon on one strict condition — that he makes a full and true disclosure of the whole circumstances within his knowledge about the offence and every other person concerned, whether principal or abettor — and then gives evidence for the prosecution. The State trades punishment of one participant for inside evidence against the rest. It is not an acquittal on merits and not a private compromise; if the condition is broken, the pardon protection can be lost under Sec 345.",
+     "hi": "पहले सीधा मतलब: सरकारी गवाह वह सह-अपराधी है जिसे एक कठोर शर्त पर क्षमा दी जाती है — कि वह अपराध और संबंधित हर अन्य व्यक्ति, चाहे मुख्य हो या दुष्प्रेरक, के बारे में अपने ज्ञान की समस्त परिस्थितियों का पूर्ण और सत्य प्रकटीकरण करे — और फिर अभियोजन के लिए साक्ष्य दे। राज्य एक भागीदार के दंड के बदले शेष के विरुद्ध भीतरी साक्ष्य लेता है। यह गुण-दोष पर दोषमुक्ति नहीं है और निजी समझौता भी नहीं; शर्त टूटे तो धारा 345 के अधीन क्षमा का संरक्षण जा सकता है।"
+    },
+    {
+     "en": "Who can tender, and for which offences: the Chief Judicial Magistrate at any stage of investigation, inquiry or trial, and a Magistrate of the first class inquiring into or trying the offence at any stage of inquiry or trial (Sec 343(1)). After commitment, the Court of Session or Special Judge to which the case is committed may tender pardon at any time before judgment (Sec 344). The power applies only to offences triable exclusively by the Court of Session or a Special Judge, and offences punishable with imprisonment extending to 7 years or a more severe sentence (Sec 343(2)).",
+     "hi": "कौन दे सकता है, और किन अपराधों के लिए: मुख्य न्यायिक मजिस्ट्रेट अन्वेषण, जाँच या विचारण के किसी चरण पर, और अपराध की जाँच या विचारण करता प्रथम श्रेणी मजिस्ट्रेट जाँच या विचारण के किसी चरण पर (धारा 343(1))। सुपुर्दगी के बाद वह सत्र न्यायालय या विशेष न्यायाधीश, जिसे मामला सुपुर्द हुआ हो, निर्णय से पहले किसी समय क्षमा दे सकता है (धारा 344)। यह शक्ति केवल उन अपराधों पर है जो अनन्यतः सत्र न्यायालय या विशेष न्यायाधीश द्वारा विचारणीय हों, और जो 7 वर्ष तक या अधिक कठोर दंड से दंडनीय हों (धारा 343(2))।"
+    },
+    {
+     "en": "Procedure safeguards the other accused: the Magistrate must record his reasons for tendering pardon and whether the tender was accepted, and furnish a copy of that record free of cost to the accused on application (Sec 343(3)). Every person accepting pardon shall be examined as a witness in the court of the Magistrate taking cognizance and in the subsequent trial, and, unless already on bail, shall be detained in custody until the trial terminates (Sec 343(4)). After such examination, the Magistrate commits the case as Sec 343(5) directs, without further inquiry.",
+     "hi": "प्रक्रिया अन्य अभियुक्तों की रक्षा करती है: मजिस्ट्रेट को क्षमा देने के कारण और यह अभिलिखित करना होगा कि प्रस्ताव स्वीकार हुआ या नहीं, और आवेदन पर उस अभिलेख की प्रति अभियुक्त को निःशुल्क देनी होगी (धारा 343(3))। क्षमा स्वीकार करने वाला हर व्यक्ति संज्ञान लेने वाले मजिस्ट्रेट के न्यायालय में और पश्चातवर्ती विचारण में गवाह के रूप में परीक्षित होगा, और यदि पहले से ज़मानत पर न हो तो विचारण समाप्त होने तक अभिरक्षा में रखा जाएगा (धारा 343(4))। ऐसी परीक्षा के बाद मजिस्ट्रेट आगे जाँच किए बिना मामला धारा 343(5) के निर्देशानुसार सुपुर्द करता है।"
+    },
+    {
+     "en": "Value of approver evidence: Sec 138 BSA says an accomplice is a competent witness and a conviction is not illegal merely because it rests on his uncorroborated testimony. But courts apply a rule of prudence, reflected in illustration (b) to Sec 119 BSA: an accomplice is ordinarily unworthy of credit unless corroborated in material particulars. In practice the approver must first be shown reliable, and then corroborated on material points connecting each accused with the crime — corroboration only that a crime happened, without linking the particular accused, is not enough.",
+     "hi": "सरकारी गवाह के साक्ष्य का मूल्य: धारा 138 BSA कहती है कि सह-अपराधी सक्षम गवाह है और दोषसिद्धि केवल इसलिए अवैध नहीं कि वह उसके असंपुष्ट साक्ष्य पर आधारित है। पर न्यायालय विवेक का नियम लागू करते हैं, जो धारा 119 BSA के दृष्टांत (ख) में झलकता है: सह-अपराधी साधारणतः तब तक विश्वसनीय नहीं जब तक महत्त्वपूर्ण विवरणों में संपुष्टि न हो। व्यवहार में पहले सरकारी गवाह विश्वसनीय दिखाना होगा, फिर हर अभियुक्त को अपराध से जोड़ने वाले महत्त्वपूर्ण बिंदुओं पर संपुष्टि चाहिए — केवल अपराध होने की संपुष्टि, विशेष अभियुक्त को जोड़े बिना, पर्याप्त नहीं।"
+    },
+    {
+     "en": "Breach has serious consequences under Sec 345: where the Public Prosecutor certifies that the approver has, by wilfully concealing anything essential or giving false evidence, not complied with the condition, he may be tried for the offence for which pardon was tendered, for any other offence connected with the same matter, and for giving false evidence. He is not tried jointly with the other accused; trial for false evidence needs High Court sanction. His statement recorded under Sec 183 or Sec 343(4) can be used against him, but he may plead compliance, and then the prosecution must prove non-compliance.",
+     "hi": "शर्त-भंग के धारा 345 के अधीन गंभीर परिणाम हैं: जहाँ लोक अभियोजक प्रमाणित करे कि सरकारी गवाह ने कुछ आवश्यक जानबूझकर छिपाकर या झूठा साक्ष्य देकर शर्त का पालन नहीं किया, वहाँ उस पर उस अपराध के लिए विचारण हो सकता है जिसके लिए क्षमा दी गई थी, उसी विषय से जुड़े किसी अन्य अपराध के लिए, और झूठा साक्ष्य देने के लिए। उसका विचारण अन्य अभियुक्तों के साथ संयुक्त रूप से नहीं होता; झूठे साक्ष्य के विचारण के लिए उच्च न्यायालय की मंज़ूरी चाहिए। धारा 183 या 343(4) के अधीन अभिलिखित उसका कथन उसके विरुद्ध उपयोग हो सकता है, पर वह पालन का अभिवचन कर सकता है, तब अभियोजन को अपालन सिद्ध करना होगा।"
+    },
+    {
+     "en": "Practice traps: pardon should be tendered only where the accomplice's evidence is genuinely needed and his role is not the worst of the group — courts look unfavourably on pardoning the principal culprit to catch minor participants. For the defence, cross-examine on the bargain itself, prior statements, improvements, and every material point lacking independent corroboration; a tutored, shifting approver damages the whole prosecution. For the prosecution, never rest a Sessions case on the approver alone: build the corroboration chart accused-wise before the charge sheet, not after the cross-examination exposes the gaps.",
+     "hi": "व्यवहार की उलझनें: क्षमा तभी दी जानी चाहिए जहाँ सह-अपराधी का साक्ष्य सचमुच आवश्यक हो और उसकी भूमिका समूह में सबसे बुरी न हो — छोटे भागीदारों को पकड़ने के लिए मुख्य दोषी को क्षमा करना न्यायालय अच्छा नहीं मानते। बचाव पक्ष सौदे पर ही, पूर्व कथनों, सुधारों, और स्वतंत्र संपुष्टि रहित हर महत्त्वपूर्ण बिंदु पर प्रतिपरीक्षा करे; सिखाया-पढ़ाया, बदलता सरकारी गवाह पूरे अभियोजन को हानि पहुँचाता है। अभियोजन पक्ष सत्र मामला केवल सरकारी गवाह पर न टिकाए: आरोप-पत्र से पहले अभियुक्त-वार संपुष्टि तालिका बनाओ, प्रतिपरीक्षा द्वारा कमियाँ उजागर होने के बाद नहीं।"
     }
    ]
   }

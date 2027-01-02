@@ -6007,7 +6007,8 @@
    "caseNameHi": "जावेद अहमद हाजम बनाम महाराष्ट्र राज्य",
    "sections": [
     "IPC 153A",
-    "ART 19"
+    "ART 19",
+    "BNS 196"
    ]
   },
   {
@@ -6836,7 +6837,9 @@
    "year": 1957,
    "sections": [
     "IEA 30",
-    "IEA 133"
+    "IEA 133",
+    "BSA 24",
+    "BSA 138"
    ]
   },
   {
@@ -7461,7 +7464,9 @@
    "year": 1977,
    "sections": [
     "IEA 114",
-    "IEA 133"
+    "IEA 133",
+    "BSA 119",
+    "BSA 138"
    ]
   },
   {
@@ -11107,7 +11112,7 @@
     "CRPC 482",
     "BNSS 528",
     "ART 19",
-    "SEC 173"
+    "BNSS 173"
    ]
   },
   {
@@ -11569,7 +11574,8 @@
    "year": 2026,
    "sections": [
     "IEA 134",
-    "POCSO"
+    "POCSO",
+    "BSA 139"
    ]
   },
   {
@@ -11942,7 +11948,10 @@
     "IPC 323",
     "IPC 325",
     "IPC 504",
-    "SC/ST Act 3(1)"
+    "SC/ST Act 3(1)",
+    "BNS 115(2)",
+    "BNS 117(2)",
+    "BNS 352"
    ],
    "sourceName": "Indian Kanoon",
    "summary": {
@@ -15691,7 +15700,10 @@
    "sections": [
     "IPC 304A",
     "IPC 315",
-    "CRPC 482"
+    "CRPC 482",
+    "IPC 323",
+    "IPC 506",
+    "BNSS 528"
    ]
   },
   {
@@ -17358,6 +17370,149 @@
     "PC 20",
     "IEA 114",
     "BSA 119"
+   ]
+  },
+  {
+   "caseName": "P. Ramachandra Rao v. State of Karnataka",
+   "citation": "(2002) 4 SCC 578",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 2002,
+   "summary": {
+    "en": "A seven-judge Constitution Bench held that the right to a speedy trial is part of Article 21 and covers investigation, inquiry, trial, appeal and revision, but courts cannot fix a rigid outer time-limit after which a prosecution must automatically end. The time-bars laid down in the Common Cause and Raj Deo Sharma cases were held not to be good law, because prescribing such limits is judicial legislation. Whether delay violates Article 21 depends on the facts of each case — length of delay, its reasons, the accused's conduct and prejudice — and the court can still quash proceedings, expedite the trial, grant bail or reduce sentence in a proper case. This is still the governing answer whenever long pendency alone is pressed as a ground to end a criminal case.",
+    "hi": "सात न्यायाधीशों की संविधान पीठ ने कहा कि शीघ्र सुनवाई का अधिकार अनुच्छेद 21 का हिस्सा है और इसमें जाँच, पूछताछ, सुनवाई, अपील व पुनरीक्षण सब आते हैं, लेकिन अदालत कोई कठोर बाहरी समय-सीमा तय नहीं कर सकती जिसके बाद अभियोजन अपने आप खत्म हो जाए। Common Cause और Raj Deo Sharma मामलों में तय समय-सीमाएँ सही कानून नहीं मानी गईं, क्योंकि ऐसी सीमा तय करना न्यायिक विधान है। देरी अनुच्छेद 21 का उल्लंघन है या नहीं, यह हर मामले के तथ्यों पर निर्भर है — देरी कितनी लंबी है, उसके कारण क्या हैं, अभियुक्त का आचरण कैसा रहा और उसे नुकसान क्या हुआ — और सही मामले में अदालत कार्यवाही रद्द कर सकती है, सुनवाई तेज करा सकती है, जमानत दे सकती है या सजा घटा सकती है। केवल लंबी लंबितता के आधार पर आपराधिक मामला खत्म कराने की दलील पर आज भी यही फैसला निर्णायक जवाब है।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/83470448/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "पी. रामचंद्र राव बनाम कर्नाटक राज्य",
+   "sections": [
+    "ART 21",
+    "CRPC 468",
+    "BNSS 514",
+    "CRPC 482",
+    "BNSS 528"
+   ]
+  },
+  {
+   "caseName": "Vinay Tyagi v. Irshad Ali @ Deepak",
+   "citation": "(2013) 5 SCC 762",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 2012,
+   "summary": {
+    "en": "The governing authority on further investigation. Further investigation under Section 173(8) CrPC (now Section 193 BNSS) only supplements the first investigation with fresh evidence; it does not wipe it out, and the supplementary report is read together with the primary report. A Magistrate can direct further investigation after the police report is filed, taking aid of Section 156(3), but has no power to order a fresh, de novo or re-investigation — that exceptional power lies with the constitutional courts. The police should ordinarily seek the court's leave before further investigation and filing a supplementary charge-sheet, and the power must be used sparingly, for a fair and proper investigation.",
+    "hi": "आगे की जाँच (further investigation) पर यह निर्णायक फैसला है। धारा 173(8) CrPC (अब धारा 193 BNSS) के तहत आगे की जाँच पहली जाँच को नए साक्ष्य से केवल पूरा करती है; वह उसे मिटाती नहीं, और पूरक रिपोर्ट मुख्य रिपोर्ट के साथ मिलाकर पढ़ी जाती है। पुलिस रिपोर्ट दाखिल होने के बाद मजिस्ट्रेट धारा 156(3) की सहायता से आगे की जाँच का आदेश दे सकता है, लेकिन उसे नई सिरे से (de novo) या पुनः जाँच का आदेश देने का अधिकार नहीं है — यह विशेष अधिकार संवैधानिक अदालतों के पास है। पुलिस को सामान्यतः आगे की जाँच और पूरक आरोप-पत्र से पहले अदालत की अनुमति लेनी चाहिए, और इस अधिकार का प्रयोग संयम से, निष्पक्ष व उचित जाँच के लिए ही होना चाहिए।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/84627277/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "विनय त्यागी बनाम इरशाद अली उर्फ दीपक",
+   "sections": [
+    "CRPC 156",
+    "BNSS 175",
+    "CRPC 173",
+    "BNSS 193",
+    "ART 21"
+   ]
+  },
+  {
+   "caseName": "Bhagwant Singh v. Commissioner of Police",
+   "citation": "(1985) 2 SCC 537",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 1985,
+   "summary": {
+    "en": "When the police file a report under Section 173(2) CrPC (now Section 193 BNSS) and the Magistrate decides not to take cognizance and to drop the proceedings — wholly, or against some of the persons named in the FIR — the Magistrate must give notice to the informant and hear him before doing so. Difficulty in serving notice is no excuse, because the police must in any case inform the informant of the action taken. An injured person or a relative of the deceased who is not the informant has no right to notice, but if such a person appears, the Magistrate must hear him. This is the foundation of the informant's protest-petition hearing on a closure or final report in district courts.",
+    "hi": "जब पुलिस धारा 173(2) CrPC (अब धारा 193 BNSS) के तहत रिपोर्ट दाखिल करती है और मजिस्ट्रेट संज्ञान न लेकर कार्यवाही बंद करने का फैसला करता है — पूरी तरह, या FIR में नामजद कुछ व्यक्तियों के खिलाफ — तो ऐसा करने से पहले मजिस्ट्रेट को सूचनाकर्ता (informant) को नोटिस देकर उसकी बात सुननी होगी। नोटिस तामील में कठिनाई कोई बहाना नहीं है, क्योंकि पुलिस को वैसे भी सूचनाकर्ता को की गई कार्रवाई की जानकारी देनी होती है। घायल व्यक्ति या मृतक के रिश्तेदार, जो सूचनाकर्ता नहीं है, को नोटिस का अधिकार नहीं है, लेकिन यदि वह उपस्थित हो जाए तो मजिस्ट्रेट को उसे सुनना होगा। जिला अदालतों में क्लोजर या अंतिम रिपोर्ट पर सूचनाकर्ता की विरोध याचिका (protest petition) की सुनवाई की नींव यही फैसला है।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/118375/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "भगवंत सिंह बनाम पुलिस आयुक्त",
+   "sections": [
+    "CRPC 154",
+    "BNSS 173",
+    "CRPC 156",
+    "BNSS 175",
+    "CRPC 173",
+    "BNSS 193"
+   ]
+  },
+  {
+   "caseName": "Abhinandan Jha v. Dinesh Mishra",
+   "citation": "AIR 1968 SC 117",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 1967,
+   "summary": {
+    "en": "A Magistrate cannot direct the police to file a charge-sheet when the police report says no case is made out. Investigation and the opinion whether to send an accused for trial belong to the police; the Magistrate cannot compel them to change that opinion. But the Magistrate is not bound to accept the report either: he may accept it and close the case, direct further investigation under Section 156(3) CrPC (now Section 175 BNSS) if the investigation is incomplete, or take cognizance himself under Section 190(1) CrPC (now Section 210 BNSS) if the facts in the report disclose an offence, despite the police opinion. Read with Bhagwant Singh, this still governs every final-report hearing.",
+    "hi": "जब पुलिस रिपोर्ट कहती है कि कोई मामला नहीं बनता, तो मजिस्ट्रेट पुलिस को आरोप-पत्र दाखिल करने का निर्देश नहीं दे सकता। जाँच और अभियुक्त को सुनवाई के लिए भेजने या न भेजने की राय पुलिस का काम है; मजिस्ट्रेट उन्हें वह राय बदलने पर मजबूर नहीं कर सकता। लेकिन मजिस्ट्रेट रिपोर्ट मानने को भी बाध्य नहीं है: वह उसे स्वीकार करके मामला बंद कर सकता है, जाँच अधूरी हो तो धारा 156(3) CrPC (अब धारा 175 BNSS) के तहत आगे की जाँच का आदेश दे सकता है, या रिपोर्ट के तथ्यों से अपराध बनता हो तो पुलिस की राय के बावजूद धारा 190(1) CrPC (अब धारा 210 BNSS) के तहत स्वयं संज्ञान ले सकता है। भगवंत सिंह के साथ मिलकर यह फैसला आज भी हर अंतिम रिपोर्ट की सुनवाई को नियंत्रित करता है।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/49832/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "अभिनंदन झा बनाम दिनेश मिश्रा",
+   "sections": [
+    "CRPC 156",
+    "BNSS 175",
+    "CRPC 173",
+    "BNSS 193",
+    "CRPC 190",
+    "BNSS 210"
+   ]
+  },
+  {
+   "caseName": "Accused 'X' v. State of Maharashtra",
+   "citation": "(2019) 7 SCC 1",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 2019,
+   "summary": {
+    "en": "Post-conviction severe mental illness can be a mitigating factor against the death sentence. Insanity at the time of the offence (Section 84 IPC, now Section 22 BNS) is a defence about culpability, but mental illness arising after conviction concerns the dignity of punishment under Article 21, and there is a strong consensus against executing a person with severe mental illness. Severity is judged case by case, the burden of proving it lies on the accused, and assessment should be by a multidisciplinary team of qualified professionals; the pre-sentence hearing under Section 235(2) CrPC (now Section 258 BNSS) must give a real chance to place mitigating circumstances. In this case the death sentence was commuted to imprisonment for the remainder of life without remission.",
+    "hi": "दोषसिद्धि के बाद की गंभीर मानसिक बीमारी मृत्युदंड के विरुद्ध एक शमनकारी कारक (mitigating factor) हो सकती है। अपराध के समय का पागलपन (धारा 84 IPC, अब धारा 22 BNS) दोष से जुड़ा बचाव है, लेकिन दोषसिद्धि के बाद हुई मानसिक बीमारी अनुच्छेद 21 के तहत दंड की गरिमा से जुड़ी है, और गंभीर मानसिक बीमारी वाले व्यक्ति को फाँसी न देने पर मजबूत सहमति है। गंभीरता हर मामले में अलग से देखी जाती है, उसे साबित करने का भार अभियुक्त पर है, और मूल्यांकन योग्य पेशेवरों की बहु-विषयक टीम से होना चाहिए; धारा 235(2) CrPC (अब धारा 258 BNSS) के तहत सजा-पूर्व सुनवाई में शमनकारी परिस्थितियाँ रखने का वास्तविक अवसर मिलना चाहिए। इस मामले में मृत्युदंड घटाकर शेष जीवन का कारावास, बिना छूट (remission) के, कर दिया गया।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/155869274/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "अभियुक्त 'X' बनाम महाराष्ट्र राज्य",
+   "sections": [
+    "IPC 302",
+    "BNS 103",
+    "IPC 84",
+    "BNS 22",
+    "CRPC 235",
+    "BNSS 258",
+    "ART 21"
+   ]
+  },
+  {
+   "caseName": "Lal Kamlendra Pratap Singh v. State of U.P.",
+   "citation": "(2009) 4 SCC 437",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 2009,
+   "summary": {
+    "en": "The Supreme Court fully approved the Allahabad Full Bench in Amarawati for Uttar Pradesh: arrest is not a must merely because a cognizable offence is registered, and the police must follow the necessity-of-arrest principles in Joginder Kumar, because arrest and detention can irreparably harm reputation. At that time Uttar Pradesh had no anticipatory-bail provision, so the Court directed that in appropriate cases courts in U.P. should grant interim bail pending disposal of the regular bail application, following Amarawati in letter and spirit. Anticipatory bail has since been restored in U.P., but the arrest-is-not-automatic and interim-bail principles remain daily tools in U.P. district courts.",
+    "hi": "सर्वोच्च न्यायालय ने उत्तर प्रदेश के लिए इलाहाबाद पूर्ण पीठ के अमरावती फैसले को पूरी तरह सही माना: केवल संज्ञेय अपराध दर्ज होने से गिरफ्तारी जरूरी नहीं हो जाती, और पुलिस को जोगिंदर कुमार के गिरफ्तारी-आवश्यकता सिद्धांतों का पालन करना होगा, क्योंकि गिरफ्तारी और हिरासत से प्रतिष्ठा को अपूरणीय नुकसान हो सकता है। उस समय उत्तर प्रदेश में अग्रिम जमानत का प्रावधान नहीं था, इसलिए अदालत ने निर्देश दिया कि उचित मामलों में U.P. की अदालतें नियमित जमानत आवेदन के निपटारे तक अंतरिम जमानत दें और अमरावती का अक्षरशः पालन करें। तब से U.P. में अग्रिम जमानत बहाल हो चुकी है, लेकिन गिरफ्तारी स्वतः नहीं होती और अंतरिम जमानत के सिद्धांत आज भी U.P. की जिला अदालतों के रोज़ के औजार हैं।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/674840/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "लाल कमलेंद्र प्रताप सिंह बनाम उत्तर प्रदेश राज्य",
+   "sections": [
+    "CRPC 437",
+    "BNSS 480",
+    "CRPC 439",
+    "BNSS 483",
+    "ART 21",
+    "ART 226"
    ]
   }
  ]
