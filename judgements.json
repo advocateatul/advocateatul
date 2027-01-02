@@ -3137,7 +3137,9 @@
    "caseNameHi": "नाज़ फाउंडेशन बनाम दिल्ली राष्ट्रीय राजधानी क्षेत्र सरकार",
    "sections": [
     "IPC 377",
-    "ART 14"
+    "ART 14",
+    "ART 15",
+    "ART 21"
    ]
   },
   {
@@ -8455,7 +8457,8 @@
    "sections": [
     "CRPC 439",
     "BNSS 483",
-    "SEC 437"
+    "CRPC 437",
+    "BNSS 480"
    ]
   },
   {
@@ -12077,7 +12080,10 @@
    "sections": [
     "IPC 147",
     "IPC 307",
-    "IPC 149"
+    "IPC 149",
+    "BNS 191(2)",
+    "BNS 109",
+    "BNS 190"
    ],
    "sourceName": "Indian Kanoon",
    "summary": {
@@ -15537,7 +15543,8 @@
    "sections": [
     "UAPA 43D(5)",
     "IPC 121",
-    "ART 21"
+    "ART 21",
+    "BNS 147"
    ]
   },
   {
@@ -17205,6 +17212,153 @@
     "hi": "विवाह के वादे का केवल टूट जाना बलात्कार नहीं है। सहमति तभी दूषित मानी जाएगी जब दो बातें सिद्ध हों: वादा शुरू से ही झूठा था, विवाह का कोई इरादा न होकर केवल धोखा देने के लिए किया गया था, और उसी झूठे वादे ने महिला के यौन संबंध के निर्णय को सीधे प्रभावित किया।"
    },
    "year": 2019
+  },
+  {
+   "caseName": "Kedar Nath Singh v. State of Bihar",
+   "citation": "AIR 1962 SC 955",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 1962,
+   "summary": {
+    "en": "A five-judge Constitution Bench upheld Section 124A IPC (sedition) only by reading it down: the section covers words or acts intended, or tending, to create public disorder or incite violence. Strong criticism of the Government or its measures, however sharp, is protected speech under Article 19(1)(a) and is not sedition unless it crosses into incitement to violence or public disorder. Section 505 IPC was also upheld. The word sedition is gone from the BNS, whose Section 152 is the provision now debated in its place, so this remains the starting point for where criticism ends and a speech offence begins.",
+    "hi": "पाँच न्यायाधीशों की संविधान पीठ ने धारा 124A IPC (राजद्रोह) को केवल संकुचित अर्थ देकर वैध माना: यह धारा उन्हीं शब्दों या कृत्यों पर लगती है जिनका इरादा या प्रवृत्ति सार्वजनिक अव्यवस्था पैदा करना या हिंसा के लिए उकसाना हो। सरकार या उसके कदमों की कड़ी आलोचना, कितनी भी तीखी हो, अनुच्छेद 19(1)(a) के तहत सुरक्षित अभिव्यक्ति है और तब तक राजद्रोह नहीं है जब तक वह हिंसा या सार्वजनिक अव्यवस्था के उकसावे तक न पहुँचे। धारा 505 IPC भी वैध मानी गई। BNS में 'राजद्रोह' शब्द नहीं है और उसकी धारा 152 ही अब इस जगह चर्चा में है, इसलिए आलोचना कहाँ खत्म होती है और वाणी का अपराध कहाँ शुरू होता है, यह समझने की शुरुआत आज भी यही फैसला है।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/111867/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "केदार नाथ सिंह बनाम बिहार राज्य",
+   "sections": [
+    "IPC 124A",
+    "BNS 152",
+    "IPC 505",
+    "BNS 353",
+    "ART 19(1)(a)",
+    "ART 19(2)"
+   ]
+  },
+  {
+   "caseName": "Dahyabhai Chhaganbhai Thakker v. State of Gujarat",
+   "citation": "AIR 1964 SC 1563",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 1964,
+   "summary": {
+    "en": "The classic authority on the insanity defence. The prosecution must always prove guilt, including the required intention, beyond reasonable doubt, and that burden never shifts. The accused who pleads unsoundness of mind under Section 84 IPC must rebut the presumption that he was sane, but only to the civil standard of a prudent person, using evidence from before, during and after the act; the relevant time is the moment of the offence. Even if insanity is not fully proved, if the material raises a reasonable doubt about an ingredient of the offence, including intention, the accused must be acquitted. On the facts the plea failed and the murder conviction stood.",
+    "hi": "मानसिक अस्वस्थता के बचाव पर यह सबसे प्रसिद्ध फैसला है। अभियोजन को दोष, आवश्यक इरादे सहित, हमेशा संदेह से परे सिद्ध करना होता है और यह भार कभी नहीं हटता। धारा 84 IPC के तहत मानसिक अस्वस्थता का बचाव लेने वाले अभियुक्त को यह धारणा खंडित करनी होती है कि वह स्वस्थ था, लेकिन केवल एक विवेकशील व्यक्ति के सिविल मानक तक, घटना से पहले, दौरान और बाद के साक्ष्य से; सही समय अपराध का क्षण है। यदि मानसिक अस्वस्थता पूरी तरह सिद्ध न भी हो, लेकिन सामग्री से अपराध के किसी तत्व, इरादे सहित, पर उचित संदेह उठता है तो अभियुक्त को बरी करना होगा। इस मामले के तथ्यों पर बचाव असफल रहा और हत्या की सजा बनी रही।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/1589322/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "दह्याभाई छगनभाई ठक्कर बनाम गुजरात राज्य",
+   "sections": [
+    "IPC 84",
+    "BNS 22",
+    "IPC 299",
+    "BNS 100",
+    "IPC 302",
+    "BNS 103",
+    "IEA 105",
+    "BSA 108",
+    "IEA 154",
+    "BSA 157"
+   ]
+  },
+  {
+   "caseName": "Maru Ram v. Union of India",
+   "citation": "(1981) 1 SCC 107",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 1980,
+   "summary": {
+    "en": "A Constitution Bench upheld Section 433A CrPC: a life convict for an offence where death was an alternative punishment, or whose death sentence was commuted to life, cannot be released before serving at least 14 years of actual imprisonment. Imprisonment for life means imprisonment for the whole of the remaining natural life, so earned remission alone gives no right to walk out; release needs an order of the Government. The statutory remission power does not cut down the President's and Governor's constitutional powers under Articles 72 and 161. The 14-year bar was held prospective and does not operate against cases decided by the trial court before 18 December 1978.",
+    "hi": "संविधान पीठ ने धारा 433A CrPC को वैध माना: जिस अपराध में मृत्यु एक वैकल्पिक सजा थी उसमें आजीवन कारावास पाए व्यक्ति, या जिसकी मृत्युदंड सजा आजीवन कारावास में बदली गई हो, को कम से कम 14 वर्ष की वास्तविक कैद काटे बिना रिहा नहीं किया जा सकता। आजीवन कारावास का अर्थ शेष प्राकृतिक जीवन भर की कैद है, इसलिए केवल अर्जित छूट (रेमिशन) से बाहर निकलने का अधिकार नहीं मिलता; रिहाई के लिए सरकार का आदेश जरूरी है। कानूनी छूट की शक्ति राष्ट्रपति और राज्यपाल की अनुच्छेद 72 और 161 की संवैधानिक शक्तियों को कम नहीं करती। 14 वर्ष की रोक 18 दिसंबर 1978 से पहले तय मामलों पर लागू नहीं मानी गई।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/1222748/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "मारू राम बनाम भारत संघ",
+   "sections": [
+    "CRPC 432",
+    "BNSS 473",
+    "CRPC 433",
+    "BNSS 474",
+    "CRPC 433A",
+    "BNSS 475",
+    "ART 72",
+    "ART 161",
+    "ART 14",
+    "ART 20(1)"
+   ]
+  },
+  {
+   "caseName": "Uday Mohanlal Acharya v. State of Maharashtra",
+   "citation": "(2001) 5 SCC 453",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 2001,
+   "summary": {
+    "en": "The foundation of default bail. If the charge-sheet is not filed within 90 or 60 days, as applicable, an indefeasible right to bail accrues to the accused under the proviso to Section 167(2) CrPC, and the court must decide the application forthwith. The accused avails of the right by filing the application after the period expires and offering to furnish bail; a charge-sheet filed while that application is pending cannot defeat it. But if the accused never applies before the charge-sheet, or cannot furnish the bail directed and the charge-sheet is filed meanwhile, the right is extinguished.",
+    "hi": "यह डिफॉल्ट जमानत की नींव है। यदि लागू अवधि के अनुसार 90 या 60 दिन में आरोप-पत्र दाखिल नहीं होता तो धारा 167(2) CrPC के परंतुक के तहत अभियुक्त को जमानत का अखंडनीय अधिकार मिल जाता है और न्यायालय को आवेदन पर तुरंत निर्णय करना होता है। अभियुक्त अवधि खत्म होने के बाद आवेदन देकर और जमानत देने की तैयारी दिखाकर इस अधिकार का प्रयोग कर लेता है; उस आवेदन के लंबित रहते दाखिल आरोप-पत्र उसे खत्म नहीं कर सकता। लेकिन यदि अभियुक्त आरोप-पत्र से पहले आवेदन ही न दे, या निर्देशित जमानत न दे पाए और इसी बीच आरोप-पत्र दाखिल हो जाए, तो अधिकार खत्म हो जाता है।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/1747003/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "उदय मोहनलाल आचार्य बनाम महाराष्ट्र राज्य",
+   "sections": [
+    "CRPC 167",
+    "BNSS 187",
+    "ART 21"
+   ]
+  },
+  {
+   "caseName": "Mahender Chawla v. Union of India",
+   "citation": "(2019) 14 SCC 615",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 2018,
+   "summary": {
+    "en": "Witnesses are the eyes and ears of justice, and a witness who cannot testify because of threats suffers a violation of Article 21. The Supreme Court approved the Witness Protection Scheme, 2018 and declared it law under Articles 141 and 142, to be enforced by the Union, States and Union Territories until legislation was made, and directed vulnerable-witness deposition complexes in district courts. Protection is graded by threat and can include concealment of identity, escort, patrolling and relocation. Section 398 BNSS now requires every State Government to prepare and notify its own Witness Protection Scheme.",
+    "hi": "गवाह न्याय की आँख और कान हैं, और धमकियों के कारण गवाही न दे पाने वाले गवाह के अनुच्छेद 21 के अधिकार का उल्लंघन होता है। सर्वोच्च न्यायालय ने गवाह संरक्षण योजना, 2018 को मंजूरी दी और अनुच्छेद 141 और 142 के तहत उसे कानून घोषित किया, जिसे कानून बनने तक केंद्र, राज्यों और केंद्र शासित प्रदेशों को लागू करना था, और जिला न्यायालयों में कमजोर गवाहों के लिए विशेष परिसर बनाने का निर्देश दिया। संरक्षण खतरे के स्तर के अनुसार मिलता है और इसमें पहचान छिपाना, सुरक्षा साथ चलना, गश्त और स्थान बदलना शामिल हो सकता है। अब धारा 398 BNSS के तहत हर राज्य सरकार को अपनी गवाह संरक्षण योजना बनाकर अधिसूचित करनी होती है।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/80302994/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "महेंद्र चावला बनाम भारत संघ",
+   "sections": [
+    "ART 21",
+    "ART 32",
+    "ART 141",
+    "ART 142",
+    "BNSS 398"
+   ]
+  },
+  {
+   "caseName": "Neeraj Dutta v. State (Govt. of NCT of Delhi)",
+   "citation": "(2023) 4 SCC 731",
+   "court": {
+    "en": "Supreme Court of India",
+    "hi": "भारत का सर्वोच्च न्यायालय"
+   },
+   "year": 2022,
+   "summary": {
+    "en": "A five-judge Constitution Bench settled how bribery is proved under the Prevention of Corruption Act. Proof of demand and acceptance of illegal gratification is a sine qua non for Sections 7 and 13(1)(d); mere recovery of money, without proof of demand, cannot convict. But demand and acceptance can be proved by circumstantial evidence when the complainant has died, is unavailable or turns hostile, so the case does not automatically fail without the complainant's direct testimony. The mandatory presumption under Section 20 of the Act is different from the discretionary factual presumption under Section 114 of the Evidence Act, and demand itself cannot simply be presumed.",
+    "hi": "पाँच न्यायाधीशों की संविधान पीठ ने तय किया कि भ्रष्टाचार निवारण अधिनियम के तहत रिश्वत कैसे सिद्ध होती है। धारा 7 और 13(1)(d) के लिए अवैध परितोषण की माँग और स्वीकृति सिद्ध करना अनिवार्य है; माँग के प्रमाण के बिना केवल पैसे की बरामदगी से सजा नहीं हो सकती। लेकिन शिकायतकर्ता की मृत्यु हो जाने, उपलब्ध न होने या पक्षद्रोही हो जाने पर माँग और स्वीकृति परिस्थितिजन्य साक्ष्य से सिद्ध की जा सकती है, इसलिए शिकायतकर्ता की सीधी गवाही न होने से मामला अपने आप असफल नहीं होता। अधिनियम की धारा 20 की अनिवार्य धारणा साक्ष्य अधिनियम की धारा 114 की विवेकाधीन तथ्यात्मक धारणा से अलग है, और माँग को केवल मान नहीं लिया जा सकता।"
+   },
+   "pdfUrl": "https://indiankanoon.org/doc/15799208/",
+   "sourceName": "Indian Kanoon",
+   "caseNameHi": "नीरज दत्ता बनाम राज्य (राष्ट्रीय राजधानी क्षेत्र दिल्ली सरकार)",
+   "sections": [
+    "PC 7",
+    "PC 13",
+    "PC 20",
+    "IEA 114",
+    "BSA 119"
+   ]
   }
  ]
 }

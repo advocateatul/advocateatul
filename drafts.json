@@ -24026,6 +24026,271 @@
     "en": "Magistrate court trying the cheque case.",
     "hi": "चेक केस चलाने वाला मजिस्ट्रेट न्यायालय।"
    }
+  },
+  {
+   "id": "witness-expenses-350-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Application for Witness / Complainant Expenses (Bhatta) — Section 350 BNSS, 2023 (old Section 312 CrPC) — Gawah Bhatta, Travel and Daily Allowance Application",
+    "hi": "गवाह / शिकायतकर्ता के खर्च (भत्ता) का आवेदन — धारा 350 BNSS, 2023 (पुरानी धारा 312 CrPC) — गवाह भत्ता, यात्रा और दैनिक भत्ता आवेदन"
+   },
+   "use": {
+    "en": "For a complainant or witness who attended court on summons for inquiry, trial or other proceeding, to ask the criminal court to order payment by the Government of reasonable travelling and daily expenses (bhatta), subject to State Government rules. Also searched as gawah bhatta arzi, witness allowance application.",
+    "hi": "उस शिकायतकर्ता या गवाह के लिए जो जाँच, विचारण या अन्य कार्यवाही हेतु समन पर न्यायालय आया हो, ताकि आपराधिक न्यायालय राज्य सरकार के नियमों के अधीन सरकार की ओर से उचित यात्रा और दैनिक खर्च (भत्ता) के भुगतान का आदेश दे। इसे गवाह भत्ता अर्जी, गवाह भत्ता आवेदन भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF [SESSIONS JUDGE / CHIEF JUDICIAL MAGISTRATE / JUDICIAL MAGISTRATE], [DISTRICT]\n\nCase No. [____] of [YEAR]\nState Versus [ACCUSED NAME]\nUnder Sections [____] [BNS / OTHER ACT]\nPolice Station [__________], District [__________]\n\nAPPLICATION UNDER SECTION 350 BNSS, 2023 (OLD SECTION 312 CrPC) FOR PAYMENT OF REASONABLE EXPENSES OF COMPLAINANT / WITNESS\n\nMay it please the Court:\n\n1. That the applicant, [NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS], is the [complainant / PW-__ / prosecution witness / defence witness] in the above case.\n2. That the applicant attended this Hon'ble Court on [DATE(S)] in obedience to summons / court direction dated [DATE] for [recording of evidence / inquiry / trial / other proceeding]. The applicant's attendance is recorded in the order sheet dated [DATE].\n3. That the applicant travelled from [PLACE] to the court at [PLACE], a distance of about [__] km each way, by [bus / train / other conveyance], and spent Rs. [____] on travel and Rs. [____] on food and other necessary expenses, total Rs. [____]. Tickets / receipts, where available, are annexed.\n4. That the applicant is a [daily-wage worker / agriculturist / person of limited means] and lost one day's work / wages of about Rs. [____] due to attendance. [Delete if not applicable.]\n5. That under Section 350 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (old Section 312 CrPC), subject to rules made by the State Government, this Hon'ble Court may order payment, on the part of the Government, of the reasonable expenses of a complainant or witness attending for any inquiry, trial or other proceeding.\n6. That the expenses claimed are reasonable and as per the rates / rules applicable in the State. The applicant has not received any amount for this attendance so far.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to order payment of Rs. [____], or such reasonable amount as per applicable State rules, to the applicant towards travelling and daily expenses for attendance on [DATE(S)], and direct the office / Nazir to prepare and pay the bill accordingly.\n\nPlace: [__________] Date: [__________]\nApplicant [NAME]\nThrough Counsel [NAME, ENROLMENT NO.]\n\nNote: Attach copy of summons, attendance / order sheet, and travel tickets if any. File on the date of attendance or immediately thereafter.",
+   "filedIn": {
+    "en": "Before the criminal court (Sessions Court / CJM / JM) where the complainant or witness attended",
+    "hi": "उस आपराधिक न्यायालय (सत्र न्यायालय / CJM / JM) के समक्ष जहाँ शिकायतकर्ता या गवाह उपस्थित हुआ हो"
+   },
+   "sections": {
+    "en": "Section 350 BNSS, 2023 (old Section 312 CrPC) — criminal court may, subject to State Government rules, order Government payment of reasonable expenses of complainant/witness attending inquiry, trial or other proceeding; no fixed rate in the section itself, rates come from State rules.",
+    "hi": "धारा 350 BNSS, 2023 (पुरानी धारा 312 CrPC) — आपराधिक न्यायालय राज्य सरकार के नियमों के अधीन जाँच, विचारण या अन्य कार्यवाही में उपस्थित शिकायतकर्ता/गवाह के उचित खर्च का सरकारी भुगतान आदेश दे सकता है; धारा में कोई निश्चित दर नहीं है, दरें राज्य नियमों से आती हैं।"
+   },
+   "jurisdiction": {
+    "en": "The court before which the inquiry, trial or proceeding is pending and attendance was made.",
+    "hi": "वह न्यायालय जिसके समक्ष जाँच, विचारण या कार्यवाही लंबित है और जहाँ उपस्थिति हुई हो।"
+   },
+   "requirements": {
+    "en": [
+     "Copy of summons / court direction",
+     "Order sheet or attendance proof for the date(s)",
+     "Travel tickets / receipts, if available",
+     "Distance and expense details",
+     "Bank details / ID proof if office asks for payment"
+    ],
+    "hi": [
+     "समन / न्यायालय निर्देश की प्रति",
+     "तिथि(यों) की ऑर्डर शीट या उपस्थिति प्रमाण",
+     "यात्रा टिकट / रसीदें, यदि उपलब्ध हों",
+     "दूरी और खर्च का विवरण",
+     "भुगतान हेतु कार्यालय माँगे तो बैंक विवरण / पहचान प्रमाण"
+    ]
+   },
+   "templateHi": "[सत्र न्यायाधीश / मुख्य न्यायिक मजिस्ट्रेट / न्यायिक मजिस्ट्रेट] न्यायालय, [जिला] में\n\nकेस संख्या [____] सन् [वर्ष]\nराज्य बनाम [आरोपी का नाम]\nधाराएँ [____] [BNS / अन्य अधिनियम] के अंतर्गत\nथाना [__________], जिला [__________]\n\nशिकायतकर्ता / गवाह के उचित खर्च के भुगतान हेतु धारा 350 BNSS, 2023 (पुरानी धारा 312 CrPC) के अंतर्गत आवेदन\n\nमाननीय न्यायालय से निवेदन है:\n\n1. आवेदक [नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता], उपरोक्त केस में [शिकायतकर्ता / PW-__ / अभियोजन गवाह / बचाव गवाह] है।\n2. आवेदक दिनांक [तिथि] के समन / न्यायालय निर्देश के पालन में दिनांक [तिथि(याँ)] को [साक्ष्य दर्ज करने / जाँच / विचारण / अन्य कार्यवाही] हेतु माननीय न्यायालय में उपस्थित हुआ। आवेदक की उपस्थिति दिनांक [तिथि] की ऑर्डर शीट में दर्ज है।\n3. आवेदक [स्थान] से न्यायालय [स्थान] तक, एक ओर लगभग [__] किमी, [बस / ट्रेन / अन्य वाहन] से आया और यात्रा पर ₹[____] तथा भोजन व अन्य आवश्यक खर्च पर ₹[____], कुल ₹[____] खर्च हुए। टिकट / रसीदें, जहाँ उपलब्ध हैं, साथ लगी हैं।\n4. आवेदक [दैनिक मजदूर / किसान / सीमित साधन वाला व्यक्ति] है और उपस्थिति के कारण लगभग ₹[____] की एक दिन की मजदूरी / काम का नुकसान हुआ। [लागू न हो तो हटाएं।]\n5. भारतीय नागरिक सुरक्षा संहिता, 2023 की धारा 350 (पुरानी धारा 312 CrPC) के अंतर्गत, राज्य सरकार के नियमों के अधीन, माननीय न्यायालय किसी जाँच, विचारण या अन्य कार्यवाही में उपस्थित शिकायतकर्ता या गवाह के उचित खर्च का सरकार की ओर से भुगतान आदेश दे सकता है।\n6. माँगा गया खर्च उचित है और राज्य में लागू दरों / नियमों के अनुसार है। आवेदक को इस उपस्थिति हेतु अब तक कोई राशि नहीं मिली है।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके दिनांक [तिथि(यों)] की उपस्थिति हेतु यात्रा और दैनिक खर्च के रूप में आवेदक को ₹[____], या लागू राज्य नियमों अनुसार उचित राशि, के भुगतान का आदेश दे तथा कार्यालय / नाज़िर को तदनुसार बिल बनाकर भुगतान करने का निर्देश दे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक [नाम]\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nनोट: समन की प्रति, उपस्थिति / ऑर्डर शीट और यात्रा टिकट हों तो लगाएं। उपस्थिति की तिथि पर या तुरंत बाद दाखिल करें।",
+   "when": {
+    "en": "On the date of attendance or immediately after; do not wait till the end of the case.",
+    "hi": "उपस्थिति की तिथि पर या तुरंत बाद; केस के अंत तक प्रतीक्षा न करें।"
+   },
+   "where": {
+    "en": "Criminal court where attendance was made (Sessions / CJM / JM court).",
+    "hi": "वह आपराधिक न्यायालय जहाँ उपस्थिति हुई हो (सत्र / CJM / JM न्यायालय)।"
+   }
+  },
+  {
+   "id": "witness-commission-319-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Application for Examination of Witness on Commission — Sections 319–323 BNSS, 2023 (old Sections 284–288 CrPC) — Sick / Infirm / Outstation Witness, Gawah Ka Bayan Commission Par",
+    "hi": "गवाह की कमीशन पर परीक्षा का आवेदन — धाराएँ 319–323 BNSS, 2023 (पुरानी धाराएँ 284–288 CrPC) — बीमार / अशक्त / बाहर रहने वाला गवाह, गवाह का बयान कमीशन पर"
+   },
+   "use": {
+    "en": "When a material witness cannot come to court without unreasonable delay, expense or inconvenience (serious illness, old age/infirmity, residing far away), to ask the court to dispense with attendance and issue a commission so the witness is examined where he is, with both sides able to examine/cross-examine. Also searched as commission par gawah, bed-ridden witness statement.",
+    "hi": "जब कोई महत्वपूर्ण गवाह अनुचित देरी, खर्च या असुविधा के बिना न्यायालय न आ सके (गंभीर बीमारी, वृद्धावस्था/अशक्तता, दूर रहना), तो उपस्थिति से छूट देकर कमीशन जारी करने हेतु, ताकि गवाह की परीक्षा वहीं हो जहाँ वह है और दोनों पक्ष परीक्षा/जिरह कर सकें। इसे कमीशन पर गवाह, बिस्तर पर पड़े गवाह का बयान भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF [SESSIONS JUDGE / CHIEF JUDICIAL MAGISTRATE / JUDICIAL MAGISTRATE], [DISTRICT]\n\nCase No. [____] of [YEAR]\nState Versus [ACCUSED NAME]\nUnder Sections [____] [BNS / OTHER ACT]\nPolice Station [__________], District [__________]\n\nAPPLICATION UNDER SECTIONS 319–323 BNSS, 2023 (OLD SECTIONS 284–288 CrPC) FOR EXAMINATION OF WITNESS ON COMMISSION\n\nMay it please the Court:\n\n1. That the applicant is the [complainant / accused / prosecution] in the above case. [NAME OF WITNESS], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS], is a material witness because [state briefly what the witness will prove — e.g. saw the occurrence / treated the injured / executed the document].\n2. That the witness cannot attend this Hon'ble Court because [he/she is seriously ill and bed-ridden, as per medical certificate dated [DATE] annexed / is aged about [__] years and infirm / resides at [PLACE, DISTRICT, STATE], about [__] km away, and attendance would cause unreasonable delay, expense and inconvenience].\n3. That examination of this witness is necessary for the ends of justice; without this evidence, [the prosecution case / defence] will suffer serious prejudice and a material fact will remain unproved.\n4. That under Section 319 BNSS, 2023 (old Section 284 CrPC), where examination of a witness is necessary for the ends of justice and attendance cannot be procured without unreasonable delay, expense or inconvenience, the Court may dispense with attendance and issue a commission for examination of the witness. Under Section 320 BNSS the commission is issued to the Chief Judicial Magistrate within whose jurisdiction the witness resides (or other competent court/officer as provided), and under Sections 321–323 BNSS the evidence is recorded, parties may examine and cross-examine the witness (in person, through advocate, or by interrogatories), and the deposition returned forms part of the record.\n5. That the applicant is ready to bear / deposit the expenses of the commission as directed, and to file interrogatories / appear through counsel on the date fixed by the Commissioner. [Where the witness is for the prosecution, the Court may consider directing prosecution to pay the accused's expenses including advocate's fees under Section 319(2) BNSS — pray accordingly if applicable.]\n6. That this application is bona fide and not to delay the trial; the applicant seeks only that material evidence is not lost.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to (a) dispense with the personal attendance of witness [NAME]; (b) issue a commission under Sections 319–320 BNSS to the Chief Judicial Magistrate, [DISTRICT WHERE WITNESS RESIDES] / competent authority for examination of the witness at [address/hospital]; (c) permit both parties to examine, cross-examine and re-examine the witness before the Commissioner; and (d) fix the expenses and time for return of the commission.\n\nPlace: [__________] Date: [__________]\nApplicant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nAFFIDAVIT: I, [APPLICANT NAME], solemnly affirm that the contents above are true to my knowledge and belief. — Deponent",
+   "filedIn": {
+    "en": "Before the trial court (Sessions Court / CJM / JM) where the case is pending",
+    "hi": "विचारण न्यायालय (सत्र न्यायालय / CJM / JM) के समक्ष जहाँ केस लंबित है"
+   },
+   "sections": {
+    "en": "Sections 319–323 BNSS, 2023 (old Sections 284–288 CrPC) — 319: when attendance may be dispensed with and commission issued (necessary for ends of justice; unreasonable delay/expense/inconvenience; 319(2) expenses, prosecution may be directed to pay accused's expenses incl. advocate's fees); 320: commission to whom issued (CJM of witness's district etc.); 321: execution; 322: parties may examine/cross-examine, interrogatories; 323: return of commission, deposition part of record. Video conferencing under Section 530 BNSS is a separate route where suitable.",
+    "hi": "धाराएँ 319–323 BNSS, 2023 (पुरानी धाराएँ 284–288 CrPC) — 319: उपस्थिति कब छोड़ी जा सकती है और कमीशन कब जारी हो (न्याय हेतु आवश्यक; अनुचित देरी/खर्च/असुविधा; 319(2) खर्च, अभियोजन को आरोपी के खर्च अधिवक्ता शुल्क सहित देने का निर्देश संभव); 320: कमीशन किसे जारी हो (गवाह के जिले का CJM आदि); 321: कमीशन का निष्पादन; 322: पक्ष परीक्षा/जिरह कर सकते हैं, प्रश्नावली; 323: कमीशन की वापसी, बयान रिकॉर्ड का भाग। धारा 530 BNSS के अंतर्गत वीडियो कॉन्फ्रेंसिंग उपयुक्त हो तो अलग रास्ता है।"
+   },
+   "jurisdiction": {
+    "en": "Trial court seized of the case; commission executed where the witness resides/is present.",
+    "hi": "केस से संबंधित विचारण न्यायालय; कमीशन वहाँ निष्पादित होगा जहाँ गवाह रहता/उपस्थित है।"
+   },
+   "requirements": {
+    "en": [
+     "Medical certificate / age or residence proof of witness, as applicable",
+     "Brief note of what the witness will prove",
+     "Full address where witness is to be examined",
+     "Interrogatories, if examination by questions is proposed",
+     "Commission expenses as directed by court"
+    ],
+    "hi": [
+     "गवाह का चिकित्सा प्रमाणपत्र / आयु या निवास प्रमाण, जैसा लागू हो",
+     "गवाह क्या सिद्ध करेगा, इसका संक्षिप्त विवरण",
+     "वह पूरा पता जहाँ गवाह की परीक्षा होनी है",
+     "प्रश्नावली, यदि प्रश्नों द्वारा परीक्षा प्रस्तावित हो",
+     "न्यायालय निर्देश अनुसार कमीशन खर्च"
+    ]
+   },
+   "templateHi": "[सत्र न्यायाधीश / मुख्य न्यायिक मजिस्ट्रेट / न्यायिक मजिस्ट्रेट] न्यायालय, [जिला] में\n\nकेस संख्या [____] सन् [वर्ष]\nराज्य बनाम [आरोपी का नाम]\nधाराएँ [____] [BNS / अन्य अधिनियम] के अंतर्गत\nथाना [__________], जिला [__________]\n\nगवाह की कमीशन पर परीक्षा हेतु धाराएँ 319–323 BNSS, 2023 (पुरानी धाराएँ 284–288 CrPC) के अंतर्गत आवेदन\n\nमाननीय न्यायालय से निवेदन है:\n\n1. आवेदक उपरोक्त केस में [शिकायतकर्ता / आरोपी / अभियोजन] है। [गवाह का नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता], महत्वपूर्ण गवाह है क्योंकि [संक्षेप में बताएं गवाह क्या सिद्ध करेगा — जैसे घटना देखी / घायल का इलाज किया / दस्तावेज निष्पादित किया]।\n2. गवाह माननीय न्यायालय में उपस्थित नहीं हो सकता क्योंकि [वह गंभीर रूप से बीमार और बिस्तर पर है, दिनांक [तिथि] का चिकित्सा प्रमाणपत्र साथ लगा है / आयु लगभग [__] वर्ष है और अशक्त है / [स्थान, जिला, राज्य] में रहता है, लगभग [__] किमी दूर, और उपस्थिति से अनुचित देरी, खर्च और असुविधा होगी]।\n3. इस गवाह की परीक्षा न्याय हेतु आवश्यक है; इस साक्ष्य के बिना [अभियोजन पक्ष / बचाव] को गंभीर हानि होगी और महत्वपूर्ण तथ्य असिद्ध रह जाएगा।\n4. धारा 319 BNSS, 2023 (पुरानी धारा 284 CrPC) के अंतर्गत, जहाँ गवाह की परीक्षा न्याय हेतु आवश्यक हो और उपस्थिति अनुचित देरी, खर्च या असुविधा के बिना न हो सके, न्यायालय उपस्थिति छोड़कर गवाह की परीक्षा हेतु कमीशन जारी कर सकता है। धारा 320 BNSS के अंतर्गत कमीशन उस मुख्य न्यायिक मजिस्ट्रेट को जारी होता है जिसके क्षेत्र में गवाह रहता है (या प्रावधान अनुसार अन्य सक्षम न्यायालय/अधिकारी को), और धाराएँ 321–323 BNSS के अंतर्गत साक्ष्य दर्ज होता है, पक्ष गवाह की परीक्षा और जिरह कर सकते हैं (स्वयं, अधिवक्ता द्वारा, या प्रश्नावली से), तथा लौटाया गया बयान रिकॉर्ड का भाग बनता है।\n5. आवेदक निर्देश अनुसार कमीशन का खर्च वहन / जमा करने और कमीशनर द्वारा नियत तिथि पर प्रश्नावली दाखिल करने / अधिवक्ता द्वारा उपस्थित होने को तैयार है। [गवाह अभियोजन हेतु हो तो न्यायालय धारा 319(2) BNSS के अंतर्गत अभियोजन को आरोपी के खर्च अधिवक्ता शुल्क सहित देने पर विचार कर सकता है — लागू हो तो तदनुसार प्रार्थना करें।]\n6. यह आवेदन सद्भावपूर्ण है और विचारण में देरी हेतु नहीं है; आवेदक केवल चाहता है कि महत्वपूर्ण साक्ष्य नष्ट न हो।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके (क) गवाह [नाम] की व्यक्तिगत उपस्थिति छोड़ दे; (ख) धाराएँ 319–320 BNSS के अंतर्गत मुख्य न्यायिक मजिस्ट्रेट, [गवाह के निवास का जिला] / सक्षम अधिकारी को [पता/अस्पताल] पर गवाह की परीक्षा हेतु कमीशन जारी करे; (ग) दोनों पक्षों को कमीशनर के समक्ष गवाह की परीक्षा, जिरह और पुनः परीक्षा की अनुमति दे; तथा (घ) कमीशन का खर्च और वापसी का समय नियत करे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nशपथ पत्र: मैं, [आवेदक का नाम], शपथपूर्वक कहता हूँ कि ऊपर की बातें मेरी जानकारी और विश्वास के अनुसार सत्य हैं। — शपथकर्ता",
+   "when": {
+    "en": "As soon as it is known the material witness cannot attend; before prosecution/defence evidence closes.",
+    "hi": "जैसे ही पता चले कि महत्वपूर्ण गवाह उपस्थित नहीं हो सकता; अभियोजन/बचाव साक्ष्य बंद होने से पहले।"
+   },
+   "where": {
+    "en": "Trial court where the case is pending.",
+    "hi": "वह विचारण न्यायालय जहाँ केस लंबित है।"
+   }
+  },
+  {
+   "id": "disposal-property-conclusion-498-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Application for Final Disposal / Return of Property at Conclusion of Case — Section 498 BNSS, 2023 (old Section 452 CrPC) — Case Khatm Hone Par Saman Wapas, Final Superdari Khatm Karna",
+    "hi": "केस समाप्ति पर संपत्ति के अंतिम निस्तारण / वापसी का आवेदन — धारा 498 BNSS, 2023 (पुरानी धारा 452 CrPC) — केस खत्म होने पर सामान वापस, अंतिम सुपरदारी खत्म करना"
+   },
+   "use": {
+    "en": "After investigation, inquiry or trial is concluded (acquittal, discharge, closure accepted, conviction), for the owner/claimant to get seized property, documents, vehicle, cash or converted proceeds finally delivered to him, or to get a superdari bond discharged — this is final disposal, not interim custody during trial. Also searched as case khatm saman wapas, malkhana release after acquittal.",
+    "hi": "जाँच, अनुसंधान या विचारण समाप्त होने के बाद (दोषमुक्ति, उन्मोचन, क्लोजर स्वीकार, दोषसिद्धि), स्वामी/दावेदार को जब्त संपत्ति, दस्तावेज, वाहन, नकद या परिवर्तित राशि अंतिम रूप से दिलाने, या सुपरदारी बंधपत्र मुक्त कराने हेतु — यह अंतिम निस्तारण है, विचारण के दौरान अंतरिम अभिरक्षा नहीं। इसे केस खत्म सामान वापस, दोषमुक्ति बाद मालखाना रिहाई भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF [SESSIONS JUDGE / CHIEF JUDICIAL MAGISTRATE / JUDICIAL MAGISTRATE], [DISTRICT]\n\nCase No. [____] of [YEAR]\nState Versus [ACCUSED NAME]\nUnder Sections [____] [BNS / OTHER ACT]\nPolice Station [__________], District [__________]\n\nAPPLICATION UNDER SECTION 498 BNSS, 2023 (OLD SECTION 452 CrPC) FOR DISPOSAL / DELIVERY OF PROPERTY AT CONCLUSION OF CASE\n\nMay it please the Court:\n\n1. That the applicant, [NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS], is the [owner / person entitled to possession] of the following property: [describe fully — vehicle No. ____ with engine/chassis No., cash Rs. ____, mobile IMEI ____, documents ____, other articles], seized in this case vide seizure memo dated [DATE] and presently [in police malkhana / court custody / on superdari with the applicant vide order dated [DATE]].\n2. That the [investigation / inquiry / trial] in this case has concluded by [judgment of acquittal / discharge order / acceptance of closure report / judgment of conviction] dated [DATE]. Certified copy is annexed. [State appeal position: no appeal has been filed to the applicant's knowledge / appeal period has expired / appeal decided on [DATE].]\n3. That the applicant is entitled to possession of the property because [registration certificate / invoice / ownership documents annexed; the property was not held to be stolen property or proceeds of offence in the judgment; no rival claimant has come forward].\n4. That under Section 498(1) BNSS, 2023 (old Section 452 CrPC), when investigation, inquiry or trial is concluded, the Court/Magistrate may order disposal by destruction, confiscation or delivery to any person claiming to be entitled to possession of property produced before it or in its custody, or regarding which an offence appears to have been committed, or which was used for commission of an offence. Section 498(5) BNSS includes property into which the original property was converted/exchanged and its proceeds.\n5. That the applicant is ready to execute a bond, with or without sureties, under Section 498(2) BNSS to restore the property if the order is modified or set aside in appeal/revision, if this Hon'ble Court so directs. The applicant notes that under Section 498(4) BNSS the order is ordinarily not carried out for two months (except livestock/perishable property or where bond is executed) or until an appeal is decided.\n6. That continued retention of the property in the malkhana serves no purpose now and the property is [deteriorating / needed for livelihood / documents needed for lawful use].\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to order final delivery/disposal of the property described in paragraph 1 to the applicant as the person entitled to possession, discharge the superdari bond dated [DATE] if any, and direct the SHO / malkhana in-charge to release the property to the applicant on proper identification and receipt.\n\nPlace: [__________] Date: [__________]\nApplicant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nAFFIDAVIT: I, [APPLICANT NAME], solemnly affirm that the contents above are true to my knowledge and belief. — Deponent",
+   "filedIn": {
+    "en": "Before the court/Magistrate which concluded the investigation, inquiry or trial (Sessions Court may direct CJM under Section 498(3) BNSS)",
+    "hi": "उस न्यायालय/मजिस्ट्रेट के समक्ष जिसने अनुसंधान, जाँच या विचारण समाप्त किया हो (सत्र न्यायालय धारा 498(3) BNSS के अंतर्गत CJM को निर्देश दे सकता है)"
+   },
+   "sections": {
+    "en": "Section 498 BNSS, 2023 (old Section 452 CrPC) — final disposal at conclusion: delivery to person entitled to possession, destruction or confiscation; 498(2) bond to restore if order modified/set aside; 498(4) order not carried out for two months or till appeal decided, except livestock/perishable or bond cases; 498(5) converted property/proceeds included; appeal against disposal order under Section 500 BNSS (old Section 454 CrPC). Interim custody during case is Section 497/503 BNSS, a different stage.",
+    "hi": "धारा 498 BNSS, 2023 (पुरानी धारा 452 CrPC) — समाप्ति पर अंतिम निस्तारण: कब्जे के हकदार व्यक्ति को सुपुर्दगी, नष्ट करना या जब्ती; 498(2) आदेश बदले/रद्द हो तो वापसी का बंधपत्र; 498(4) आदेश दो माह तक या अपील निर्णय तक क्रियान्वित नहीं, पशुधन/नाशवान या बंधपत्र मामलों को छोड़कर; 498(5) परिवर्तित संपत्ति/राशि शामिल; निस्तारण आदेश के विरुद्ध अपील धारा 500 BNSS (पुरानी धारा 454 CrPC) के अंतर्गत। केस के दौरान अंतरिम अभिरक्षा धारा 497/503 BNSS है, अलग चरण है।"
+   },
+   "jurisdiction": {
+    "en": "Court/Magistrate which concluded the case and has custody/control of the property.",
+    "hi": "वह न्यायालय/मजिस्ट्रेट जिसने केस समाप्त किया और जिसके पास संपत्ति की अभिरक्षा/नियंत्रण है।"
+   },
+   "requirements": {
+    "en": [
+     "Certified copy of final judgment/order (acquittal/discharge/closure/conviction)",
+     "Seizure memo / malkhana details of property",
+     "Ownership / entitlement documents (RC, invoice, ID)",
+     "Superdari order and bond copy, if property was on superdari",
+     "Appeal status information, if known"
+    ],
+    "hi": [
+     "अंतिम फैसले/आदेश की प्रमाणित प्रति (दोषमुक्ति/उन्मोचन/क्लोजर/दोषसिद्धि)",
+     "जब्ती मेमो / संपत्ति का मालखाना विवरण",
+     "स्वामित्व / हक के दस्तावेज (RC, बिल, पहचान पत्र)",
+     "सुपरदारी आदेश और बंधपत्र प्रति, यदि संपत्ति सुपरदारी पर थी",
+     "अपील स्थिति की जानकारी, यदि ज्ञात हो"
+    ]
+   },
+   "templateHi": "[सत्र न्यायाधीश / मुख्य न्यायिक मजिस्ट्रेट / न्यायिक मजिस्ट्रेट] न्यायालय, [जिला] में\n\nकेस संख्या [____] सन् [वर्ष]\nराज्य बनाम [आरोपी का नाम]\nधाराएँ [____] [BNS / अन्य अधिनियम] के अंतर्गत\nथाना [__________], जिला [__________]\n\nकेस समाप्ति पर संपत्ति के निस्तारण / सुपुर्दगी हेतु धारा 498 BNSS, 2023 (पुरानी धारा 452 CrPC) के अंतर्गत आवेदन\n\nमाननीय न्यायालय से निवेदन है:\n\n1. आवेदक [नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता], निम्न संपत्ति का [स्वामी / कब्जे का हकदार व्यक्ति] है: [पूरा विवरण दें — वाहन संख्या ____ इंजन/चेसिस संख्या सहित, नकद ₹____, मोबाइल IMEI ____, दस्तावेज ____, अन्य वस्तुएँ], जो इस केस में दिनांक [तिथि] के जब्ती मेमो द्वारा जब्त हुई और वर्तमान में [पुलिस मालखाने / न्यायालय अभिरक्षा में है / दिनांक [तिथि] के आदेश से आवेदक के पास सुपरदारी पर है]।\n2. इस केस का [अनुसंधान / जाँच / विचारण] दिनांक [तिथि] के [दोषमुक्ति फैसले / उन्मोचन आदेश / क्लोजर रिपोर्ट स्वीकृति / दोषसिद्धि फैसले] द्वारा समाप्त हो गया है। प्रमाणित प्रति साथ लगी है। [अपील स्थिति बताएं: आवेदक की जानकारी में कोई अपील दाखिल नहीं हुई / अपील अवधि समाप्त हो गई है / अपील दिनांक [तिथि] को निर्णीत हो गई है।]\n3. आवेदक संपत्ति के कब्जे का हकदार है क्योंकि [पंजीकरण प्रमाणपत्र / बिल / स्वामित्व दस्तावेज साथ लगे हैं; फैसले में संपत्ति को चोरी की संपत्ति या अपराध की आय नहीं माना गया; कोई विरोधी दावेदार सामने नहीं आया है]।\n4. धारा 498(1) BNSS, 2023 (पुरानी धारा 452 CrPC) के अंतर्गत, जब अनुसंधान, जाँच या विचारण समाप्त हो जाए, न्यायालय/मजिस्ट्रेट अपने समक्ष प्रस्तुत या अपनी अभिरक्षा में रखी, या जिसके संबंध में अपराध हुआ प्रतीत हो, या जो अपराध में प्रयुक्त हुई हो, ऐसी संपत्ति के नष्ट करने, जब्ती या कब्जे के हकदार दावेदार को सुपुर्दगी द्वारा निस्तारण का आदेश दे सकता है। धारा 498(5) BNSS में वह संपत्ति भी शामिल है जिसमें मूल संपत्ति परिवर्तित/विनिमय हुई हो और उसकी राशि।\n5. यदि माननीय न्यायालय निर्देश दे तो आवेदक धारा 498(2) BNSS के अंतर्गत, प्रतिभूतियों सहित या बिना, यह बंधपत्र देने को तैयार है कि आदेश अपील/पुनरीक्षण में बदला या रद्द हो तो संपत्ति वापस कर देगा। आवेदक नोट करता है कि धारा 498(4) BNSS के अंतर्गत आदेश सामान्यतः दो माह तक क्रियान्वित नहीं होता (पशुधन/नाशवान संपत्ति या बंधपत्र मामलों को छोड़कर) या अपील निर्णीत होने तक।\n6. संपत्ति को मालखाने में रखे रहने का अब कोई प्रयोजन नहीं है और संपत्ति [खराब हो रही है / आजीविका हेतु आवश्यक है / वैध उपयोग हेतु दस्तावेज आवश्यक हैं]।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके पैरा 1 में वर्णित संपत्ति की अंतिम सुपुर्दगी/निस्तारण आवेदक को कब्जे के हकदार व्यक्ति के रूप में करने का आदेश दे, दिनांक [तिथि] का सुपरदारी बंधपत्र हो तो मुक्त करे, तथा SHO / मालखाना प्रभारी को उचित पहचान और रसीद पर संपत्ति आवेदक को छोड़ने का निर्देश दे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nशपथ पत्र: मैं, [आवेदक का नाम], शपथपूर्वक कहता हूँ कि ऊपर की बातें मेरी जानकारी और विश्वास के अनुसार सत्य हैं। — शपथकर्ता",
+   "when": {
+    "en": "After the case concludes; note the two-month / appeal hold in Section 498(4) BNSS unless bond is given.",
+    "hi": "केस समाप्त होने के बाद; बंधपत्र न दिया जाए तो धारा 498(4) BNSS की दो माह / अपील रोक का ध्यान रखें।"
+   },
+   "where": {
+    "en": "Court/Magistrate which concluded the case.",
+    "hi": "वह न्यायालय/मजिस्ट्रेट जिसने केस समाप्त किया हो।"
+   }
+  },
+  {
+   "id": "security-keeping-peace-126-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Reply / Objection and Discharge in Security Proceedings for Keeping Peace — Sections 126, 130, 135 and 137 BNSS, 2023 (old Sections 107, 111, 116 and 118 CrPC) — 107/116 Challani Jawab, Shanti Bhang Bond",
+    "hi": "शांति बनाए रखने की सुरक्षा कार्यवाही में जवाब / आपत्ति और उन्मोचन — धाराएँ 126, 130, 135 और 137 BNSS, 2023 (पुरानी धाराएँ 107, 111, 116 और 118 CrPC) — 107/116 चालानी जवाब, शांति भंग बंधपत्र"
+   },
+   "use": {
+    "en": "For a person served with a show-cause notice/order in preventive security proceedings (commonly called 107/116 challani) before the Executive Magistrate/SDM, to file reply, deny likelihood of breach of peace, seek inquiry and discharge under Section 137 BNSS instead of a bond, and oppose an interim bond. Preventive proceeding, not punishment for an offence. Also searched as 107 ka jawab, shanti bhang notice reply.",
+    "hi": "कार्यकारी मजिस्ट्रेट/SDM के समक्ष निवारक सुरक्षा कार्यवाही (सामान्यतः 107/116 चालानी कही जाती है) में कारण-बताओ नोटिस/आदेश पाने वाले व्यक्ति हेतु, जवाब दाखिल करने, शांति भंग की संभावना से इनकार करने, बंधपत्र के बजाय धारा 137 BNSS के अंतर्गत जाँच और उन्मोचन माँगने तथा अंतरिम बंधपत्र का विरोध करने हेतु। यह निवारक कार्यवाही है, अपराध की सजा नहीं। इसे 107 का जवाब, शांति भंग नोटिस जवाब भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF THE EXECUTIVE MAGISTRATE / SUB-DIVISIONAL MAGISTRATE, [SUB-DIVISION], DISTRICT [__________]\n\nCase No. [____] of [YEAR]\nState Versus [NAME OF PERSON PROCEEDED AGAINST]\nUnder Section 126 BNSS, 2023 (old Section 107 CrPC)\nPolice Station [__________], District [__________]\n\nREPLY / OBJECTION TO SHOW-CAUSE ORDER DATED [DATE] UNDER SECTIONS 126 AND 130 BNSS, AND PRAYER FOR DISCHARGE UNDER SECTION 137 BNSS (OLD SECTIONS 107, 111 AND 118 CrPC)\n\nMay it please the Court:\n\n1. That the respondent, [NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS], has received the show-cause order/notice dated [DATE] under Sections 126/130 BNSS (old Sections 107/111 CrPC), based on police report dated [DATE] of Police Station [__________], alleging likelihood of breach of peace in connection with [state substance of information as in the order — dispute with ____ over ____].\n2. That the allegations are denied. The respondent has not committed any act likely to cause breach of peace or disturb public tranquillity, and there is no sufficient ground for proceeding. The true facts are: [state facts briefly — e.g. civil dispute pending in Case No. ____, no quarrel on the alleged date, respondent was at ____, matter already settled by compromise dated ____ annexed].\n3. That the police report is based on [one-sided version of the opposite party / vague and general allegations without specific date, place or act / a private dispute given colour of breach of peace]. Mere existence of a dispute, without specific material showing likelihood of breach of peace by the respondent, is not enough for a bond.\n4. That the respondent is a law-abiding person, [occupation ____, no criminal history / no previous security proceeding], undertakes to keep peace and not take law into his own hands, and will pursue lawful remedies for the underlying dispute.\n5. That under Section 135 BNSS (old Section 116 CrPC) this Hon'ble Court is to inquire into the truth of the information as nearly as practicable in the manner of a summons case; the inquiry is to be completed within six months under Section 135(6) BNSS. If it is not proved necessary for keeping peace that the respondent execute a bond, he is to be discharged under Section 137 BNSS (old Section 118 CrPC). An interim bond under Section 135(3) BNSS requires reasons recorded in writing and immediate measures; no such urgency exists here because [reasons].\n6. That the respondent seeks opportunity to cross-examine the police witnesses / produce defence witnesses [NAMES] and documents in the inquiry, and requests that no bond be imposed merely on the police report without inquiry.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased to (a) hold inquiry under Section 135 BNSS into the truth of the information; (b) not direct any interim bond; and (c) discharge the respondent under Section 137 BNSS, dropping the security proceedings. In the alternative, if this Hon'ble Court considers a bond necessary, the amount and sureties may be kept minimal and reasonable.\n\nPlace: [__________] Date: [__________]\nRespondent\nThrough Counsel [NAME, ENROLMENT NO.]\n\nAFFIDAVIT: I, [RESPONDENT NAME], solemnly affirm that the contents above are true to my knowledge and belief. — Deponent",
+   "filedIn": {
+    "en": "Before the Executive Magistrate / SDM who issued the show-cause order in the security proceeding",
+    "hi": "उस कार्यकारी मजिस्ट्रेट / SDM के समक्ष जिसने सुरक्षा कार्यवाही में कारण-बताओ आदेश जारी किया हो"
+   },
+   "sections": {
+    "en": "Section 126 BNSS, 2023 (old Section 107 CrPC) — security for keeping peace, Executive Magistrate, bond up to one year; Section 130 BNSS (old Section 111 CrPC) — written show-cause order stating substance of information, bond amount, term and sureties; Section 135 BNSS (old Section 116 CrPC) — inquiry into truth of information like summons case, interim bond only for recorded reasons/immediate measures, inquiry within six months; Section 136 BNSS (old Section 117 CrPC) — order to give security if proved necessary; Section 137 BNSS (old Section 118 CrPC) — discharge if not proved. Preventive, not a conviction.",
+    "hi": "धारा 126 BNSS, 2023 (पुरानी धारा 107 CrPC) — शांति बनाए रखने हेतु सुरक्षा, कार्यकारी मजिस्ट्रेट, एक वर्ष तक बंधपत्र; धारा 130 BNSS (पुरानी धारा 111 CrPC) — लिखित कारण-बताओ आदेश जिसमें सूचना का सार, बंधपत्र राशि, अवधि और प्रतिभूति बताई जाए; धारा 135 BNSS (पुरानी धारा 116 CrPC) — सूचना की सत्यता की जाँच समन मामले की तरह, अंतरिम बंधपत्र केवल दर्ज कारणों/तत्काल उपाय हेतु, जाँच छह माह में; धारा 136 BNSS (पुरानी धारा 117 CrPC) — आवश्यक सिद्ध हो तो सुरक्षा का आदेश; धारा 137 BNSS (पुरानी धारा 118 CrPC) — सिद्ध न हो तो उन्मोचन। यह निवारक है, दोषसिद्धि नहीं।"
+   },
+   "jurisdiction": {
+    "en": "Executive Magistrate within whose local jurisdiction breach of peace is apprehended or the person resides/is present.",
+    "hi": "वह कार्यकारी मजिस्ट्रेट जिसके स्थानीय क्षेत्र में शांति भंग की आशंका है या व्यक्ति रहता/उपस्थित है।"
+   },
+   "requirements": {
+    "en": [
+     "Copy of show-cause order/notice and police report, if supplied",
+     "Documents on underlying dispute / compromise, if any",
+     "ID and address proof",
+     "Names of defence witnesses, if inquiry is sought",
+     "Surety documents only if bond is ultimately ordered"
+    ],
+    "hi": [
+     "कारण-बताओ आदेश/नोटिस और पुलिस रिपोर्ट की प्रति, यदि मिली हो",
+     "मूल विवाद / समझौते के दस्तावेज, यदि हों",
+     "पहचान और पता प्रमाण",
+     "बचाव गवाहों के नाम, यदि जाँच माँगी जाए",
+     "प्रतिभूति दस्तावेज केवल तभी जब अंततः बंधपत्र आदेश हो"
+    ]
+   },
+   "templateHi": "कार्यकारी मजिस्ट्रेट / उप-खंड मजिस्ट्रेट, [उप-खंड], जिला [__________] के न्यायालय में\n\nकेस संख्या [____] सन् [वर्ष]\nराज्य बनाम [जिस व्यक्ति के विरुद्ध कार्यवाही है उसका नाम]\nधारा 126 BNSS, 2023 (पुरानी धारा 107 CrPC) के अंतर्गत\nथाना [__________], जिला [__________]\n\nधाराएँ 126 और 130 BNSS के अंतर्गत दिनांक [तिथि] के कारण-बताओ आदेश का जवाब / आपत्ति तथा धारा 137 BNSS के अंतर्गत उन्मोचन की प्रार्थना (पुरानी धाराएँ 107, 111 और 118 CrPC)\n\nमाननीय न्यायालय से निवेदन है:\n\n1. प्रत्यर्थी [नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता], को थाना [__________] की दिनांक [तिथि] की पुलिस रिपोर्ट के आधार पर धाराएँ 126/130 BNSS (पुरानी धाराएँ 107/111 CrPC) के अंतर्गत दिनांक [तिथि] का कारण-बताओ आदेश/नोटिस मिला है, जिसमें [आदेश में दी सूचना का सार बताएं — ____ से ____ को लेकर विवाद] के संबंध में शांति भंग की संभावना कही गई है।\n2. आरोपों से इनकार है। प्रत्यर्थी ने ऐसा कोई कार्य नहीं किया जिससे शांति भंग या लोक प्रशांति में विघ्न की संभावना हो, और कार्यवाही हेतु पर्याप्त आधार नहीं है। सही तथ्य ये हैं: [तथ्य संक्षेप में बताएं — जैसे सिविल विवाद केस संख्या ____ में लंबित है, कथित तिथि पर कोई झगड़ा नहीं हुआ, प्रत्यर्थी ____ पर था, मामला दिनांक ____ के समझौते से सुलझ चुका है, प्रति साथ लगी है]।\n3. पुलिस रिपोर्ट [विपक्षी के एकतरफा कथन / बिना निश्चित तिथि, स्थान या कार्य के अस्पष्ट और सामान्य आरोपों / निजी विवाद को शांति भंग का रंग देने] पर आधारित है। केवल विवाद का होना, प्रत्यर्थी द्वारा शांति भंग की संभावना दिखाने वाली निश्चित सामग्री के बिना, बंधपत्र हेतु पर्याप्त नहीं है।\n4. प्रत्यर्थी कानून मानने वाला व्यक्ति है, [व्यवसाय ____, कोई आपराधिक इतिहास नहीं / पहले कोई सुरक्षा कार्यवाही नहीं], शांति बनाए रखने और कानून अपने हाथ में न लेने का वचन देता है, तथा मूल विवाद हेतु वैध उपाय अपनाएगा।\n5. धारा 135 BNSS (पुरानी धारा 116 CrPC) के अंतर्गत माननीय न्यायालय को सूचना की सत्यता की जाँच यथासंभव समन मामले की तरह करनी है; जाँच धारा 135(6) BNSS के अंतर्गत छह माह में पूरी होनी है। यदि शांति बनाए रखने हेतु प्रत्यर्थी से बंधपत्र आवश्यक सिद्ध न हो तो धारा 137 BNSS (पुरानी धारा 118 CrPC) के अंतर्गत उसे उन्मोचित किया जाना है। धारा 135(3) BNSS के अंतर्गत अंतरिम बंधपत्र हेतु लिखित कारण और तत्काल उपाय आवश्यक हैं; यहाँ ऐसी कोई तात्कालिकता नहीं है क्योंकि [कारण]।\n6. प्रत्यर्थी जाँच में पुलिस गवाहों से जिरह / बचाव गवाह [नाम] और दस्तावेज प्रस्तुत करने का अवसर चाहता है, तथा निवेदन करता है कि बिना जाँच केवल पुलिस रिपोर्ट पर बंधपत्र न लगाया जाए।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके (क) धारा 135 BNSS के अंतर्गत सूचना की सत्यता की जाँच करे; (ख) कोई अंतरिम बंधपत्र निर्देश न दे; तथा (ग) धारा 137 BNSS के अंतर्गत प्रत्यर्थी को उन्मोचित करके सुरक्षा कार्यवाही समाप्त करे। विकल्पतः, यदि माननीय न्यायालय बंधपत्र आवश्यक समझे तो राशि और प्रतिभूति न्यूनतम और उचित रखी जाए।\n\nस्थान: [__________] दिनांक: [__________]\nप्रत्यर्थी\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nशपथ पत्र: मैं, [प्रत्यर्थी का नाम], शपथपूर्वक कहता हूँ कि ऊपर की बातें मेरी जानकारी और विश्वास के अनुसार सत्य हैं। — शपथकर्ता",
+   "when": {
+    "en": "On the date fixed in the show-cause notice/order; appear and file reply, do not ignore the notice.",
+    "hi": "कारण-बताओ नोटिस/आदेश में नियत तिथि पर; उपस्थित होकर जवाब दाखिल करें, नोटिस की अनदेखी न करें।"
+   },
+   "where": {
+    "en": "Executive Magistrate / SDM court where the security proceeding is pending.",
+    "hi": "वह कार्यकारी मजिस्ट्रेट / SDM न्यायालय जहाँ सुरक्षा कार्यवाही लंबित है।"
+   }
+  },
+  {
+   "id": "compensation-from-convict-395-bnss",
+   "category": {
+    "en": "Criminal",
+    "hi": "आपराधिक"
+   },
+   "title": {
+    "en": "Application for Compensation from Convict / Out of Fine at Sentencing — Section 395 BNSS, 2023 (old Section 357 CrPC) — Doshi Se Muavza, Jurmane Se Muavza Application",
+    "hi": "दंडादेश पर दोषी से / जुर्माने में से मुआवजे का आवेदन — धारा 395 BNSS, 2023 (पुरानी धारा 357 CrPC) — दोषी से मुआवजा, जुर्माने से मुआवजा आवेदन"
+   },
+   "use": {
+    "en": "For the victim/complainant, at the stage of judgment/sentencing after conviction, to ask the trial court to order the convict to pay compensation for loss/injury — out of fine under Section 395(1) BNSS where fine is imposed, or as a specified sum under Section 395(3) BNSS where fine is not part of sentence. Different from State victim-compensation scheme under Section 396 BNSS. Also searched as doshi se muavza, 357 muavza arzi.",
+    "hi": "पीड़ित/शिकायतकर्ता हेतु, दोषसिद्धि के बाद फैसले/दंडादेश के चरण पर, विचारण न्यायालय से दोषी को हानि/चोट हेतु मुआवजा देने का आदेश माँगने हेतु — जुर्माना लगाया जाए तो धारा 395(1) BNSS के अंतर्गत जुर्माने में से, या दंड में जुर्माना न हो तो धारा 395(3) BNSS के अंतर्गत निश्चित राशि के रूप में। यह धारा 396 BNSS की राज्य पीड़ित-मुआवजा योजना से अलग है। इसे दोषी से मुआवजा, 357 मुआवजा अर्जी भी खोजा जाता है।"
+   },
+   "template": "IN THE COURT OF [SESSIONS JUDGE / CHIEF JUDICIAL MAGISTRATE / JUDICIAL MAGISTRATE], [DISTRICT]\n\nCase No. [____] of [YEAR]\nState Versus [ACCUSED NAME]\nUnder Sections [____] [BNS / OTHER ACT]\nPolice Station [__________], District [__________]\n\nAPPLICATION UNDER SECTION 395 BNSS, 2023 (OLD SECTION 357 CrPC) FOR ORDER TO PAY COMPENSATION TO VICTIM AT SENTENCING\n\nMay it please the Court:\n\n1. That the applicant, [NAME], S/o / D/o / W/o [NAME], R/o [FULL ADDRESS], is the [victim / complainant / legal heir of deceased ____] in the above case.\n2. That by judgment dated [DATE] the accused has been convicted under Sections [____]. The case is now at the stage of hearing on sentence / passing of judgment. [If filed before judgment: the applicant respectfully places this request before the Court so compensation is considered while passing judgment, as Section 395 BNSS requires the order to be made when passing judgment.]\n3. That due to the offence the applicant suffered loss/injury as follows: [medical expenses Rs. ____ (bills annexed); loss of earnings for ____ days Rs. ____; damage to property Rs. ____; funeral expenses Rs. ____; other loss ____]. Total loss claimed: Rs. [____]. Documents are annexed. The loss is directly caused by the act for which the accused has been convicted and compensation is recoverable in a civil court.\n4. That under Section 395(1) BNSS, 2023 (old Section 357(1) CrPC), where the Court imposes a sentence of fine or a sentence of which fine forms a part, it may order the whole or part of the fine recovered to be applied towards compensation for loss/injury, prosecution expenses, compensation to persons entitled under the Fatal Accidents Act, 1855 in death cases, or to a bona fide purchaser in property offences, as applicable. Under Section 395(3) BNSS, where fine does not form part of the sentence, the Court may order the accused to pay a specified amount as compensation to the person who suffered loss/injury.\n5. That the applicant has [not received compensation from any source / received Rs. ____ under Section 396 BNSS scheme / insurance, which may be adjusted]. The applicant undertakes that any sum received under Section 395 BNSS will be accounted for in any subsequent civil suit as required by Section 395(5) BNSS.\n6. That the accused's capacity to pay may be considered by the Court; the applicant seeks a just and reasonable amount, and also requests that the Court record reasons if compensation is refused or granted for a lesser amount, so the applicant may pursue the State scheme remedy under Section 396 BNSS if needed.\n\nPRAYER:\nIt is therefore most respectfully prayed that this Hon'ble Court may be pleased, while passing judgment/sentence, to order the convict to pay compensation of Rs. [____] to the applicant under Section 395(1) BNSS out of fine recovered, or in the alternative under Section 395(3) BNSS as a specified sum, within such time and in such manner as this Hon'ble Court directs.\n\nPlace: [__________] Date: [__________]\nApplicant\nThrough Counsel [NAME, ENROLMENT NO.]\n\nAFFIDAVIT: I, [APPLICANT NAME], solemnly affirm that the contents above are true to my knowledge and belief. — Deponent\n\nNote: Payment out of fine is not disbursed before appeal period expires or appeal is decided (Section 395(2) BNSS).",
+   "filedIn": {
+    "en": "Before the trial court passing judgment/sentence after conviction (Sessions Court / CJM / JM)",
+    "hi": "दोषसिद्धि के बाद फैसला/दंडादेश देने वाले विचारण न्यायालय (सत्र न्यायालय / CJM / JM) के समक्ष"
+   },
+   "sections": {
+    "en": "Section 395 BNSS, 2023 (old Section 357 CrPC) — order to pay compensation: 395(1) out of fine recovered (prosecution expenses, loss/injury compensation, Fatal Accidents Act claimants in death cases, bona fide purchaser); 395(2) no disbursement till appeal period/appeal decided; 395(3) specified compensation where fine is not part of sentence; 395(4) appellate/revisional court may also order; 395(5) amount accounted in later civil suit. State-funded scheme is Section 396 BNSS (old Section 357A CrPC), separate.",
+    "hi": "धारा 395 BNSS, 2023 (पुरानी धारा 357 CrPC) — मुआवजा देने का आदेश: 395(1) वसूल जुर्माने में से (अभियोजन खर्च, हानि/चोट मुआवजा, मृत्यु मामलों में Fatal Accidents Act के हकदार, सद्भावी क्रेता); 395(2) अपील अवधि/अपील निर्णय तक भुगतान नहीं; 395(3) दंड में जुर्माना न हो तो निश्चित मुआवजा; 395(4) अपीलीय/पुनरीक्षण न्यायालय भी आदेश दे सकता है; 395(5) राशि बाद के सिविल वाद में समायोजित होगी। राज्य-वित्तपोषित योजना धारा 396 BNSS (पुरानी धारा 357A CrPC) है, अलग है।"
+   },
+   "jurisdiction": {
+    "en": "Trial court convicting and sentencing the accused; appellate/revisional court under Section 395(4) BNSS.",
+    "hi": "आरोपी को दोषसिद्ध और दंडित करने वाला विचारण न्यायालय; धारा 395(4) BNSS के अंतर्गत अपीलीय/पुनरीक्षण न्यायालय।"
+   },
+   "requirements": {
+    "en": [
+     "Copy of conviction judgment / sentencing order sheet",
+     "Medical bills, expense receipts and loss calculation",
+     "Proof of relationship/legal heir status in death cases",
+     "Details of compensation already received, if any",
+     "Bank details for payment, if court asks"
+    ],
+    "hi": [
+     "दोषसिद्धि फैसले / दंडादेश ऑर्डर शीट की प्रति",
+     "चिकित्सा बिल, खर्च रसीदें और हानि गणना",
+     "मृत्यु मामलों में संबंध/कानूनी वारिस होने का प्रमाण",
+     "पहले मिले मुआवजे का विवरण, यदि कोई हो",
+     "भुगतान हेतु बैंक विवरण, यदि न्यायालय माँगे"
+    ]
+   },
+   "templateHi": "[सत्र न्यायाधीश / मुख्य न्यायिक मजिस्ट्रेट / न्यायिक मजिस्ट्रेट] न्यायालय, [जिला] में\n\nकेस संख्या [____] सन् [वर्ष]\nराज्य बनाम [आरोपी का नाम]\nधाराएँ [____] [BNS / अन्य अधिनियम] के अंतर्गत\nथाना [__________], जिला [__________]\n\nदंडादेश पर पीड़ित को मुआवजा देने के आदेश हेतु धारा 395 BNSS, 2023 (पुरानी धारा 357 CrPC) के अंतर्गत आवेदन\n\nमाननीय न्यायालय से निवेदन है:\n\n1. आवेदक [नाम], पुत्र/पुत्री/पत्नी [नाम], निवासी [पूरा पता], उपरोक्त केस में [पीड़ित / शिकायतकर्ता / मृतक ____ का कानूनी वारिस] है।\n2. दिनांक [तिथि] के फैसले द्वारा आरोपी धाराएँ [____] के अंतर्गत दोषसिद्ध हुआ है। केस अब दंड पर सुनवाई / फैसला देने के चरण पर है। [फैसले से पहले दाखिल हो तो: आवेदक विनम्रतापूर्वक यह अनुरोध न्यायालय के समक्ष रखता है ताकि फैसला देते समय मुआवजे पर विचार हो, क्योंकि धारा 395 BNSS के अंतर्गत आदेश फैसला देते समय ही होना है।]\n3. अपराध के कारण आवेदक को निम्न हानि/चोट हुई: [चिकित्सा खर्च ₹____ (बिल साथ लगे हैं); ____ दिनों की आय हानि ₹____; संपत्ति क्षति ₹____; अंतिम संस्कार खर्च ₹____; अन्य हानि ____]। कुल दावित हानि: ₹[____]। दस्तावेज साथ लगे हैं। हानि सीधे उस कार्य से हुई है जिसके लिए आरोपी दोषसिद्ध हुआ है और मुआवजा सिविल न्यायालय में वसूलनीय है।\n4. धारा 395(1) BNSS, 2023 (पुरानी धारा 357(1) CrPC) के अंतर्गत, जहाँ न्यायालय जुर्माने का दंड या ऐसा दंड दे जिसका भाग जुर्माना हो, वह वसूल जुर्माने का पूरा या भाग हानि/चोट मुआवजे, अभियोजन खर्च, मृत्यु मामलों में Fatal Accidents Act, 1855 के हकदारों के मुआवजे, या संपत्ति अपराधों में सद्भावी क्रेता हेतु, जैसा लागू हो, लगाने का आदेश दे सकता है। धारा 395(3) BNSS के अंतर्गत, जहाँ दंड में जुर्माना भाग न हो, न्यायालय आरोपी को हानि/चोट पाने वाले व्यक्ति को निश्चित राशि मुआवजे के रूप में देने का आदेश दे सकता है।\n5. आवेदक को [किसी स्रोत से मुआवजा नहीं मिला है / धारा 396 BNSS योजना / बीमा के अंतर्गत ₹____ मिले हैं, जो समायोजित किए जा सकते हैं]। आवेदक वचन देता है कि धारा 395 BNSS के अंतर्गत मिली राशि धारा 395(5) BNSS अनुसार बाद के किसी सिविल वाद में समायोजित की जाएगी।\n6. न्यायालय दोषी की भुगतान क्षमता पर विचार कर सकता है; आवेदक न्यायसंगत और उचित राशि चाहता है, तथा निवेदन करता है कि मुआवजा अस्वीकार या कम राशि हेतु स्वीकृत हो तो कारण दर्ज किए जाएं, ताकि आवश्यकता पड़ने पर आवेदक धारा 396 BNSS की राज्य योजना का उपाय कर सके।\n\nप्रार्थना:\nअतः विनम्र निवेदन है कि माननीय न्यायालय कृपा करके फैसला/दंडादेश देते समय दोषी को आवेदक को ₹[____] मुआवजा धारा 395(1) BNSS के अंतर्गत वसूल जुर्माने में से, या विकल्पतः धारा 395(3) BNSS के अंतर्गत निश्चित राशि के रूप में, माननीय न्यायालय द्वारा निर्देशित समय और रीति से देने का आदेश दे।\n\nस्थान: [__________] दिनांक: [__________]\nआवेदक\nद्वारा अधिवक्ता [नाम, पंजीकरण संख्या]\n\nशपथ पत्र: मैं, [आवेदक का नाम], शपथपूर्वक कहता हूँ कि ऊपर की बातें मेरी जानकारी और विश्वास के अनुसार सत्य हैं। — शपथकर्ता\n\nनोट: जुर्माने में से भुगतान अपील अवधि समाप्त होने या अपील निर्णीत होने से पहले नहीं दिया जाता (धारा 395(2) BNSS)।",
+   "when": {
+    "en": "At judgment/sentencing stage after conviction; place the request before the court while passing judgment.",
+    "hi": "दोषसिद्धि के बाद फैसले/दंडादेश के चरण पर; फैसला देते समय अनुरोध न्यायालय के समक्ष रखें।"
+   },
+   "where": {
+    "en": "Trial court passing judgment/sentence.",
+    "hi": "फैसला/दंडादेश देने वाला विचारण न्यायालय।"
+   }
   }
  ]
 }
